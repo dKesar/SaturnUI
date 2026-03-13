@@ -1,0 +1,204 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SaturnUI",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI-Debug-4b4493c32e828465f424.json",
+					"name" : "SaturnUI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_autogen-Debug-1b6f4c3ba84aa1d75bcf.json",
+					"name" : "SaturnUI_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_autogen_timestamp_deps-Debug-0ee157f30c10b0837a40.json",
+					"name" : "SaturnUI_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_copy_qml-Debug-b354a8b97bbd6d72a3fb.json",
+					"name" : "SaturnUI_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_copy_res-Debug-d25ca2ce83db04e62a27.json",
+					"name" : "SaturnUI_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_qmlimportscan-Debug-f30c289d3838434c21bb.json",
+					"name" : "SaturnUI_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_qmllint-Debug-86593a22d70e78d3bdc6.json",
+					"name" : "SaturnUI_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_qmllint_json-Debug-2d29746ebbcca087d292.json",
+					"name" : "SaturnUI_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_qmllint_module-Debug-2168276db5bb0275492c.json",
+					"name" : "SaturnUI_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SaturnUI_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SaturnUI_qmltyperegistration-Debug-ca69efcec6b5fe12d342.json",
+					"name" : "SaturnUI_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-a0b2fed26127c3094425.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-ae74e5f4ce0ef0ff8a39.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-16e0d2bbeca98e45cb7e.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-8be8e14396172e995470.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-8bf7343e2990a2766522.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-c3ab31f3c6959a80e3c0.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_SaturnUI_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_SaturnUI_aotstats_target-Debug-ffe3114c3afda6031da8.json",
+					"name" : "module_SaturnUI_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/quasar/Documents/SaturnUI/build/Qt_6_10_2_for_macOS-u041eu0442u043bu0430u0434u043au0430",
+		"source" : "/Users/quasar/Documents/SaturnUI"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
