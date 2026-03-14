@@ -40,7 +40,7 @@
                         {
                             "codegenResult": 2,
                             "column": 19,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "hint",
                             "line": 37,
                             "message": "Cannot access value for name appState"

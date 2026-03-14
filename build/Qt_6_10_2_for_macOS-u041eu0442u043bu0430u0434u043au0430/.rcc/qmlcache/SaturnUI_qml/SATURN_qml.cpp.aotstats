@@ -6,35 +6,43 @@
                 {
                     "entries": [
                         {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "selectedObjects",
+                            "line": 20,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
                             "codegenResult": 0,
                             "column": 23,
-                            "durationMicroseconds": 2000,
-                            "functionName": "fill",
-                            "line": 35,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "columns",
-                            "line": 65,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 64,
+                            "line": 25,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 32,
+                            "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "model",
-                            "line": 68,
+                            "functionName": "onLoaded",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLoaded",
+                            "line": 56,
+                            "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/SATURN.qml)::item with type QObject does not have a property appState for writing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 75,
                             "message": ""
                         },
                         {
@@ -42,80 +50,112 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
+                            "line": 71,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 83,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 84,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
                             "line": 80,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 30,
+                            "column": 37,
                             "durationMicroseconds": 0,
-                            "functionName": "visible",
-                            "line": 89,
+                            "functionName": "bottom",
+                            "line": 81,
                             "message": ""
                         },
                         {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 92,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
                             "codegenResult": 0,
-                            "column": 38,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "centerIn",
+                            "line": 91,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLoaded",
+                            "line": 118,
+                            "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/SATURN.qml)::item with type QObject does not have a property appState for writing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "acceptedButtons",
-                            "line": 100,
+                            "line": 134,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 40,
-                            "durationMicroseconds": 0,
-                            "functionName": "onPositionChanged",
-                            "line": 103,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 40,
-                            "durationMicroseconds": 0,
-                            "functionName": "onPositionChanged",
-                            "line": 103,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 32,
+                            "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 108,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                            "line": 135,
+                            "message": "Cannot retrieve a non-object type by ID: contextMenu"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 108,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 35,
+                            "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 99,
+                            "line": 133,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 9,
+                            "codegenResult": 0,
+                            "column": 22,
                             "durationMicroseconds": 0,
-                            "functionName": "popup",
-                            "line": 138,
-                            "message": "Functions without type annotations won't be compiled"
+                            "functionName": "onActivated",
+                            "line": 143,
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 9,
+                            "codegenResult": 0,
+                            "column": 22,
                             "durationMicroseconds": 0,
-                            "functionName": "popup",
-                            "line": 146,
-                            "message": "Functions without type annotations won't be compiled"
+                            "functionName": "onActivated",
+                            "line": 150,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "onActivated",
+                            "line": 157,
+                            "message": ""
                         }
                     ],
                     "filePath": "/Users/quasar/Documents/SaturnUI/qml/SATURN.qml"

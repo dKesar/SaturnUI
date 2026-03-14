@@ -1,150 +1,161 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
+import QtQuick.Window 2.15
 
-ApplicationWindow {
-    id: root
+Window {
     visible: true
-    width: 1280
+    width: 1400
     height: 800
-    title: "SATURN GIS"
-    color: "#1a1a1a"
-
-    QtObject {
-        id: theme
-        readonly property color bg:          "#1a1a1a"
-        readonly property color surface:     "#252525"
-        readonly property color surfaceHigh: "#2e2e2e"
-        readonly property color border:      "#3a3a3a"
-        readonly property color accent:      "#4a9eff"
-        readonly property color textPrimary: "#e0e0e0"
-        readonly property color textMuted:   "#888888"
-        readonly property color selection:   "#4a9eff44"
-    }
-
+    title: "Saturn UI"
+    color: "#1e1e1e"
+    
+    // Глобальное состояние приложения
     QtObject {
         id: appState
-        property real cursorLon:        0.0
-        property real cursorLat:        0.0
-        property real mapScale:         1.0
-        property string activeToolName: "Навигация"
-        property var selectedObject:    null
+        property real cursorLon: 0.0
+        property real cursorLat: 0.0
+        property real mapScale: 1.0
+        property string selectionType: "none"
+        property var selectedObjects: []
     }
-
+    
+    // Основной макет
     ColumnLayout {
         anchors.fill: parent
+        anchors.margins: 0
         spacing: 0
-
+        
+        // Верхняя панель (Toolbar)
         Loader {
             id: toolbarLoader
             Layout.fillWidth: true
-            Layout.preferredHeight: 44
+            Layout.preferredHeight: 48
             source: "components/Toolbar.qml"
+            
+            onLoaded: {
+                if (item) {
+                    // Передаем данные в toolbar если нужно
+                }
+            }
         }
-
+        
+        // Основная область
         RowLayout {
             Layout.fillWidth: true
             Layout.fillHeight: true
             spacing: 0
-
+            
+            // Левая панель (LayerPanel)
             Loader {
                 id: layerPanelLoader
                 Layout.preferredWidth: 220
                 Layout.fillHeight: true
                 source: "components/LayerPanel.qml"
+                
+                onLoaded: {
+                    if (item) {
+                        item.appState = appState
+                    }
+                }
             }
-
+            
+            // Область карты (заглушка)
             Rectangle {
-                id: mapContainer
                 Layout.fillWidth: true
                 Layout.fillHeight: true
-                color: "#2a3a2a"
-
-                Grid {
-                    anchors.fill: parent
-                    columns: Math.ceil(parent.width / 60)
-                    spacing: 0
-                    Repeater {
-                        model: Math.ceil(mapContainer.width / 60) *
-                               Math.ceil(mapContainer.height / 60)
-                        Rectangle {
-                            width: 60; height: 60
-                            color: "transparent"
-                            border.color: "#ffffff08"
-                            border.width: 1
-                        }
-                    }
-                }
-
+                color: "#2a2a2a"
+                
+                // Здесь будет карта
                 Text {
                     anchors.centerIn: parent
-                    text: "[ Область карты ]"
-                    color: "#ffffff22"
-                    font.pixelSize: 22
-                    font.family: "Monospace"
+                    text: "Область карты\n(заглушка)"
+                    color: "#555555"
+                    font.pixelSize: 16
+                    horizontalAlignment: Text.AlignHCenter
                 }
-
+                
+                // Координаты курсора
                 Rectangle {
-                    id: selectionHighlight
-                    visible: appState.selectedObject !== null
-                    x: 200; y: 150; width: 120; height: 80
-                    color: "#4a9eff22"
-                    border.color: "#4a9eff"
-                    border.width: 2
-                    radius: 2
-                }
-
-                MouseArea {
-                    id: mapMouseArea
-                    anchors.fill: parent
-                    acceptedButtons: Qt.LeftButton | Qt.RightButton
-                    hoverEnabled: true
-
-                    onPositionChanged: function(mouse) {
-                        appState.cursorLon = (mouse.x / width  * 360 - 180).toFixed(6)
-                        appState.cursorLat = (90 - mouse.y / height * 180).toFixed(6)
-                    }
-
-                    onClicked: function(mouse) {
-                        if (mouse.button === Qt.LeftButton) {
-                            appState.selectedObject = {
-                                name: "Объект #" + Math.floor(Math.random() * 100),
-                                type: "Полигон",
-                                layer: "Слой 1"
-                            }
-                        } else if (mouse.button === Qt.RightButton) {
-                            if (appState.selectedObject !== null) {
-                                contextMenuObject.popup(mouse.x, mouse.y)
-                            } else {
-                                contextMenuMap.popup(mouse.x, mouse.y)
-                            }
-                        }
+                    anchors.right: parent.right
+                    anchors.bottom: parent.bottom
+                    anchors.margins: 10
+                    width: coordText.implicitWidth + 16
+                    height: coordText.implicitHeight + 8
+                    color: "#1e1e1e"
+                    opacity: 0.8
+                    radius: 3
+                    
+                    Text {
+                        id: coordText
+                        anchors.centerIn: parent
+                        text: "Lon: " + appState.cursorLon.toFixed(6) + 
+                              "\nLat: " + appState.cursorLat.toFixed(6) +
+                              "\nScale: 1:" + Math.round(appState.mapScale)
+                        color: "#888888"
+                        font.pixelSize: 10
+                        font.family: "Courier"
                     }
                 }
             }
+            
+            // Правая панель (опционально)
+            // Loader {
+            //     id: rightPanelLoader
+            //     Layout.preferredWidth: 250
+            //     Layout.fillHeight: true
+            //     source: "components/RightPanel.qml"
+            // }
         }
-
+        
+        // Нижняя панель (StatusBar)
         Loader {
             id: statusBarLoader
             Layout.fillWidth: true
-            Layout.preferredHeight: 24
+            Layout.preferredHeight: 28
             source: "components/StatusBar.qml"
+            
+            onLoaded: {
+                if (item) {
+                    item.appState = appState
+                }
+            }
         }
     }
-
-    Loader {
-        id: contextMenuMap
-        source: "components/ContextMenuMap.qml"
-        function popup(x, y) {
-            if (item) { item.x = x; item.y = y; item.open() }
+    
+    // Контекстное меню
+    ContextMenuObject {
+        id: contextMenu
+    }
+    
+    // Обработка кликов для контекстного меню
+    MouseArea {
+        anchors.fill: parent
+        acceptedButtons: Qt.RightButton
+        onClicked: {
+            contextMenu.popup()
         }
     }
-
-    Loader {
-        id: contextMenuObject
-        source: "components/ContextMenuObject.qml"
-        function popup(x, y) {
-            if (item) { item.x = x; item.y = y; item.open() }
+    
+    // Глобальные сочетания клавиш
+    Shortcut {
+        sequence: "Ctrl+S"
+        onActivated: {
+            console.log("Сохранить проект")
+        }
+    }
+    
+    Shortcut {
+        sequence: "Ctrl+Z"
+        onActivated: {
+            console.log("Отменить")
+        }
+    }
+    
+    Shortcut {
+        sequence: "Ctrl+Y"
+        onActivated: {
+            console.log("Повторить")
         }
     }
 }

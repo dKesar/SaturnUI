@@ -4,178 +4,267 @@ import QtQuick.Layouts 1.15
 
 Rectangle {
     id: layerPanel
-    color: "#252525"
-    border.color: "#3a3a3a"
-    border.width: 1
-
-    // ── Тестовые данные (placeholder) ────────────────────────
-    ListModel {
-        id: layersModel
-
-        ListElement {
-            layerName:    "Административные границы"
-            layerType:    "polygon"
-            visible:      true
-            locked:       false
-            opacity:      100
-        }
-        ListElement {
-            layerName:    "Дороги"
-            layerType:    "line"
-            visible:      true
-            locked:       false
-            opacity:      100
-        }
-        ListElement {
-            layerName:    "Населённые пункты"
-            layerType:    "point"
-            visible:      true
-            locked:       true
-            opacity:      80
-        }
-        ListElement {
-            layerName:    "Рельеф (DEM)"
-            layerType:    "raster"
-            visible:      false
-            locked:       false
-            opacity:      60
-        }
-        ListElement {
-            layerName:    "Гидрография"
-            layerType:    "line"
-            visible:      true
-            locked:       false
-            opacity:      100
-        }
-    }
-
-    property int selectedLayerIndex: -1
-
+    color: "#1e1e1e"
+    
+    property var appState
+    
     ColumnLayout {
         anchors.fill: parent
-        spacing: 0
-
-        // ── Заголовок панели ──────────────────────────────────
+        anchors.margins: 8
+        spacing: 8
+        
+        // Заголовок
         Rectangle {
             Layout.fillWidth: true
-            Layout.preferredHeight: 36
-            color: "#1e1e1e"
-            border.color: "#3a3a3a"
-            border.width: 1
-
-            RowLayout {
-                anchors.fill: parent
-                anchors.leftMargin: 10
-                anchors.rightMargin: 6
-                spacing: 4
-
-                Text {
-                    text: "СЛОИ"
-                    color: "#aaaaaa"
-                    font.pixelSize: 11
-                    font.letterSpacing: 1.5
-                    Layout.fillWidth: true
-                }
-
-                // Добавить слой
-                PanelBtn { icon: "＋"; tooltip: "Добавить слой"; onClicked: console.log("TODO: add layer") }
-                // Удалить слой
-                PanelBtn { icon: "−"; tooltip: "Удалить слой";  onClicked: console.log("TODO: remove layer") }
-                // Свойства слоя
-                PanelBtn { icon: "⚙"; tooltip: "Свойства";      onClicked: console.log("TODO: layer props") }
-            }
-        }
-
-        // ── Поиск по слоям ────────────────────────────────────
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.preferredHeight: 30
-            color: "#1e1e1e"
-            border.color: "#3a3a3a"
-            border.width: 1
-
+            Layout.preferredHeight: 28
+            color: "#2d2d2d"
+            radius: 3
+            
             RowLayout {
                 anchors.fill: parent
                 anchors.leftMargin: 8
                 anchors.rightMargin: 8
-                spacing: 4
-
+                spacing: 8
+                
                 Text {
-                    text: "🔍"
-                    color: "#555555"
-                    font.pixelSize: 11
-                }
-
-                TextField {
-                    id: searchField
-                    Layout.fillWidth: true
-                    placeholderText: "Поиск слоя..."
-                    background: null
+                    text: "Слои"
                     color: "#cccccc"
-                    font.pixelSize: 11
-                    leftPadding: 0
+                    font.pixelSize: 12
+                    font.weight: Font.Medium
+                    Layout.alignment: Qt.AlignVCenter
+                }
+                
+                Item { Layout.fillWidth: true }
+                
+                // Исправлено: PanelBtn вместо PanelBtn
+                Rectangle {
+                    id: addLayerBtn
+                    implicitWidth: 24
+                    implicitHeight: 24
+                    radius: 3
+                    color: addLayerMouse.containsMouse ? "#3a3a3a" : "transparent"
+                    
+                    Text {
+                        anchors.centerIn: parent
+                        text: "+"
+                        font.pixelSize: 14
+                        font.weight: Font.Bold
+                        color: "#888888"
+                    }
+                    
+                    MouseArea {
+                        id: addLayerMouse
+                        anchors.fill: parent
+                        hoverEnabled: true
+                        cursorShape: Qt.PointingHandCursor
+                        onClicked: console.log("Добавить слой")
+                    }
+                }
+                
+                Rectangle {
+                    id: removeLayerBtn
+                    implicitWidth: 24
+                    implicitHeight: 24
+                    radius: 3
+                    color: removeLayerMouse.containsMouse ? "#3a3a3a" : "transparent"
+                    
+                    Text {
+                        anchors.centerIn: parent
+                        text: "−"
+                        font.pixelSize: 14
+                        font.weight: Font.Bold
+                        color: "#888888"
+                    }
+                    
+                    MouseArea {
+                        id: removeLayerMouse
+                        anchors.fill: parent
+                        hoverEnabled: true
+                        cursorShape: Qt.PointingHandCursor
+                        onClicked: console.log("Удалить слой")
+                    }
                 }
             }
         }
-
-        // ── Список слоёв ──────────────────────────────────────
-        ListView {
-            id: layerList
+        
+        // Список слоев
+        Rectangle {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            model: layersModel
+            color: "#252525"
+            radius: 3
             clip: true
-            spacing: 0
-
-            ScrollBar.vertical: ScrollBar {
-                policy: ScrollBar.AsNeeded
+            
+            ColumnLayout {
+                anchors.fill: parent
+                anchors.margins: 4
+                spacing: 2
+                
+                // Слой 1
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: 32
+                    radius: 3
+                    color: "#2a3e4f"
+                    
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.leftMargin: 6
+                        anchors.rightMargin: 6
+                        spacing: 6
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 16
+                            Layout.preferredHeight: 16
+                            radius: 2
+                            color: "#0078d7"
+                            
+                            Text {
+                                anchors.centerIn: parent
+                                text: "✓"
+                                color: "white"
+                                font.pixelSize: 10
+                            }
+                        }
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 12
+                            Layout.preferredHeight: 12
+                            radius: 2
+                            color: "#4a9eff"
+                        }
+                        
+                        Text {
+                            Layout.fillWidth: true
+                            text: "Объекты"
+                            color: "#cccccc"
+                            font.pixelSize: 11
+                        }
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 20
+                            Layout.preferredHeight: 20
+                            radius: 2
+                            
+                            Text {
+                                anchors.centerIn: parent
+                                text: "🔓"
+                                font.pixelSize: 10
+                            }
+                        }
+                    }
+                }
+                
+                // Слой 2
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: 32
+                    radius: 3
+                    color: "transparent"
+                    
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.leftMargin: 6
+                        anchors.rightMargin: 6
+                        spacing: 6
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 16
+                            Layout.preferredHeight: 16
+                            radius: 2
+                            color: "#0078d7"
+                            
+                            Text {
+                                anchors.centerIn: parent
+                                text: "✓"
+                                color: "white"
+                                font.pixelSize: 10
+                            }
+                        }
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 12
+                            Layout.preferredHeight: 12
+                            radius: 2
+                            color: "#50c878"
+                        }
+                        
+                        Text {
+                            Layout.fillWidth: true
+                            text: "Аннотации"
+                            color: "#cccccc"
+                            font.pixelSize: 11
+                        }
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 20
+                            Layout.preferredHeight: 20
+                            radius: 2
+                            
+                            Text {
+                                anchors.centerIn: parent
+                                text: "🔓"
+                                font.pixelSize: 10
+                            }
+                        }
+                    }
+                }
+                
+                // Слой 3
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: 32
+                    radius: 3
+                    color: "transparent"
+                    
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.leftMargin: 6
+                        anchors.rightMargin: 6
+                        spacing: 6
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 16
+                            Layout.preferredHeight: 16
+                            radius: 2
+                            color: "#3a3a3a"
+                            
+                            Text {
+                                anchors.centerIn: parent
+                                text: ""
+                                color: "transparent"
+                                font.pixelSize: 10
+                            }
+                        }
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 12
+                            Layout.preferredHeight: 12
+                            radius: 2
+                            color: "#ff6b6b"
+                        }
+                        
+                        Text {
+                            Layout.fillWidth: true
+                            text: "Маршруты"
+                            color: "#cccccc"
+                            font.pixelSize: 11
+                        }
+                        
+                        Rectangle {
+                            Layout.preferredWidth: 20
+                            Layout.preferredHeight: 20
+                            radius: 2
+                            
+                            Text {
+                                anchors.centerIn: parent
+                                text: "🔒"
+                                font.pixelSize: 10
+                            }
+                        }
+                    }
+                }
             }
-
-            delegate: Rectangle {
-                id: layerItem
-                width: layerList.width
-                height: 38
-                color: layerPanel.selectedLayerIndex === index ? "#4a9eff22"
-                     : itemHover.containsMouse               ? "#2e2e2e"
-                     : "transparent"
-                border.color: layerPanel.selectedLayerIndex === index ? "#4a9eff44" : "transparent"
-                border.width: 1
-
-                RowLayout {
-                    anchors.fill: parent
-                    anchors.leftMargin: 8
-                    anchors.rightMargin: 6
-                    spacing: 4
-
-                    // Иконка типа слоя
-                    Text {
-                        text: layerType === "polygon" ? "⬟"
-                            : layerType === "line"    ? "╌"
-                            : layerType === "point"   ? "●"
-                            : layerType === "raster"  ? "▦"
-                            : "?"
-                        color: layerPanel.selectedLayerIndex === index ? "#4a9eff" : "#666666"
-                        font.pixelSize: 12
-                        Layout.preferredWidth: 16
-                    }
-
-                    // Название слоя
-                    Text {
-                        text: layerName
-                        color: visible ? "#dddddd" : "#555555"
-                        font.pixelSize: 11
-                        elide: Text.ElideRight
-                        Layout.fillWidth: true
-                    }
-
-                    // Замок
-                    Text {
-                        visible: locked
-                        text: "🔒"
-                        font.pixelSize: 10
-                        color: "#555555"
-                    }
-
-                    // Видимость
-                    Text {
-                        text: visible ? "👁"
+        }
+    }
+}
