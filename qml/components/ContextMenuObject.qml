@@ -2,44 +2,47 @@ import QtQuick 2.15
 import QtQuick.Controls 2.15
 
 Menu {
-    id: contextMenuObject
-    
+    id: root
+
+    property var appState
+    property var objectData
+
     background: Rectangle {
-        color: "#2b2b2b"
-        border.color: "#3a3a3a"
+        color: "#111821"
+        border.color: Qt.rgba(1, 1, 1, 0.07)
         border.width: 1
-        radius: 4
+        radius: 14
     }
 
     MenuItem {
-        text: "Выделить всё"
-        onTriggered: console.log("Выделить всё")
-    }
-    
-    MenuItem {
-        text: "Копировать"
-        onTriggered: console.log("Копировать")
-    }
-    
-    MenuItem {
-        text: "Вставить"
-        onTriggered: console.log("Вставить")
-    }
-    
-    MenuSeparator {
-        contentItem: Rectangle {
-            implicitHeight: 1
-            color: "#3a3a3a"
+        text: objectData ? "Выбрать " + objectData.name : "Выбрать объект"
+        onTriggered: {
+            if (objectData)
+                appState.selectObject(objectData)
         }
     }
-    
+
     MenuItem {
-        text: "Свойства"
-        onTriggered: console.log("Свойства объекта")
+        text: "Показать карточку объекта"
+        onTriggered: appState.statusMessage = objectData
+            ? "Открыта карточка объекта: " + objectData.name
+            : "Карточка объекта"
     }
-    
+
     MenuItem {
-        text: "Удалить"
-        onTriggered: console.log("Удалить объект")
+        text: "Построить маршрут"
+        onTriggered: appState.statusMessage = objectData
+            ? "Маршрут к " + objectData.name + " пока заглушка"
+            : "Маршрут пока заглушка"
+    }
+
+    MenuSeparator {}
+
+    MenuItem {
+        text: objectData ? "МППС " + objectData.mpps : "МППС"
+    }
+
+    MenuItem {
+        text: objectData ? "Источник " + objectData.source : "Источник"
     }
 }

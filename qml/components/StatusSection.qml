@@ -27,7 +27,7 @@ Item {
             text: label
             color: highlight ? "#4a9eff" : "#aaaaaa"
             font.pixelSize: 11
-            font.family: "Monospace"
+            font.family: "Menlo"
         }
     }
 }

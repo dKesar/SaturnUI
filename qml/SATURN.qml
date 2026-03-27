@@ -1,161 +1,283 @@
 import QtQuick 2.15
-import QtQuick.Controls 2.15
-import QtQuick.Layouts 1.15
 import QtQuick.Window 2.15
+import "components"
 
 Window {
+    id: root
+
     visible: true
-    width: 1400
-    height: 800
-    title: "Saturn UI"
-    color: "#1e1e1e"
-    
-    // Глобальное состояние приложения
+    width: 1540
+    height: 920
+    minimumWidth: 1180
+    minimumHeight: 760
+    title: "Saturn GIS"
+    color: "#131820"
+
+    property var mapObjects: [
+        {
+            "id": "fr-101",
+            "name": "Группа Север-1",
+            "side": "friendly",
+            "kind": "unit",
+            "lat": 55.8031,
+            "lon": 37.5287,
+            "mpps": 64,
+            "speed": 18,
+            "course": 112,
+            "source": "demo",
+            "notes": "Подвижная группа, канал устойчив."
+        },
+        {
+            "id": "fr-204",
+            "name": "Ретранслятор Альфа",
+            "side": "friendly",
+            "kind": "relay",
+            "lat": 55.7348,
+            "lon": 37.4815,
+            "mpps": 79,
+            "speed": 0,
+            "course": 0,
+            "source": "demo",
+            "notes": "Стационарный узел передачи."
+        },
+        {
+            "id": "fr-318",
+            "name": "Патруль Восток",
+            "side": "friendly",
+            "kind": "unit",
+            "lat": 55.7599,
+            "lon": 37.7066,
+            "mpps": 58,
+            "speed": 23,
+            "course": 68,
+            "source": "demo",
+            "notes": "Маршрут вдоль транспортного коридора."
+        },
+        {
+            "id": "op-054",
+            "name": "Контакт Юг",
+            "side": "foreign",
+            "kind": "unit",
+            "lat": 55.6764,
+            "lon": 37.6387,
+            "mpps": 42,
+            "speed": 11,
+            "course": 331,
+            "source": "demo",
+            "notes": "Приближенная демонстрационная отметка."
+        },
+        {
+            "id": "op-071",
+            "name": "Контакт Запад",
+            "side": "foreign",
+            "kind": "unit",
+            "lat": 55.7456,
+            "lon": 37.4014,
+            "mpps": 37,
+            "speed": 15,
+            "course": 25,
+            "source": "demo",
+            "notes": "Приближенная демонстрационная отметка."
+        },
+        {
+            "id": "lbs-01",
+            "name": "ЛБС Тверская",
+            "side": "infrastructure",
+            "kind": "lbs",
+            "lat": 55.7727,
+            "lon": 37.5953,
+            "mpps": 88,
+            "speed": 0,
+            "course": 0,
+            "source": "demo",
+            "notes": "Ориентировочная линия для показа инфраструктуры."
+        },
+        {
+            "id": "lbs-02",
+            "name": "ЛБС Павелецкая",
+            "side": "infrastructure",
+            "kind": "lbs",
+            "lat": 55.7312,
+            "lon": 37.6379,
+            "mpps": 73,
+            "speed": 0,
+            "course": 0,
+            "source": "demo",
+            "notes": "Ориентировочная линия для показа инфраструктуры."
+        },
+        {
+            "id": "lbs-03",
+            "name": "ЛБС Сокольники",
+            "side": "infrastructure",
+            "kind": "lbs",
+            "lat": 55.7896,
+            "lon": 37.6792,
+            "mpps": 67,
+            "speed": 0,
+            "course": 0,
+            "source": "demo",
+            "notes": "Ориентировочная линия для показа инфраструктуры."
+        }
+    ]
+
+    property var locationLabels: [
+        { "name": "Тверской сектор", "lat": 55.7665, "lon": 37.6061 },
+        { "name": "Северный коридор", "lat": 55.8060, "lon": 37.6040 },
+        { "name": "Южный контур", "lat": 55.6990, "lon": 37.6300 },
+        { "name": "Восточный район", "lat": 55.7670, "lon": 37.7300 }
+    ]
+
     QtObject {
         id: appState
-        property real cursorLon: 0.0
-        property real cursorLat: 0.0
-        property real mapScale: 1.0
+
+        property real centerLon: 37.6176
+        property real centerLat: 55.7558
+        property real cursorLon: 37.6176
+        property real cursorLat: 55.7558
+        property real zoomLevel: 11.8
+        property string mapMode: "point"
+        property string activeTool: "navigate"
+        property string searchText: ""
+        property bool showFriendly: true
+        property bool showForeign: true
+        property bool showBaseStations: true
+        property bool showHeatmapLayer: true
+        property bool showCoverageLine: true
+        property bool showLabels: true
+        property bool controlsVisible: true
+        property var selectedObject: null
+        property var hoveredObject: null
         property string selectionType: "none"
         property var selectedObjects: []
+        property real lastContextLon: centerLon
+        property real lastContextLat: centerLat
+        property string statusMessage: "Готово к подключению MapLibre и реальных данных."
+
+        function selectObject(objectData) {
+            selectedObject = objectData
+            hoveredObject = objectData
+            selectionType = objectData ? "object" : "none"
+            selectedObjects = objectData ? [objectData] : []
+            statusMessage = objectData
+                ? "Выбран объект: " + objectData.name
+                : "Выделение снято"
+        }
+
+        function clearSelection() {
+            selectedObject = null
+            hoveredObject = null
+            selectionType = "none"
+            selectedObjects = []
+            statusMessage = "Выделение снято"
+        }
     }
-    
-    // Основной макет
-    ColumnLayout {
+
+    function objectVisible(objectData) {
+        if (!objectData)
+            return false
+
+        if (appState.searchText !== "") {
+            var needle = appState.searchText.toLowerCase()
+            var haystack = (objectData.name + " " + objectData.id + " " + objectData.kind).toLowerCase()
+            if (haystack.indexOf(needle) === -1)
+                return false
+        }
+
+        if (objectData.side === "friendly" && !appState.showFriendly)
+            return false
+        if (objectData.side === "foreign" && !appState.showForeign)
+            return false
+        if (objectData.side === "infrastructure" && !appState.showBaseStations)
+            return false
+
+        return true
+    }
+
+    function visibleObjectCount() {
+        var count = 0
+        for (var i = 0; i < mapObjects.length; ++i) {
+            if (objectVisible(mapObjects[i]))
+                count += 1
+        }
+        return count
+    }
+
+    function averageMpps() {
+        var total = 0
+        var count = 0
+
+        for (var i = 0; i < mapObjects.length; ++i) {
+            if (!objectVisible(mapObjects[i]))
+                continue
+
+            total += mapObjects[i].mpps
+            count += 1
+        }
+
+        if (count === 0)
+            return 0
+
+        return Math.round(total / count)
+    }
+
+    Timer {
+        id: controlsReturnTimer
+        interval: 1100
+        repeat: false
+        onTriggered: appState.controlsVisible = true
+    }
+
+    Item {
         anchors.fill: parent
-        anchors.margins: 0
-        spacing: 0
-        
-        // Верхняя панель (Toolbar)
-        Loader {
-            id: toolbarLoader
-            Layout.fillWidth: true
-            Layout.preferredHeight: 48
-            source: "components/Toolbar.qml"
-            
-            onLoaded: {
-                if (item) {
-                    // Передаем данные в toolbar если нужно
-                }
+
+        MapCanvas {
+            id: mapCanvas
+            anchors.fill: parent
+            appState: appState
+            objects: root.mapObjects
+            labels: root.locationLabels
+            onInteractionActivity: {
+                appState.controlsVisible = false
+                controlsReturnTimer.restart()
             }
         }
-        
-        // Основная область
-        RowLayout {
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            spacing: 0
-            
-            // Левая панель (LayerPanel)
-            Loader {
-                id: layerPanelLoader
-                Layout.preferredWidth: 220
-                Layout.fillHeight: true
-                source: "components/LayerPanel.qml"
-                
-                onLoaded: {
-                    if (item) {
-                        item.appState = appState
-                    }
-                }
-            }
-            
-            // Область карты (заглушка)
-            Rectangle {
-                Layout.fillWidth: true
-                Layout.fillHeight: true
-                color: "#2a2a2a"
-                
-                // Здесь будет карта
-                Text {
-                    anchors.centerIn: parent
-                    text: "Область карты\n(заглушка)"
-                    color: "#555555"
-                    font.pixelSize: 16
-                    horizontalAlignment: Text.AlignHCenter
-                }
-                
-                // Координаты курсора
-                Rectangle {
-                    anchors.right: parent.right
-                    anchors.bottom: parent.bottom
-                    anchors.margins: 10
-                    width: coordText.implicitWidth + 16
-                    height: coordText.implicitHeight + 8
-                    color: "#1e1e1e"
-                    opacity: 0.8
-                    radius: 3
-                    
-                    Text {
-                        id: coordText
-                        anchors.centerIn: parent
-                        text: "Lon: " + appState.cursorLon.toFixed(6) + 
-                              "\nLat: " + appState.cursorLat.toFixed(6) +
-                              "\nScale: 1:" + Math.round(appState.mapScale)
-                        color: "#888888"
-                        font.pixelSize: 10
-                        font.family: "Courier"
-                    }
-                }
-            }
-            
-            // Правая панель (опционально)
-            // Loader {
-            //     id: rightPanelLoader
-            //     Layout.preferredWidth: 250
-            //     Layout.fillHeight: true
-            //     source: "components/RightPanel.qml"
-            // }
+
+        Toolbar {
+            id: topBar
+            z: 40
+            width: Math.min(parent.width - 32, 620)
+            anchors.top: parent.top
+            anchors.topMargin: 18
+            anchors.horizontalCenter: parent.horizontalCenter
+            appState: appState
+            backdropSource: mapCanvas.sceneContent
         }
-        
-        // Нижняя панель (StatusBar)
-        Loader {
-            id: statusBarLoader
-            Layout.fillWidth: true
-            Layout.preferredHeight: 28
-            source: "components/StatusBar.qml"
-            
-            onLoaded: {
-                if (item) {
-                    item.appState = appState
-                }
-            }
+
+        BottomSheet {
+            id: bottomSheet
+            anchors.fill: parent
+            anchors.margins: 16
+            z: 35
+            appState: appState
+            objects: root.mapObjects
+            visibleCount: root.visibleObjectCount()
+            averageMppsValue: root.averageMpps()
+            backdropSource: mapCanvas.sceneContent
         }
     }
-    
-    // Контекстное меню
-    ContextMenuObject {
-        id: contextMenu
-    }
-    
-    // Обработка кликов для контекстного меню
-    MouseArea {
-        anchors.fill: parent
-        acceptedButtons: Qt.RightButton
-        onClicked: {
-            contextMenu.popup()
-        }
-    }
-    
-    // Глобальные сочетания клавиш
+
     Shortcut {
-        sequence: "Ctrl+S"
-        onActivated: {
-            console.log("Сохранить проект")
-        }
+        sequence: "Ctrl+1"
+        onActivated: appState.mapMode = "point"
     }
-    
+
     Shortcut {
-        sequence: "Ctrl+Z"
-        onActivated: {
-            console.log("Отменить")
-        }
+        sequence: "Ctrl+2"
+        onActivated: appState.mapMode = "heatmap"
     }
-    
+
     Shortcut {
-        sequence: "Ctrl+Y"
-        onActivated: {
-            console.log("Повторить")
-        }
+        sequence: "Escape"
+        onActivated: appState.clearSelection()
     }
 }

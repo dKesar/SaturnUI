@@ -1,0 +1,14 @@
+-I
+/Users/quasar/Documents/SaturnUI/build
+-I
+/Users/quasar/Documents/SaturnUI/build/SaturnUI
+-I
+/Users/quasar/Documents/SaturnUI/build
+-I
+/Users/quasar/Qt/6.10.2/macos/qml
+--resource
+/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc
+--resource
+/Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc
+--module
+SaturnUI

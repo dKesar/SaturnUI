@@ -1,0 +1,14 @@
+-rootPath
+/Users/quasar/Documents/SaturnUI
+-cmake-output
+-output-file
+/Users/quasar/Documents/SaturnUI/build/.qt/qml_imports/SaturnUI_conf.cmake
+-importPath
+/Users/quasar/Documents/SaturnUI/build
+-importPath
+/Users/quasar/Documents/SaturnUI/build/SaturnUI
+-importPath
+/Users/quasar/Qt/6.10.2/macos/qml
+-qrcFiles
+/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc
+/Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc

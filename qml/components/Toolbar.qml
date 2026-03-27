@@ -1,152 +1,109 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
-import QtQuick.Layouts 1.15
 
-Rectangle {
-    id: toolbar
-    color: "#252525"
-    border.color: "#3a3a3a"
-    border.width: 1
+Item {
+    id: root
 
-    // ── Активный инструмент ───────────────────────────────────
-    property string activeTool: "navigate"
+    property var appState
+    property Item backdropSource
 
-    function setTool(toolId, toolName) {
-        activeTool = toolId
-        appState.activeToolName = toolName
+    implicitHeight: 58
+    opacity: appState && appState.controlsVisible ? 1 : 0.10
+    y: appState && appState.controlsVisible ? 0 : -12
+
+    Behavior on opacity {
+        NumberAnimation {
+            duration: 240
+        }
     }
 
-    RowLayout {
-        anchors.fill: parent
-        anchors.leftMargin: 6
-        anchors.rightMargin: 6
-        spacing: 2
-
-        // ── Группа: Файл ──────────────────────────────────────
-        ToolBtn { icon: "📂"; tooltip: "Открыть проект";  onClicked: console.log("TODO: open project") }
-        ToolBtn { icon: "💾"; tooltip: "Сохранить";       onClicked: console.log("TODO: save") }
-        ToolBtn { icon: "🖨"; tooltip: "Печать / Экспорт"; onClicked: console.log("TODO: export") }
-
-        ToolSep {}
-
-        // ── Группа: Навигация ─────────────────────────────────
-        ToolBtn {
-            icon: "✥"
-            tooltip: "Навигация"
-            active: toolbar.activeTool === "navigate"
-            onClicked: toolbar.setTool("navigate", "Навигация")
+    Behavior on y {
+        NumberAnimation {
+            duration: 260
         }
-        ToolBtn {
-            icon: "🔍"
-            tooltip: "Приблизить область"
-            active: toolbar.activeTool === "zoom"
-            onClicked: toolbar.setTool("zoom", "Приближение")
-        }
-        ToolBtn {
-            icon: "⌂"
-            tooltip: "Исходный экстент"
-            onClicked: console.log("TODO: zoom to extent")
-        }
-
-        ToolSep {}
-
-        // ── Группа: Выбор ─────────────────────────────────────
-        ToolBtn {
-            icon: "▣"
-            tooltip: "Выбор объекта"
-            active: toolbar.activeTool === "select"
-            onClicked: toolbar.setTool("select", "Выбор объекта")
-        }
-        ToolBtn {
-            icon: "⬚"
-            tooltip: "Выбор прямоугольником"
-            active: toolbar.activeTool === "selectRect"
-            onClicked: toolbar.setTool("selectRect", "Выбор областью")
-        }
-        ToolBtn {
-            icon: "✖"
-            tooltip: "Снять выделение"
-            onClicked: appState.selectedObject = null
-        }
-
-        ToolSep {}
-
-        // ── Группа: Измерение ─────────────────────────────────
-        ToolBtn {
-            icon: "📏"
-            tooltip: "Измерить расстояние"
-            active: toolbar.activeTool === "measureDist"
-            onClicked: toolbar.setTool("measureDist", "Измерение расстояния")
-        }
-        ToolBtn {
-            icon: "⬡"
-            tooltip: "Измерить площадь"
-            active: toolbar.activeTool === "measureArea"
-            onClicked: toolbar.setTool("measureArea", "Измерение площади")
-        }
-
-        ToolSep {}
-
-        // ── Группа: Слои ──────────────────────────────────────
-        ToolBtn { icon: "＋"; tooltip: "Добавить слой";   onClicked: console.log("TODO: add layer") }
-        ToolBtn { icon: "⊟"; tooltip: "Удалить слой";    onClicked: console.log("TODO: remove layer") }
-        ToolBtn { icon: "↑↓"; tooltip: "Порядок слоёв";  onClicked: console.log("TODO: layer order") }
-
-        // Растяжка
-        Item { Layout.fillWidth: true }
-
-        // ── Группа: Вид ───────────────────────────────────────
-        ToolBtn { icon: "⊟"; tooltip: "Уменьшить";  onClicked: appState.mapScale = Math.max(0.1, appState.mapScale - 0.1) }
-        ToolBtn { icon: "⊕"; tooltip: "Увеличить";  onClicked: appState.mapScale = Math.min(10,  appState.mapScale + 0.1) }
-
-        ToolSep {}
-
-        ToolBtn { icon: "⚙"; tooltip: "Настройки";  onClicked: console.log("TODO: settings") }
     }
 
-    // ── Вспомогательные компоненты ────────────────────────────
+    GlassPanel {
+        id: searchShell
 
-    component ToolBtn: Rectangle {
-        property string icon:    ""
-        property string tooltip: ""
-        property bool   active:  false
+        anchors.top: parent.top
+        anchors.horizontalCenter: parent.horizontalCenter
+        width: field.activeFocus || field.text.length > 0 ? Math.min(root.width, 560) : Math.min(root.width, 460)
+        height: 50
+        radius: 25
+        padding: 0
+        backdropSource: root.backdropSource
+        surfaceColor: "#0e141c"
+        surfaceOpacity: field.activeFocus ? 0.80 : 0.70
+        shadowOpacity: 0.14
+        highlightOpacity: 0.09
 
-        signal clicked()
-
-        Layout.preferredWidth:  32
-        Layout.preferredHeight: 32
-        radius: 4
-        color: active        ? "#4a9eff22"
-             : hoverArea.containsMouse ? "#2e2e2e"
-             : "transparent"
-        border.color: active ? "#4a9eff" : "transparent"
-        border.width: 1
-
-        Text {
-            anchors.centerIn: parent
-            text: icon
-            font.pixelSize: 14
-            color: active ? "#4a9eff" : "#cccccc"
+        Behavior on width {
+            SpringAnimation {
+                spring: 3.8
+                damping: 0.36
+            }
         }
 
-        ToolTip.visible:  hoverArea.containsMouse
-        ToolTip.text:     tooltip
-        ToolTip.delay:    500
-
-        MouseArea {
-            id: hoverArea
+        Row {
             anchors.fill: parent
-            hoverEnabled: true
-            cursorShape: Qt.PointingHandCursor
-            onClicked: parent.clicked()
-        }
-    }
+            anchors.leftMargin: 16
+            anchors.rightMargin: 10
+            spacing: 12
 
-    component ToolSep: Rectangle {
-        Layout.preferredWidth:  1
-        Layout.preferredHeight: 24
-        Layout.leftMargin:  3
-        Layout.rightMargin: 3
-        color: "#3a3a3a"
+            Text {
+                anchors.verticalCenter: parent.verticalCenter
+                text: "⌕"
+                color: "#d9e2ed"
+                font.pixelSize: 15
+                opacity: 0.86
+            }
+
+            TextField {
+                id: field
+
+                width: searchShell.width - (clearButton.visible ? 86 : 54)
+                height: parent.height
+                placeholderText: "Search"
+                placeholderTextColor: "#95a2b1"
+                text: root.appState ? root.appState.searchText : ""
+                color: "#f5f8fc"
+                font.pixelSize: 14
+                font.weight: Font.Normal
+                leftPadding: 0
+                rightPadding: 0
+                verticalAlignment: Text.AlignVCenter
+                background: Item {}
+                selectByMouse: true
+
+                onTextChanged: if (root.appState) root.appState.searchText = text
+            }
+
+            Button {
+                id: clearButton
+
+                visible: field.text.length > 0
+                anchors.verticalCenter: parent.verticalCenter
+                implicitWidth: 28
+                implicitHeight: 28
+                flat: true
+                background: Rectangle {
+                    radius: 14
+                    color: "#ffffff"
+                    opacity: clearButton.down ? 0.16 : clearButton.hovered ? 0.12 : 0.08
+                }
+                contentItem: Text {
+                    text: "×"
+                    horizontalAlignment: Text.AlignHCenter
+                    verticalAlignment: Text.AlignVCenter
+                    color: "#d7e0ea"
+                    font.pixelSize: 16
+                }
+                onClicked: {
+                    field.text = ""
+                    root.appState.searchText = ""
+                }
+            }
+        }
     }
 }

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/SaturnUI/SaturnUI">
+    <file alias="qmldir">/Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir</file>
+  </qresource>
+</RCC>
+

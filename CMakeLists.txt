@@ -15,19 +15,15 @@ qt_add_executable(SaturnUI
 qt_add_qml_module(SaturnUI
     URI SaturnUI
     VERSION 1.0
+    RESOURCE_PREFIX "/SaturnUI"
     QML_FILES
         qml/SATURN.qml
-        qml/components/StatusBar.qml
-        qml/components/StatusSection.qml
-        qml/components/StatusDivider.qml
         qml/components/Toolbar.qml
-        qml/components/ToolBtn.qml
-        qml/components/ToolSep.qml
-        qml/components/LayerPanel.qml
+        qml/components/MapCanvas.qml
+        qml/components/BottomSheet.qml
+        qml/components/GlassPanel.qml
         qml/components/ContextMenuMap.qml
         qml/components/ContextMenuObject.qml
-        qml/components/MenuRow.qml
-        qml/components/SeparatorLine.qml
 )
 
 target_link_libraries(SaturnUI PRIVATE

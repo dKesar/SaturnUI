@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/SaturnUI/SaturnUI">/Users/quasar/Documents/SaturnUI/build/SaturnUI</file>
+
+  </qresource>
+</RCC>

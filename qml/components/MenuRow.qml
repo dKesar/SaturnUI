@@ -40,6 +40,6 @@ Item {
         text: hint !== "" ? hint : shortcut
         color: hint !== "" ? "#4a9eff" : "#555555"
         font.pixelSize: 10
-        font.family: "Monospace"
+        font.family: "Menlo"
     }
 }

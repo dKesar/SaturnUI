@@ -2,78 +2,42 @@ import QtQuick 2.15
 import QtQuick.Controls 2.15
 
 Menu {
-    id: contextMenuMap
+    id: root
+
+    property var appState
 
     background: Rectangle {
-        color: "#2a2a2a"
-        border.color: "#4a4a4a"
+        color: "#111821"
+        border.color: Qt.rgba(1, 1, 1, 0.07)
         border.width: 1
-        radius: 4
+        radius: 14
     }
 
     MenuItem {
-        contentItem: MenuRow { iconText: "⊕"; label: "Приблизить сюда" }
-        onTriggered: console.log("TODO: zoom to point")
+        text: "Поставить временную метку"
+        onTriggered: appState.statusMessage = "ПКМ по карте: временная метка"
     }
 
     MenuItem {
-        contentItem: MenuRow { iconText: "⊖"; label: "Отдалить" }
-        onTriggered: console.log("TODO: zoom out")
+        text: "Создать плейсхолдер объекта"
+        onTriggered: appState.statusMessage = "ПКМ по карте: создание объекта пока заглушка"
     }
 
     MenuItem {
-        contentItem: MenuRow { iconText: "⌂"; label: "Исходный экстент"; shortcut: "Home" }
-        onTriggered: console.log("TODO: zoom to extent")
-    }
-
-    MenuSeparator {
-        contentItem: Rectangle { implicitHeight: 1; color: "#3a3a3a" }
-    }
-
-    MenuItem {
-        contentItem: MenuRow {
-            iconText: "⊛"
-            label: "Копировать координаты"
-            hint: appState.cursorLon.toFixed(4) + ", " + appState.cursorLat.toFixed(4)
+        text: "Переключить в heatmap"
+        onTriggered: {
+            appState.mapMode = "heatmap"
+            appState.statusMessage = "Включен heatmap режим"
         }
-        onTriggered: console.log("TODO: copy coords")
+    }
+
+    MenuSeparator {}
+
+    MenuItem {
+        text: "Lon " + Number(appState.lastContextLon).toFixed(5)
     }
 
     MenuItem {
-        contentItem: MenuRow { iconText: "⊙"; label: "Перейти к координатам..."; shortcut: "Ctrl+G" }
-        onTriggered: console.log("TODO: go to coords")
-    }
-
-    MenuSeparator {
-        contentItem: Rectangle { implicitHeight: 1; color: "#3a3a3a" }
-    }
-
-    MenuItem {
-        contentItem: MenuRow { iconText: "●"; label: "Создать точечный объект" }
-        onTriggered: console.log("TODO: create point")
-    }
-
-    MenuItem {
-        contentItem: MenuRow { iconText: "╌"; label: "Начать рисование линии" }
-        onTriggered: console.log("TODO: draw line")
-    }
-
-    MenuItem {
-        contentItem: MenuRow { iconText: "⬟"; label: "Начать рисование полигона" }
-        onTriggered: console.log("TODO: draw polygon")
-    }
-
-    MenuSeparator {
-        contentItem: Rectangle { implicitHeight: 1; color: "#3a3a3a" }
-    }
-
-    MenuItem {
-        contentItem: MenuRow { iconText: "📏"; label: "Измерить расстояние отсюда" }
-        onTriggered: console.log("TODO: measure distance")
-    }
-
-    MenuItem {
-        contentItem: MenuRow { iconText: "?"; label: "Что здесь?"; shortcut: "Ctrl+I" }
-        onTriggered: console.log("TODO: identify features")
+        text: "Lat " + Number(appState.lastContextLat).toFixed(5)
     }
 }

@@ -1,0 +1,11 @@
+--resource
+/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc
+--resource
+/Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc
+/SaturnUI/SaturnUI/qml/SATURN.qml
+/SaturnUI/SaturnUI/qml/components/Toolbar.qml
+/SaturnUI/SaturnUI/qml/components/MapCanvas.qml
+/SaturnUI/SaturnUI/qml/components/BottomSheet.qml
+/SaturnUI/SaturnUI/qml/components/GlassPanel.qml
+/SaturnUI/SaturnUI/qml/components/ContextMenuMap.qml
+/SaturnUI/SaturnUI/qml/components/ContextMenuObject.qml
