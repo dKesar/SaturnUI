@@ -77,17 +77,17 @@ Item {
     GlassPanel {
         id: sheet
 
-        width: Math.min(root.width, 728)
+        width: Math.min(root.width, 700)
         height: root.height
         x: (root.width - width) / 2
         y: root.sheetTopForState(root.sheetState)
-        radius: 32
+        radius: 24
         padding: 0
         backdropSource: root.backdropSource
-        surfaceColor: "#0f141c"
-        surfaceOpacity: root.dragging ? 0.84 : root.appState.controlsVisible ? 0.76 : 0.70
-        shadowOpacity: root.dragging ? 0.24 : 0.15
-        highlightOpacity: root.dragging ? 0.13 : 0.09
+        surfaceColor: "#141c24"
+        surfaceOpacity: root.dragging ? 0.58 : root.appState.controlsVisible ? 0.55 : 0.50
+        shadowOpacity: root.dragging ? 0.15 : 0.08
+        highlightOpacity: root.dragging ? 0.08 : 0.05
         opacity: root.appState.controlsVisible ? 1 : 0.62
         scale: root.appState.controlsVisible ? 1 : 0.996
 
@@ -166,23 +166,23 @@ Item {
             }
 
             Rectangle {
-                width: 34
-                height: 5
-                radius: 2.5
+                width: 32
+                height: 4
+                radius: 2
                 anchors.horizontalCenter: parent.horizontalCenter
                 anchors.top: parent.top
                 anchors.topMargin: 12
                 color: "#ffffff"
-                opacity: 0.20
+                opacity: 0.14
             }
 
             Column {
                 anchors.fill: parent
-                anchors.leftMargin: 18
-                anchors.rightMargin: 18
-                anchors.topMargin: 28
-                anchors.bottomMargin: 18
-                spacing: 12
+                anchors.leftMargin: 14
+                anchors.rightMargin: 14
+                anchors.topMargin: 22
+                anchors.bottomMargin: 12
+                spacing: 8
 
                 Row {
                     width: parent.width
@@ -195,9 +195,10 @@ Item {
                         Text {
                             width: parent.width
                             text: root.appState.selectedObject ? root.appState.selectedObject.name : "Objects"
-                            color: "#f4f7fb"
-                            font.pixelSize: 17
+                            color: Qt.rgba(1, 1, 1, 0.92)
+                            font.pixelSize: 15
                             font.weight: Font.Medium
+                            lineHeight: 1.16
                             elide: Text.ElideRight
                         }
 
@@ -206,9 +207,9 @@ Item {
                             text: root.appState.selectedObject
                                 ? root.appState.selectedObject.kind + " · " + root.appState.selectedObject.side
                                 : root.visibleCount + " visible · MPPS " + root.averageMppsValue
-                            color: "#94a1af"
-                            font.pixelSize: 12
-                            lineHeight: 1.1
+                            color: Qt.rgba(1, 1, 1, 0.62)
+                            font.pixelSize: 10
+                            lineHeight: 1.18
                             elide: Text.ElideRight
                         }
                     }
@@ -223,7 +224,7 @@ Item {
                         background: Rectangle {
                             radius: 15
                             color: "#ffffff"
-                            opacity: filterButton.down ? 0.15 : filterButton.hovered ? 0.11 : 0.07
+                            opacity: filterButton.down ? 0.09 : filterButton.hovered ? 0.06 : 0.04
                         }
                         contentItem: Text {
                             text: "⋯"
@@ -238,7 +239,7 @@ Item {
 
                 Flow {
                     width: parent.width
-                    spacing: 8
+                    spacing: 5
 
                     SegmentedPill {
                         leftText: "Point"
@@ -269,11 +270,11 @@ Item {
                     width: parent.width
                     height: Math.max(0, parent.height - y)
                     clip: true
-                    spacing: 3
+                    spacing: 2
                     model: root.visibleObjects()
                     boundsBehavior: Flickable.StopAtBounds
-                    topMargin: 4
-                    bottomMargin: 8
+                    topMargin: 2
+                    bottomMargin: 6
 
                     ScrollIndicator.vertical: ScrollIndicator {
                         active: objectsList.moving || objectsList.flicking
@@ -285,28 +286,36 @@ Item {
                         required property var modelData
 
                         width: ListView.view.width
-                        height: 44
+                        height: 36
 
                         readonly property bool selected: root.appState.selectedObject
                             && root.appState.selectedObject.id === modelData.id
                         readonly property bool hovered: root.appState.hoveredObject
                             && root.appState.hoveredObject.id === modelData.id
+                        readonly property bool muted: root.appState.selectedObject && !selected
 
                         Rectangle {
                             anchors.fill: parent
-                            radius: 16
+                            radius: 12
                             color: rowRoot.selected
-                                ? Qt.rgba(1, 1, 1, 0.11)
+                                ? Qt.rgba(1, 1, 1, 0.078)
                                 : rowRoot.hovered
-                                    ? Qt.rgba(1, 1, 1, 0.06)
+                                    ? Qt.rgba(1, 1, 1, 0.030)
                                     : "transparent"
-                            scale: rowRoot.selected ? 1.01 : 1.0
+                            opacity: rowRoot.muted ? 0.56 : 1.0
+                            scale: rowRoot.selected ? 1.006 : 1.0
                             border.width: 1
                             border.color: rowRoot.selected
-                                ? Qt.rgba(1, 1, 1, 0.06)
+                                ? Qt.rgba(1, 1, 1, 0.050)
                                 : "transparent"
 
                             Behavior on scale {
+                                NumberAnimation {
+                                    duration: 160
+                                }
+                            }
+
+                            Behavior on opacity {
                                 NumberAnimation {
                                     duration: 180
                                 }
@@ -314,53 +323,54 @@ Item {
 
                             Row {
                                 anchors.fill: parent
-                                anchors.leftMargin: 14
-                                anchors.rightMargin: 14
-                                spacing: 10
+                                anchors.leftMargin: 10
+                                anchors.rightMargin: 10
+                                spacing: 8
 
                                 Rectangle {
-                                    width: 7
-                                    height: 7
-                                    radius: 3.5
+                                    width: 5
+                                    height: 5
+                                    radius: 3
                                     color: rowRoot.modelData.side === "friendly"
-                                        ? "#2d6cdf"
+                                        ? "#6f96f8"
                                         : rowRoot.modelData.side === "foreign"
                                             ? "#dbe4ee"
-                                            : "#768291"
+                                            : "#8c98a6"
                                     anchors.verticalCenter: parent.verticalCenter
                                 }
 
                                 Column {
-                                    width: Math.max(0, parent.width - 88)
+                                    width: Math.max(0, parent.width - 72)
                                     anchors.verticalCenter: parent.verticalCenter
-                                    spacing: 1
+                                    spacing: 0
 
                                     Text {
                                         width: parent.width
                                         text: rowRoot.modelData.name
-                                        color: rowRoot.selected ? "#f4f8fd" : "#dce4ee"
-                                        font.pixelSize: 12
+                                        color: rowRoot.selected ? Qt.rgba(1, 1, 1, 0.94) : Qt.rgba(1, 1, 1, 0.76)
+                                        font.pixelSize: 10
                                         font.weight: Font.Medium
-                                        lineHeight: 1.0
+                                        lineHeight: 1.18
                                         elide: Text.ElideRight
                                     }
 
                                     Text {
                                         width: parent.width
                                         text: rowRoot.modelData.id + " · " + rowRoot.modelData.kind
-                                        color: rowRoot.selected ? "#98a7b6" : "#7f8b98"
-                                        font.pixelSize: 10
+                                        color: rowRoot.selected ? Qt.rgba(1, 1, 1, 0.62) : Qt.rgba(1, 1, 1, 0.46)
+                                        font.pixelSize: 8
+                                        lineHeight: 1.18
                                         elide: Text.ElideRight
                                     }
                                 }
 
                                 Text {
-                                    width: 48
+                                    width: 38
                                     anchors.verticalCenter: parent.verticalCenter
                                     horizontalAlignment: Text.AlignRight
                                     text: rowRoot.modelData.mpps
-                                    color: rowRoot.selected ? "#9dc0ff" : "#8d9aa8"
-                                    font.pixelSize: 11
+                                    color: rowRoot.selected ? "#A9C4FF" : Qt.rgba(1, 1, 1, 0.58)
+                                    font.pixelSize: 9
                                     font.weight: rowRoot.selected ? Font.Medium : Font.Normal
                                     elide: Text.ElideRight
                                 }
@@ -450,20 +460,20 @@ Item {
         signal rightActivated()
 
         radius: 20
-        padding: 3
+        padding: 2
         surfaceColor: "#131922"
-        surfaceOpacity: 0.62
-        shadowOpacity: 0.04
-        highlightOpacity: 0.07
-        implicitHeight: 36
-        implicitWidth: threeWay ? 302 : 182
+        surfaceOpacity: 0.38
+        shadowOpacity: 0.02
+        highlightOpacity: 0.05
+        implicitHeight: 32
+        implicitWidth: threeWay ? 282 : 170
 
         Row {
             anchors.fill: parent
-            spacing: 3
+            spacing: 2
 
             SegmentButton {
-                width: segmented.threeWay ? 94 : 86
+                width: segmented.threeWay ? 88 : 80
                 text: segmented.leftText
                 active: segmented.leftChecked
                 onClicked: segmented.leftActivated()
@@ -471,14 +481,14 @@ Item {
 
             SegmentButton {
                 visible: segmented.threeWay
-                width: 94
+                width: 88
                 text: segmented.middleText
                 active: segmented.middleChecked
                 onClicked: segmented.middleActivated()
             }
 
             SegmentButton {
-                width: segmented.threeWay ? 102 : 86
+                width: segmented.threeWay ? 94 : 80
                 text: segmented.rightText
                 active: segmented.rightChecked
                 onClicked: segmented.rightActivated()
@@ -492,18 +502,20 @@ Item {
         property bool active: false
 
         background: Rectangle {
-            radius: 15
-            color: segment.active ? "#edf2f7" : "transparent"
-            opacity: segment.active ? 0.92 : 1
+            radius: 14
+            color: segment.active ? Qt.rgba(1, 1, 1, 0.10) : "transparent"
+            border.width: segment.active ? 1 : 0
+            border.color: Qt.rgba(1, 1, 1, 0.07)
         }
 
         contentItem: Text {
             text: segment.text
             horizontalAlignment: Text.AlignHCenter
             verticalAlignment: Text.AlignVCenter
-            color: segment.active ? "#11161c" : "#8e9ba8"
-            font.pixelSize: 11
+            color: segment.active ? "#f5f8fc" : "#96a2af"
+            font.pixelSize: 10
             font.weight: segment.active ? Font.Medium : Font.Normal
+            lineHeight: 1.1
             elide: Text.ElideRight
             leftPadding: 4
             rightPadding: 4

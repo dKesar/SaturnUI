@@ -11,7 +11,7 @@ Window {
     minimumWidth: 1180
     minimumHeight: 760
     title: "Saturn GIS"
-    color: "#131820"
+    color: "#0B0F14"
 
     property var mapObjects: [
         {

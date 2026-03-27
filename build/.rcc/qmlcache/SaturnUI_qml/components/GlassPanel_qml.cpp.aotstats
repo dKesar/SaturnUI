@@ -182,14 +182,6 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 21,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 89,
-                            "message": ""
-                        },
-                        {
                             "codegenResult": 2,
                             "column": 21,
                             "durationMicroseconds": 0,
@@ -263,14 +255,6 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 16,
-                            "durationMicroseconds": 0,
-                            "functionName": "y",
-                            "line": 100,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
@@ -319,6 +303,22 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 124,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 125,
+                            "message": "Cannot load property radius from (component in /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "left",
@@ -335,18 +335,10 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 26,
+                            "column": 29,
                             "durationMicroseconds": 0,
-                            "functionName": "top",
+                            "functionName": "bottom",
                             "line": 123,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 21,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 133,
                             "message": ""
                         },
                         {
@@ -354,39 +346,31 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 134,
+                            "line": 132,
                             "message": "Cannot load property radius from (component in /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml)::parent with type QQuickItem."
                         },
                         {
                             "codegenResult": 0,
                             "column": 27,
                             "durationMicroseconds": 0,
-                            "functionName": "left",
-                            "line": 130,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "right",
+                            "functionName": "fill",
                             "line": 131,
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 29,
+                            "codegenResult": 2,
+                            "column": 27,
                             "durationMicroseconds": 0,
-                            "functionName": "bottom",
-                            "line": 132,
-                            "message": ""
+                            "functionName": "color",
+                            "line": 135,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
                             "codegenResult": 0,
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 141,
+                            "line": 140,
                             "message": ""
                         },
                         {
@@ -394,7 +378,7 @@
                             "column": 22,
                             "durationMicroseconds": 1000,
                             "functionName": "onPaint",
-                            "line": 143,
+                            "line": 142,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -402,7 +386,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "onWidthChanged",
-                            "line": 156,
+                            "line": 155,
                             "message": ""
                         },
                         {
@@ -410,7 +394,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "onHeightChanged",
-                            "line": 157,
+                            "line": 156,
                             "message": ""
                         },
                         {
@@ -418,7 +402,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 140,
+                            "line": 139,
                             "message": ""
                         },
                         {
@@ -426,7 +410,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 155,
+                            "line": 154,
                             "message": ""
                         },
                         {
@@ -434,7 +418,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 163,
+                            "line": 162,
                             "message": ""
                         },
                         {
@@ -442,7 +426,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 164,
+                            "line": 163,
                             "message": ""
                         }
                     ],

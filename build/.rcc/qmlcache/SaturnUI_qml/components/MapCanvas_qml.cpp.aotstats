@@ -42,15 +42,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "waterBodies",
-                            "line": 20,
-                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "terrainForms",
-                            "line": 26,
+                            "line": 30,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -58,7 +50,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "routeLines",
-                            "line": 33,
+                            "line": 36,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -66,7 +58,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "projectX",
-                            "line": 54,
+                            "line": 51,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -74,7 +66,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "projectY",
-                            "line": 58,
+                            "line": 55,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -82,7 +74,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "unprojectLon",
-                            "line": 62,
+                            "line": 59,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -90,7 +82,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "unprojectLat",
-                            "line": 66,
+                            "line": 63,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -98,7 +90,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "markerVisible",
-                            "line": 70,
+                            "line": 67,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -106,7 +98,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "filteredObjects",
-                            "line": 92,
+                            "line": 89,
                             "message": "function without return type annotation returns call to method filter, returning QJSValue. This may prevent proper compilation to Cpp."
                         },
                         {
@@ -114,15 +106,39 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "coverageObjects",
-                            "line": 98,
+                            "line": 95,
                             "message": "function without return type annotation returns call to method filter, returning QJSValue. This may prevent proper compilation to Cpp."
                         },
                         {
                             "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 0,
+                            "functionName": "ambientGlowObjects",
+                            "line": 101,
+                            "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
                             "functionName": "markerColor",
-                            "line": 104,
+                            "line": 119,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "markerTopColor",
+                            "line": 127,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "markerInnerOpacity",
+                            "line": 135,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -130,7 +146,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "gridStep",
-                            "line": 112,
+                            "line": 139,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -138,7 +154,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "openMapMenu",
-                            "line": 124,
+                            "line": 151,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -146,7 +162,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "repaintOverlays",
-                            "line": 130,
+                            "line": 157,
                             "message": ""
                         },
                         {
@@ -154,7 +170,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onWidthChanged",
-                            "line": 586,
+                            "line": 668,
                             "message": ""
                         },
                         {
@@ -162,7 +178,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onHeightChanged",
-                            "line": 587,
+                            "line": 669,
                             "message": ""
                         },
                         {
@@ -170,23 +186,39 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 138,
+                            "line": 165,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "x",
+                            "line": 167,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "y",
+                            "line": 168,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 22,
-                            "durationMicroseconds": 4000,
+                            "durationMicroseconds": 10000,
                             "functionName": "onPaint",
-                            "line": 145,
-                            "message": "Cannot load property length from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::terrainForms with type QVariant."
+                            "line": 176,
+                            "message": "Cannot load property length from call to method ambientGlowObjects, returning QVariant."
                         },
                         {
                             "codegenResult": 0,
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 143,
+                            "line": 174,
                             "message": ""
                         },
                         {
@@ -194,15 +226,23 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 243,
+                            "line": 287,
                             "message": "Cannot load property mapMode from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
                             "codegenResult": 2,
                             "column": 22,
                             "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 288,
+                            "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
                             "functionName": "onPaint",
-                            "line": 246,
+                            "line": 290,
                             "message": "Cannot load property length from call to method filteredObjects, returning QVariant."
                         },
                         {
@@ -210,7 +250,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 242,
+                            "line": 286,
                             "message": ""
                         },
                         {
@@ -218,7 +258,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 275,
+                            "line": 320,
                             "message": "Cannot load property showCoverageLine from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -226,7 +266,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onPaint",
-                            "line": 277,
+                            "line": 322,
                             "message": "Cannot load property length from call to method coverageObjects, returning QVariant."
                         },
                         {
@@ -234,7 +274,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 274,
+                            "line": 319,
                             "message": ""
                         },
                         {
@@ -242,7 +282,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 306,
+                            "line": 353,
                             "message": ""
                         },
                         {
@@ -250,7 +290,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 313,
+                            "line": 360,
                             "message": "Cannot load property showLabels from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -258,7 +298,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 314,
+                            "line": 361,
                             "message": "Cannot load property lon from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
                         },
                         {
@@ -266,15 +306,23 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 315,
+                            "line": 362,
                             "message": "Cannot load property lat from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 365,
+                            "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
                             "codegenResult": 0,
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 321,
+                            "line": 369,
                             "message": ""
                         },
                         {
@@ -282,7 +330,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 322,
+                            "line": 370,
                             "message": "Cannot load property name from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
                         },
                         {
@@ -290,7 +338,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 326,
+                            "line": 374,
                             "message": ""
                         },
                         {
@@ -298,7 +346,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 327,
+                            "line": 375,
                             "message": ""
                         },
                         {
@@ -306,7 +354,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 320,
+                            "line": 368,
                             "message": ""
                         },
                         {
@@ -314,7 +362,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 325,
+                            "line": 373,
                             "message": ""
                         },
                         {
@@ -322,7 +370,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 333,
+                            "line": 381,
                             "message": ""
                         },
                         {
@@ -330,7 +378,7 @@
                             "column": 50,
                             "durationMicroseconds": 0,
                             "functionName": "selected",
-                            "line": 340,
+                            "line": 388,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -338,7 +386,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "hovered",
-                            "line": 343,
+                            "line": 391,
                             "message": "Cannot load property hoveredObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -346,7 +394,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "muted",
-                            "line": 346,
+                            "line": 394,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -354,7 +402,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 350,
+                            "line": 398,
                             "message": "Cannot load property lon from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
                         },
                         {
@@ -362,7 +410,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 351,
+                            "line": 399,
                             "message": "Cannot load property lat from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
                         },
                         {
@@ -370,7 +418,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "z",
-                            "line": 352,
+                            "line": 400,
                             "message": ""
                         },
                         {
@@ -378,7 +426,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "scale",
-                            "line": 353,
+                            "line": 401,
                             "message": ""
                         },
                         {
@@ -386,7 +434,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 354,
+                            "line": 402,
                             "message": ""
                         },
                         {
@@ -394,7 +442,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 371,
+                            "line": 419,
                             "message": ""
                         },
                         {
@@ -402,7 +450,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 372,
+                            "line": 420,
                             "message": ""
                         },
                         {
@@ -410,23 +458,15 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 373,
+                            "line": 421,
                             "message": "Cannot load property kind from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 374,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
                             "codegenResult": 0,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 370,
+                            "line": 418,
                             "message": ""
                         },
                         {
@@ -434,15 +474,31 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 376,
+                            "line": 423,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 62,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 425,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 62,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 426,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
                             "codegenResult": 0,
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 381,
+                            "line": 434,
                             "message": ""
                         },
                         {
@@ -450,7 +506,63 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 382,
+                            "line": 435,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 436,
+                            "message": "Cannot load property kind from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 438,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
+                            "line": 431,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 432,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenterOffset",
+                            "line": 433,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 443,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 444,
                             "message": ""
                         },
                         {
@@ -458,7 +570,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 383,
+                            "line": 445,
                             "message": ""
                         },
                         {
@@ -466,7 +578,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 384,
+                            "line": 446,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -474,7 +586,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 385,
+                            "line": 447,
                             "message": ""
                         },
                         {
@@ -482,7 +594,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 380,
+                            "line": 442,
                             "message": ""
                         },
                         {
@@ -490,7 +602,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 396,
+                            "line": 458,
                             "message": ""
                         },
                         {
@@ -498,7 +610,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 397,
+                            "line": 459,
                             "message": ""
                         },
                         {
@@ -506,7 +618,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 398,
+                            "line": 460,
                             "message": ""
                         },
                         {
@@ -514,15 +626,71 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 400,
-                            "message": "Cannot load property side from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::modelData with type QVariant."
+                            "line": 462,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
                             "codegenResult": 0,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 395,
+                            "line": 457,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 466,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 467,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 468,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 473,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
+                            "line": 469,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 470,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenterOffset",
+                            "line": 471,
                             "message": ""
                         },
                         {
@@ -530,7 +698,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "acceptedButtons",
-                            "line": 406,
+                            "line": 479,
                             "message": ""
                         },
                         {
@@ -538,7 +706,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "cursorShape",
-                            "line": 407,
+                            "line": 480,
                             "message": ""
                         },
                         {
@@ -546,7 +714,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onEntered",
-                            "line": 409,
+                            "line": 482,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant does not have a property hoveredObject for writing"
                         },
                         {
@@ -554,7 +722,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "onExited",
-                            "line": 410,
+                            "line": 483,
                             "message": "Cannot load property hoveredObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -562,7 +730,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 415,
+                            "line": 488,
                             "message": "Cannot retrieve a non-object type by ID: objectMenu"
                         },
                         {
@@ -570,7 +738,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 415,
+                            "line": 488,
                             "message": ""
                         },
                         {
@@ -578,7 +746,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 404,
+                            "line": 477,
                             "message": ""
                         },
                         {
@@ -586,7 +754,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 431,
+                            "line": 504,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -594,7 +762,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "backdropSource",
-                            "line": 437,
+                            "line": 510,
                             "message": ""
                         },
                         {
@@ -602,7 +770,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 442,
+                            "line": 515,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -610,7 +778,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 445,
+                            "line": 518,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -618,7 +786,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 448,
+                            "line": 521,
                             "message": ""
                         },
                         {
@@ -626,7 +794,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "scale",
-                            "line": 449,
+                            "line": 522,
                             "message": ""
                         },
                         {
@@ -634,7 +802,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 464,
+                            "line": 537,
                             "message": ""
                         },
                         {
@@ -642,7 +810,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 468,
+                            "line": 541,
                             "message": ""
                         },
                         {
@@ -650,7 +818,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 469,
+                            "line": 542,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -658,7 +826,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 473,
+                            "line": 547,
                             "message": ""
                         },
                         {
@@ -666,7 +834,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 472,
+                            "line": 545,
                             "message": ""
                         },
                         {
@@ -674,7 +842,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 477,
+                            "line": 551,
                             "message": ""
                         },
                         {
@@ -682,7 +850,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 478,
+                            "line": 552,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -690,7 +858,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 483,
+                            "line": 558,
                             "message": ""
                         },
                         {
@@ -698,7 +866,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 487,
+                            "line": 562,
                             "message": ""
                         },
                         {
@@ -706,7 +874,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 488,
+                            "line": 563,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -714,7 +882,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 493,
+                            "line": 568,
                             "message": ""
                         },
                         {
@@ -722,7 +890,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 497,
+                            "line": 572,
                             "message": ""
                         },
                         {
@@ -730,7 +898,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 498,
+                            "line": 573,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -738,7 +906,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 505,
+                            "line": 580,
                             "message": ""
                         },
                         {
@@ -746,7 +914,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "acceptedButtons",
-                            "line": 514,
+                            "line": 589,
                             "message": ""
                         },
                         {
@@ -754,7 +922,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 523,
+                            "line": 598,
                             "message": "Cannot load property centerLon from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -762,7 +930,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 523,
+                            "line": 598,
                             "message": ""
                         },
                         {
@@ -770,7 +938,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 533,
+                            "line": 608,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant does not have a property cursorLon for writing"
                         },
                         {
@@ -778,7 +946,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 533,
+                            "line": 608,
                             "message": ""
                         },
                         {
@@ -786,7 +954,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 547,
+                            "line": 624,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant does not have a property cursorLon for writing"
                         },
                         {
@@ -794,7 +962,15 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 547,
+                            "line": 624,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "onExited",
+                            "line": 635,
                             "message": ""
                         },
                         {
@@ -802,7 +978,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 513,
+                            "line": 588,
                             "message": ""
                         },
                         {
@@ -810,7 +986,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "acceptedDevices",
-                            "line": 560,
+                            "line": 642,
                             "message": ""
                         },
                         {
@@ -818,7 +994,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "onWheel",
-                            "line": 562,
+                            "line": 644,
                             "message": "Cannot load property zoomLevel from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
                         },
                         {
@@ -826,7 +1002,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "onWheel",
-                            "line": 562,
+                            "line": 644,
                             "message": ""
                         },
                         {
@@ -834,7 +1010,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "target",
-                            "line": 571,
+                            "line": 653,
                             "message": ""
                         },
                         {
@@ -842,7 +1018,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onMapModeChanged",
-                            "line": 573,
+                            "line": 655,
                             "message": ""
                         },
                         {
@@ -850,7 +1026,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onSearchTextChanged",
-                            "line": 574,
+                            "line": 656,
                             "message": ""
                         },
                         {
@@ -858,7 +1034,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onShowFriendlyChanged",
-                            "line": 575,
+                            "line": 657,
                             "message": ""
                         },
                         {
@@ -866,7 +1042,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onShowForeignChanged",
-                            "line": 576,
+                            "line": 658,
                             "message": ""
                         },
                         {
@@ -874,7 +1050,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onShowBaseStationsChanged",
-                            "line": 577,
+                            "line": 659,
                             "message": ""
                         },
                         {
@@ -882,7 +1058,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onShowCoverageLineChanged",
-                            "line": 578,
+                            "line": 660,
                             "message": ""
                         },
                         {
@@ -890,7 +1066,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onShowHeatmapLayerChanged",
-                            "line": 579,
+                            "line": 661,
                             "message": ""
                         },
                         {
@@ -898,7 +1074,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onShowLabelsChanged",
-                            "line": 580,
+                            "line": 662,
                             "message": ""
                         },
                         {
@@ -906,7 +1082,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onCenterLonChanged",
-                            "line": 581,
+                            "line": 663,
                             "message": ""
                         },
                         {
@@ -914,7 +1090,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onCenterLatChanged",
-                            "line": 582,
+                            "line": 664,
                             "message": ""
                         },
                         {
@@ -922,7 +1098,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onZoomLevelChanged",
-                            "line": 583,
+                            "line": 665,
                             "message": ""
                         },
                         {
@@ -930,7 +1106,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "appState",
-                            "line": 591,
+                            "line": 673,
                             "message": ""
                         },
                         {
@@ -938,7 +1114,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "appState",
-                            "line": 596,
+                            "line": 678,
                             "message": ""
                         }
                     ],

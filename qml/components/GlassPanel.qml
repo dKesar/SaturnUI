@@ -4,14 +4,14 @@ import QtQuick.Effects
 Item {
     id: root
 
-    property real radius: 26
+    property real radius: 24
     property real padding: 16
     property color surfaceColor: "#10161e"
-    property real surfaceOpacity: 0.74
-    property real noiseOpacity: 0.010
-    property real shadowOpacity: 0.14
+    property real surfaceOpacity: 0.55
+    property real noiseOpacity: 0.008
+    property real shadowOpacity: 0.09
     property real highlightOpacity: 0.11
-    property real edgeOpacity: 0.05
+    property real edgeOpacity: 0.06
     property Item backdropSource: null
     property bool useBackdrop: backdropSource !== null
     default property alias contentData: contentRoot.data
@@ -22,20 +22,20 @@ Item {
 
     Rectangle {
         anchors.fill: panel
-        anchors.margins: -18
-        y: 22
-        radius: root.radius + 18
-        color: "#000000"
-        opacity: root.shadowOpacity * 0.26
-    }
-
-    Rectangle {
-        anchors.fill: panel
         anchors.margins: -8
         y: 10
         radius: root.radius + 8
         color: "#000000"
-        opacity: root.shadowOpacity * 0.72
+        opacity: root.shadowOpacity * 0.10
+    }
+
+    Rectangle {
+        anchors.fill: panel
+        anchors.margins: -3
+        y: 5
+        radius: root.radius + 3
+        color: "#000000"
+        opacity: root.shadowOpacity * 0.36
     }
 
     ShaderEffectSource {
@@ -69,10 +69,10 @@ Item {
             visible: root.useBackdrop
             source: sourceCapture
             blurEnabled: true
-            blurMax: 72
-            blur: 1.0
-            saturation: 1.03
-            brightness: 0.03
+            blurMax: 34
+            blur: 0.60
+            saturation: 1.02
+            brightness: 0.015
         }
 
         Rectangle {
@@ -86,27 +86,27 @@ Item {
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: parent.top
-            height: parent.height * 0.34
+            height: 1
             radius: parent.radius
             color: "#ffffff"
             opacity: root.highlightOpacity
         }
 
         Rectangle {
-            width: parent.width * 0.72
-            height: parent.height * 0.28
+            width: parent.width * 0.60
+            height: parent.height * 0.14
             radius: parent.radius
-            x: parent.width * 0.14
-            y: -parent.height * 0.08
+            x: parent.width * 0.20
+            y: 1
             color: "#ffffff"
-            opacity: root.highlightOpacity * 0.42
+            opacity: root.highlightOpacity * 0.07
         }
 
         Rectangle {
             anchors.fill: parent
             radius: parent.radius
             color: "#000000"
-            opacity: 0.10
+            opacity: 0.045
         }
 
         Rectangle {
@@ -120,20 +120,19 @@ Item {
         Rectangle {
             anchors.left: parent.left
             anchors.right: parent.right
-            anchors.top: parent.top
-            height: 1
-            color: "#ffffff"
-            opacity: 0.14
+            anchors.bottom: parent.bottom
+            height: parent.height * 0.16
+            radius: parent.radius
+            color: "#000000"
+            opacity: 0.05
         }
 
         Rectangle {
-            anchors.left: parent.left
-            anchors.right: parent.right
-            anchors.bottom: parent.bottom
-            height: parent.height * 0.24
+            anchors.fill: parent
             radius: parent.radius
-            color: "#000000"
-            opacity: 0.08
+            color: "transparent"
+            border.width: 1
+            border.color: Qt.rgba(1, 1, 1, 0.03)
         }
 
         Canvas {

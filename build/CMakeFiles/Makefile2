@@ -94,8 +94,8 @@ clean: CMakeFiles/SaturnUI_autogen.dir/clean
 # Target rules for target CMakeFiles/SaturnUI.dir
 
 # All Build rule for target.
-CMakeFiles/SaturnUI.dir/all: CMakeFiles/SaturnUI_autogen_timestamp_deps.dir/all
 CMakeFiles/SaturnUI.dir/all: CMakeFiles/SaturnUI_autogen.dir/all
+CMakeFiles/SaturnUI.dir/all: CMakeFiles/SaturnUI_autogen_timestamp_deps.dir/all
 CMakeFiles/SaturnUI.dir/all: CMakeFiles/SaturnUI_copy_qml.dir/all
 CMakeFiles/SaturnUI.dir/all: CMakeFiles/SaturnUI_copy_res.dir/all
 CMakeFiles/SaturnUI.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all

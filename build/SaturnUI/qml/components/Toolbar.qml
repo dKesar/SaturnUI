@@ -29,14 +29,14 @@ Item {
         anchors.top: parent.top
         anchors.horizontalCenter: parent.horizontalCenter
         width: field.activeFocus || field.text.length > 0 ? Math.min(root.width, 560) : Math.min(root.width, 460)
-        height: 50
-        radius: 25
+        height: 48
+        radius: 24
         padding: 0
         backdropSource: root.backdropSource
-        surfaceColor: "#0e141c"
-        surfaceOpacity: field.activeFocus ? 0.80 : 0.70
-        shadowOpacity: 0.14
-        highlightOpacity: 0.09
+        surfaceColor: "#141c24"
+        surfaceOpacity: field.activeFocus ? 0.58 : 0.52
+        shadowOpacity: 0.08
+        highlightOpacity: 0.05
 
         Behavior on width {
             SpringAnimation {
@@ -55,8 +55,8 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 text: "⌕"
                 color: "#d9e2ed"
-                font.pixelSize: 15
-                opacity: 0.86
+                font.pixelSize: 14
+                opacity: 0.80
             }
 
             TextField {
@@ -67,8 +67,8 @@ Item {
                 placeholderText: "Search"
                 placeholderTextColor: "#95a2b1"
                 text: root.appState ? root.appState.searchText : ""
-                color: "#f5f8fc"
-                font.pixelSize: 14
+                color: Qt.rgba(1, 1, 1, 0.9)
+                font.pixelSize: 13
                 font.weight: Font.Normal
                 leftPadding: 0
                 rightPadding: 0
@@ -90,7 +90,7 @@ Item {
                 background: Rectangle {
                     radius: 14
                     color: "#ffffff"
-                    opacity: clearButton.down ? 0.16 : clearButton.hovered ? 0.12 : 0.08
+                    opacity: clearButton.down ? 0.09 : clearButton.hovered ? 0.06 : 0.04
                 }
                 contentItem: Text {
                     text: "×"

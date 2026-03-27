@@ -4,7 +4,7 @@ import QtQuick 2.15
 Rectangle {
     id: root
 
-    color: "#0d1218"
+    color: "#0B0F14"
     clip: true
 
     property var appState
@@ -16,6 +16,16 @@ Rectangle {
 
     readonly property real lonSpan: 0.78 / Math.pow(1.18, Math.max(0, appState ? appState.zoomLevel - 10.0 : 0))
     readonly property real latSpan: lonSpan * (height / Math.max(width, 1)) * 0.78
+    property real parallaxX: 0
+    property real parallaxY: 0
+
+    Behavior on parallaxX {
+        NumberAnimation { duration: 180 }
+    }
+
+    Behavior on parallaxY {
+        NumberAnimation { duration: 180 }
+    }
 
     property var waterBodies: [
         { "lon": 37.49, "lat": 55.79, "w": 0.22, "h": 0.09, "r": -14 },
@@ -23,31 +33,18 @@ Rectangle {
         { "lon": 37.58, "lat": 55.67, "w": 0.16, "h": 0.07, "r": 24 }
     ]
 
-    property var terrainForms: [
-        { "lon": 37.43, "lat": 55.82, "w": 0.34, "h": 0.14, "r": -10, "a": 0.030 },
-        { "lon": 37.70, "lat": 55.83, "w": 0.28, "h": 0.10, "r": 8, "a": 0.024 },
-        { "lon": 37.76, "lat": 55.69, "w": 0.24, "h": 0.12, "r": 18, "a": 0.020 },
-        { "lon": 37.50, "lat": 55.66, "w": 0.30, "h": 0.11, "r": 16, "a": 0.018 }
-    ]
-
     property var routeLines: [
         [
-            { "lon": 37.45, "lat": 55.80 },
-            { "lon": 37.54, "lat": 55.77 },
-            { "lon": 37.64, "lat": 55.72 },
-            { "lon": 37.75, "lat": 55.68 }
+            { "lon": 37.50, "lat": 55.782 },
+            { "lon": 37.57, "lat": 55.764 },
+            { "lon": 37.63, "lat": 55.748 },
+            { "lon": 37.69, "lat": 55.735 }
         ],
         [
-            { "lon": 37.40, "lat": 55.73 },
-            { "lon": 37.52, "lat": 55.74 },
-            { "lon": 37.63, "lat": 55.79 },
-            { "lon": 37.74, "lat": 55.81 }
-        ],
-        [
-            { "lon": 37.51, "lat": 55.66 },
-            { "lon": 37.58, "lat": 55.72 },
-            { "lon": 37.68, "lat": 55.75 },
-            { "lon": 37.79, "lat": 55.78 }
+            { "lon": 37.48, "lat": 55.724 },
+            { "lon": 37.56, "lat": 55.733 },
+            { "lon": 37.63, "lat": 55.750 },
+            { "lon": 37.70, "lat": 55.768 }
         ]
     ]
 
@@ -101,12 +98,42 @@ Rectangle {
         })
     }
 
+    function ambientGlowObjects() {
+        var visible = filteredObjects()
+        var ambient = []
+        var selected = appState ? appState.selectedObject : null
+
+        if (selected && markerVisible(selected))
+            ambient.push(selected)
+
+        for (var i = 0; i < visible.length && ambient.length < 2; ++i) {
+            var candidate = visible[i]
+            var alreadyAdded = selected && candidate.id === selected.id
+            if (!alreadyAdded && (candidate.kind === "lbs" || candidate.side === "friendly"))
+                ambient.push(candidate)
+        }
+
+        return ambient
+    }
+
     function markerColor(objectData) {
         if (objectData.side === "friendly")
-            return "#6f96f8"
+            return "#7298f6"
         if (objectData.side === "foreign")
-            return "#d8e0ea"
-        return "#8994a1"
+            return "#d7dee7"
+        return "#909ba7"
+    }
+
+    function markerTopColor(objectData) {
+        if (objectData.side === "friendly")
+            return "#8DB7FF"
+        if (objectData.side === "foreign")
+            return "#EEF4FB"
+        return "#ACB6C2"
+    }
+
+    function markerInnerOpacity(objectData) {
+        return objectData.side === "foreign" ? 0.72 : 0.88
     }
 
     function gridStep(spanValue) {
@@ -136,6 +163,10 @@ Rectangle {
     Item {
         id: mapScene
         anchors.fill: parent
+        transform: Translate {
+            x: root.parallaxX
+            y: root.parallaxY
+        }
 
         Canvas {
             id: baseLayer
@@ -146,25 +177,36 @@ Rectangle {
                 var ctx = getContext("2d")
                 ctx.clearRect(0, 0, width, height)
 
-                ctx.fillStyle = "#0d1218"
+                var backgroundGradient = ctx.createLinearGradient(0, 0, 0, height)
+                backgroundGradient.addColorStop(0.0, "#0B0F14")
+                backgroundGradient.addColorStop(0.56, "#0F151D")
+                backgroundGradient.addColorStop(1.0, "#101722")
+                ctx.fillStyle = backgroundGradient
                 ctx.fillRect(0, 0, width, height)
 
-                for (var t = 0; t < root.terrainForms.length; ++t) {
-                    var form = root.terrainForms[t]
-                    var formX = root.projectX(form.lon)
-                    var formY = root.projectY(form.lat)
-                    var formRx = (form.w / root.lonSpan) * width / 2
-                    var formRy = (form.h / root.latSpan) * height / 2
+                var ambientObjects = root.ambientGlowObjects()
+                for (var t = 0; t < ambientObjects.length; ++t) {
+                    var formObject = ambientObjects[t]
+                    var formX = root.projectX(formObject.lon)
+                    var formY = root.projectY(formObject.lat)
+                    var glowRadius = 12 + formObject.mpps * 0.14
+                    var glow = ctx.createRadialGradient(formX, formY, 2, formX, formY, glowRadius)
 
-                    ctx.save()
-                    ctx.translate(formX, formY)
-                    ctx.rotate(form.r * Math.PI / 180)
-                    ctx.scale(formRx, formRy)
+                    glow.addColorStop(0.0, formObject.kind === "lbs"
+                        ? "rgba(150,174,205,0.028)"
+                        : "rgba(111,168,255,0.024)")
+                    glow.addColorStop(0.42, formObject.kind === "lbs"
+                        ? "rgba(150,174,205,0.012)"
+                        : "rgba(111,168,255,0.010)")
+                    glow.addColorStop(0.72, formObject.kind === "lbs"
+                        ? "rgba(150,174,205,0.005)"
+                        : "rgba(111,168,255,0.004)")
+                    glow.addColorStop(1.0, "rgba(255,255,255,0.0)")
+
+                    ctx.fillStyle = glow
                     ctx.beginPath()
-                    ctx.arc(0, 0, 1, 0, Math.PI * 2)
-                    ctx.fillStyle = "rgba(255,255,255," + form.a.toFixed(2) + ")"
+                    ctx.arc(formX, formY, glowRadius, 0, Math.PI * 2)
                     ctx.fill()
-                    ctx.restore()
                 }
 
                 var vStep = root.gridStep(root.lonSpan)
@@ -174,8 +216,8 @@ Rectangle {
                 var startLat = Math.floor((root.appState.centerLat - root.latSpan / 2) / hStep) * hStep
                 var endLat = root.appState.centerLat + root.latSpan / 2
 
-                ctx.strokeStyle = "rgba(214,222,232,0.045)"
-                ctx.lineWidth = 0.8
+                ctx.strokeStyle = "rgba(255,255,255,0.04)"
+                ctx.lineWidth = 0.5
 
                 for (var lon = startLon; lon <= endLon; lon += vStep) {
                     var x = root.projectX(lon)
@@ -206,16 +248,18 @@ Rectangle {
                     ctx.scale(rx, ry)
                     ctx.beginPath()
                     ctx.arc(0, 0, 1, 0, Math.PI * 2)
-                    ctx.fillStyle = "rgba(70,95,123,0.26)"
+                    ctx.fillStyle = "rgba(74,95,122,0.15)"
                     ctx.fill()
-                    ctx.strokeStyle = "rgba(152,174,198,0.08)"
-                    ctx.lineWidth = 1
+                    ctx.strokeStyle = "rgba(152,174,198,0.035)"
+                    ctx.lineWidth = 0.7
                     ctx.stroke()
                     ctx.restore()
                 }
 
-                ctx.strokeStyle = "rgba(215,223,232,0.11)"
-                ctx.lineWidth = 0.9
+                ctx.strokeStyle = root.appState.selectedObject
+                    ? "rgba(120,160,200,0.12)"
+                    : "rgba(120,160,200,0.16)"
+                ctx.lineWidth = 0.6
                 ctx.lineCap = "round"
                 ctx.lineJoin = "round"
 
@@ -241,7 +285,7 @@ Rectangle {
 
             anchors.fill: parent
             visible: root.appState && root.appState.mapMode === "heatmap" && root.appState.showHeatmapLayer
-            opacity: 0.26
+            opacity: root.appState && root.appState.selectedObject ? 0.08 : 0.115
 
             onPaint: {
                 var ctx = getContext("2d")
@@ -252,12 +296,13 @@ Rectangle {
                     var objectData = visibleObjects[i]
                     var px = root.projectX(objectData.lon)
                     var py = root.projectY(objectData.lat)
-                    var radius = 34 + objectData.mpps * 0.9
+                    var radius = 14 + objectData.mpps * 0.32
                     var gradient = ctx.createRadialGradient(px, py, 4, px, py, radius)
 
-                    gradient.addColorStop(0.0, "rgba(99,144,255,0.24)")
-                    gradient.addColorStop(0.35, "rgba(95,143,247,0.12)")
-                    gradient.addColorStop(0.70, "rgba(157,194,255,0.04)")
+                    gradient.addColorStop(0.0, "rgba(120,160,200,0.10)")
+                    gradient.addColorStop(0.24, "rgba(120,160,200,0.055)")
+                    gradient.addColorStop(0.55, "rgba(120,160,200,0.022)")
+                    gradient.addColorStop(0.78, "rgba(157,194,255,0.008)")
                     gradient.addColorStop(1.0, "rgba(255,255,255,0.0)")
 
                     ctx.fillStyle = gradient
@@ -282,8 +327,10 @@ Rectangle {
                 if (lineObjects.length < 2)
                     return
 
-                ctx.strokeStyle = "rgba(124,164,232,0.30)"
-                ctx.lineWidth = 1.1
+                ctx.strokeStyle = root.appState.selectedObject
+                    ? "rgba(120,160,200,0.15)"
+                    : "rgba(120,160,200,0.18)"
+                ctx.lineWidth = 0.7
                 ctx.lineCap = "round"
                 ctx.lineJoin = "round"
                 ctx.beginPath()
@@ -315,12 +362,13 @@ Rectangle {
                 y: root.projectY(labelItem.modelData.lat) - 11
                 width: 136
                 height: 22
+                opacity: root.appState.selectedObject ? 0.42 : 0.80
 
                 Text {
                     anchors.centerIn: parent
                     width: parent.width
                     text: labelItem.modelData.name
-                    color: "#798391"
+                    color: "#808995"
                     font.pixelSize: 11
                     font.weight: Font.Normal
                     horizontalAlignment: Text.AlignHCenter
@@ -345,18 +393,18 @@ Rectangle {
                     && root.appState.hoveredObject.id === markerItem.modelData.id
                 readonly property bool muted: root.appState.selectedObject && !selected
 
-                width: 28
-                height: 28
+                width: 22
+                height: 22
                 x: root.projectX(markerItem.modelData.lon) - width / 2
                 y: root.projectY(markerItem.modelData.lat) - height / 2
                 z: selected ? 20 : 10
-                scale: selected ? 1.14 : hovered ? 1.04 : 1.0
-                opacity: muted ? 0.50 : 1.0
+                scale: selected ? 1.15 : hovered ? 1.035 : 1.0
+                opacity: muted ? 0.56 : 1.0
 
                 Behavior on scale {
                     SpringAnimation {
-                        spring: 4.0
-                        damping: 0.34
+                        spring: 4.2
+                        damping: 0.36
                     }
                 }
 
@@ -368,21 +416,35 @@ Rectangle {
 
                 Rectangle {
                     anchors.centerIn: parent
-                    width: markerItem.selected ? 18 : 16
+                    width: markerItem.selected ? 10 : 8
                     height: width
-                    radius: markerItem.modelData.kind === "lbs" ? 5 : width / 2
-                    color: root.markerColor(markerItem.modelData)
+                    radius: markerItem.modelData.kind === "lbs" ? 3 : width / 2
                     border.width: 1
-                    border.color: markerItem.selected ? "#eef4fb" : Qt.rgba(1, 1, 1, 0.60)
+                    border.color: markerItem.selected ? "#F2F7FC" : Qt.rgba(1, 1, 1, 0.26)
+                    gradient: Gradient {
+                        GradientStop { position: 0.0; color: root.markerTopColor(markerItem.modelData) }
+                        GradientStop { position: 1.0; color: root.markerColor(markerItem.modelData) }
+                    }
+                }
+
+                Rectangle {
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.verticalCenterOffset: markerItem.selected ? 1 : 0.5
+                    width: markerItem.selected ? 10 : 8
+                    height: width
+                    radius: markerItem.modelData.kind === "lbs" ? 3 : width / 2
+                    color: "#000000"
+                    opacity: markerItem.selected ? 0.06 : 0.04
                 }
 
                 Rectangle {
                     anchors.centerIn: parent
-                    width: markerItem.selected ? 30 : 24
+                    width: markerItem.selected ? 18 : 12
                     height: width
                     radius: width / 2
                     color: root.markerColor(markerItem.modelData)
-                    opacity: markerItem.selected ? 0.10 : markerItem.hovered ? 0.04 : 0.0
+                    opacity: markerItem.selected ? 0.045 : markerItem.hovered ? 0.008 : 0.0
 
                     Behavior on opacity {
                         NumberAnimation {
@@ -393,11 +455,22 @@ Rectangle {
 
                 Rectangle {
                     anchors.centerIn: parent
-                    width: markerItem.selected ? 8 : 6
+                    width: markerItem.selected ? 5 : 4
                     height: width
                     radius: width / 2
                     color: "#f6f9fc"
-                    opacity: markerItem.modelData.side === "foreign" ? 0.78 : 0.92
+                    opacity: root.markerInnerOpacity(markerItem.modelData)
+                }
+
+                Rectangle {
+                    width: markerItem.selected ? 4 : 3
+                    height: markerItem.selected ? 2 : 1
+                    radius: height / 2
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.verticalCenterOffset: markerItem.selected ? -2 : -1
+                    color: "#ffffff"
+                    opacity: markerItem.selected ? 0.18 : 0.12
                 }
 
                 MouseArea {
@@ -430,15 +503,15 @@ Rectangle {
 
         visible: !!root.appState.selectedObject
         z: 30
-        width: 224
-        height: 94
-        radius: 22
-        padding: 14
+        width: 208
+        height: 82
+        radius: 20
+        padding: 12
         backdropSource: root.sceneContent
         surfaceColor: "#10161d"
-        surfaceOpacity: 0.74
-        shadowOpacity: 0.16
-        highlightOpacity: 0.08
+        surfaceOpacity: 0.58
+        shadowOpacity: 0.08
+        highlightOpacity: 0.05
         x: root.appState.selectedObject
             ? Math.max(22, Math.min(root.width - width - 22, root.projectX(root.appState.selectedObject.lon) + 20))
             : 22
@@ -468,8 +541,9 @@ Rectangle {
                 width: parent.width
                 text: root.appState.selectedObject ? root.appState.selectedObject.name : ""
                 color: "#f3f7fb"
-                font.pixelSize: 14
+                font.pixelSize: 13
                 font.weight: Font.Medium
+                lineHeight: 1.12
                 elide: Text.ElideRight
             }
 
@@ -479,7 +553,8 @@ Rectangle {
                     ? root.appState.selectedObject.kind + " · " + root.appState.selectedObject.side
                     : ""
                 color: "#909daa"
-                font.pixelSize: 10
+                font.pixelSize: 9
+                lineHeight: 1.12
                 elide: Text.ElideRight
             }
 
@@ -488,8 +563,8 @@ Rectangle {
                 text: root.appState.selectedObject
                     ? "MPPS " + root.appState.selectedObject.mpps
                     : ""
-                color: "#8fb3ff"
-                font.pixelSize: 11
+                color: "#a3beff"
+                font.pixelSize: 10
                 elide: Text.ElideRight
             }
 
@@ -501,7 +576,7 @@ Rectangle {
                     : ""
                 color: "#8b98a6"
                 font.family: "Menlo"
-                font.pixelSize: 10
+                font.pixelSize: 9
                 elide: Text.ElideRight
             }
         }
@@ -533,6 +608,8 @@ Rectangle {
         onPositionChanged: function(mouse) {
             root.appState.cursorLon = root.unprojectLon(mouse.x)
             root.appState.cursorLat = root.unprojectLat(mouse.y)
+            root.parallaxX = (mouse.x / Math.max(root.width, 1) - 0.5) * 2.4
+            root.parallaxY = (mouse.y / Math.max(root.height, 1) - 0.5) * 2.4
 
             if (pressedButtons & Qt.LeftButton) {
                 root.interactionActivity()
@@ -553,6 +630,11 @@ Rectangle {
             } else {
                 root.appState.clearSelection()
             }
+        }
+
+        onExited: {
+            root.parallaxX = 0
+            root.parallaxY = 0
         }
     }
 
