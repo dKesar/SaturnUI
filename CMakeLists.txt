@@ -22,6 +22,7 @@ qt_add_qml_module(SaturnUI
         qml/components/MapCanvas.qml
         qml/components/BottomSheet.qml
         qml/components/GlassPanel.qml
+        qml/components/RightReferencePanel.qml
         qml/components/ContextMenuMap.qml
         qml/components/ContextMenuObject.qml
 )

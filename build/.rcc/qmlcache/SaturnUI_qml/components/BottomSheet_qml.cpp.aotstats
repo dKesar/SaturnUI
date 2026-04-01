@@ -17,16 +17,104 @@
                             "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 0,
-                            "functionName": "sheetTopForState",
-                            "line": 18,
+                            "functionName": "visibleHeightForState",
+                            "line": 36,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
                             "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 0,
-                            "functionName": "nearestState",
-                            "line": 26,
+                            "functionName": "sideWidthForState",
+                            "line": 44,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "floatingExpandedWidth",
+                            "line": 50,
+                            "message": "function without return type annotation returns call to method min, returning double. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "floatingExpandedHeight",
+                            "line": 54,
+                            "message": "function without return type annotation returns call to method min, returning double. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "isCollapsed",
+                            "line": 58,
+                            "message": "function without return type annotation returns bool. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "applyFloatingSizeForState",
+                            "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "toggleCollapsed",
+                            "line": 73,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "availableWidth",
+                            "line": 87,
+                            "message": "function without return type annotation returns call to method max, returning double. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "dockRect",
+                            "line": 91,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "currentRect",
+                            "line": 124,
+                            "message": "function without return type annotation returns call to method rect, returning QRectF. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 1000,
+                            "functionName": "clampFloatingRect",
+                            "line": 137,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "adoptCurrentRectAsFloating",
+                            "line": 146,
+                            "message": "Cannot load property x from call to method currentRect, returning QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "updateDockHintForPoint",
+                            "line": 155,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -34,7 +122,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "objectVisible",
-                            "line": 41,
+                            "line": 168,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -42,7 +130,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "visibleObjects",
-                            "line": 59,
+                            "line": 186,
                             "message": "function without return type annotation returns call to method filter, returning QJSValue. This may prevent proper compilation to Cpp."
                         },
                         {
@@ -50,15 +138,39 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "selectedVisibleIndex",
-                            "line": 65,
+                            "line": 192,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
                             "codegenResult": 0,
-                            "column": 16,
+                            "column": 21,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 80,
+                            "functionName": "onWidthChanged",
+                            "line": 648,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "onHeightChanged",
+                            "line": 653,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "onRightReservedWidthChanged",
+                            "line": 658,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onDockModeChanged",
+                            "line": 663,
                             "message": ""
                         },
                         {
@@ -66,31 +178,199 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 81,
+                            "line": 208,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 210,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 205,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
+                            "line": 206,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "bottom",
+                            "line": 207,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 219,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 221,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 216,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 217,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "bottom",
+                            "line": 218,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 230,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 232,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
+                            "line": 227,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 228,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "bottom",
+                            "line": 229,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 12,
                             "durationMicroseconds": 0,
-                            "functionName": "x",
-                            "line": 82,
+                            "functionName": "y",
+                            "line": 240,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 241,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 243,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 238,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
+                            "line": 239,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 12,
                             "durationMicroseconds": 0,
+                            "functionName": "x",
+                            "line": 251,
+                            "message": "Cannot load property x from call to method currentRect, returning QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 12,
+                            "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 83,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                            "line": 252,
+                            "message": "Cannot load property y from call to method currentRect, returning QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 253,
+                            "message": "Cannot load property width from call to method currentRect, returning QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 254,
+                            "message": "Cannot load property height from call to method currentRect, returning QVariant."
                         },
                         {
                             "codegenResult": 0,
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "backdropSource",
-                            "line": 86,
+                            "line": 257,
                             "message": ""
                         },
                         {
@@ -98,7 +378,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "surfaceOpacity",
-                            "line": 88,
+                            "line": 259,
                             "message": "Cannot load property controlsVisible from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -106,7 +386,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "shadowOpacity",
-                            "line": 89,
+                            "line": 260,
                             "message": ""
                         },
                         {
@@ -114,7 +394,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "highlightOpacity",
-                            "line": 90,
+                            "line": 261,
                             "message": ""
                         },
                         {
@@ -122,7 +402,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 91,
+                            "line": 262,
                             "message": "Cannot load property controlsVisible from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -130,7 +410,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "scale",
-                            "line": 92,
+                            "line": 263,
                             "message": "Cannot load property controlsVisible from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -138,7 +418,31 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
-                            "line": 95,
+                            "line": 266,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 271,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 276,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 281,
                             "message": ""
                         },
                         {
@@ -146,7 +450,15 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 115,
+                            "line": 294,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 302,
                             "message": ""
                         },
                         {
@@ -154,7 +466,15 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "cursorShape",
-                            "line": 124,
+                            "line": 303,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "acceptedButtons",
+                            "line": 305,
                             "message": ""
                         },
                         {
@@ -162,7 +482,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 131,
+                            "line": 317,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property controlsVisible for writing"
                         },
                         {
@@ -170,15 +490,15 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 131,
+                            "line": 317,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 36,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onPositionChanged",
-                            "line": 141,
+                            "line": 339,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -186,23 +506,23 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 141,
+                            "line": 339,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 29,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "onReleased",
-                            "line": 156,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                            "line": 365,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 120,
+                            "line": 299,
                             "message": ""
                         },
                         {
@@ -210,7 +530,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 121,
+                            "line": 300,
                             "message": ""
                         },
                         {
@@ -218,7 +538,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 122,
+                            "line": 301,
                             "message": ""
                         },
                         {
@@ -226,7 +546,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 172,
+                            "line": 385,
                             "message": ""
                         },
                         {
@@ -234,7 +554,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 173,
+                            "line": 386,
                             "message": ""
                         },
                         {
@@ -242,7 +562,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 180,
+                            "line": 393,
                             "message": ""
                         },
                         {
@@ -250,7 +570,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 188,
+                            "line": 401,
                             "message": ""
                         },
                         {
@@ -258,7 +578,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 192,
+                            "line": 405,
                             "message": ""
                         },
                         {
@@ -266,7 +586,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 196,
+                            "line": 409,
                             "message": ""
                         },
                         {
@@ -274,7 +594,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 197,
+                            "line": 410,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -282,7 +602,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 198,
+                            "line": 411,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -290,7 +610,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 202,
+                            "line": 415,
                             "message": ""
                         },
                         {
@@ -298,7 +618,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 200,
+                            "line": 413,
                             "message": ""
                         },
                         {
@@ -306,7 +626,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 206,
+                            "line": 419,
                             "message": ""
                         },
                         {
@@ -314,7 +634,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 207,
+                            "line": 420,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -322,7 +642,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 210,
+                            "line": 423,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -330,7 +650,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 213,
+                            "line": 426,
                             "message": ""
                         },
                         {
@@ -338,7 +658,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 236,
+                            "line": 450,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -346,7 +666,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 220,
+                            "line": 433,
                             "message": "Could not find property \"verticalCenter\"."
                         },
                         {
@@ -354,7 +674,63 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 227,
+                            "line": 440,
+                            "message": "Cannot access value for name collapseButton"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 443,
+                            "message": "Cannot access value for name root"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 444,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 445,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 448,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 472,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 456,
+                            "message": "Could not find property \"verticalCenter\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 463,
                             "message": "Cannot access value for name filterButton"
                         },
                         {
@@ -362,7 +738,7 @@
                             "column": 50,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 231,
+                            "line": 467,
                             "message": ""
                         },
                         {
@@ -370,7 +746,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 232,
+                            "line": 468,
                             "message": ""
                         },
                         {
@@ -378,7 +754,23 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 241,
+                            "line": 477,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 479,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 480,
                             "message": ""
                         },
                         {
@@ -386,7 +778,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "leftChecked",
-                            "line": 247,
+                            "line": 485,
                             "message": "Cannot load property mapMode from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -394,7 +786,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "rightChecked",
-                            "line": 248,
+                            "line": 486,
                             "message": "Cannot load property mapMode from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -402,7 +794,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "onLeftActivated",
-                            "line": 249,
+                            "line": 487,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property mapMode for writing"
                         },
                         {
@@ -410,7 +802,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "onRightActivated",
-                            "line": 250,
+                            "line": 488,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property mapMode for writing"
                         },
                         {
@@ -418,7 +810,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "leftChecked",
-                            "line": 257,
+                            "line": 495,
                             "message": "Cannot load property activeTool from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -426,7 +818,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "middleChecked",
-                            "line": 258,
+                            "line": 496,
                             "message": "Cannot load property activeTool from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -434,7 +826,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "rightChecked",
-                            "line": 259,
+                            "line": 497,
                             "message": "Cannot load property activeTool from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -442,7 +834,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "onLeftActivated",
-                            "line": 261,
+                            "line": 499,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property activeTool for writing"
                         },
                         {
@@ -450,7 +842,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "onMiddleActivated",
-                            "line": 262,
+                            "line": 500,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property activeTool for writing"
                         },
                         {
@@ -458,7 +850,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "onRightActivated",
-                            "line": 263,
+                            "line": 501,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property activeTool for writing"
                         },
                         {
@@ -466,7 +858,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 270,
+                            "line": 508,
                             "message": ""
                         },
                         {
@@ -474,7 +866,23 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 271,
+                            "line": 509,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 510,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 511,
                             "message": ""
                         },
                         {
@@ -482,7 +890,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 274,
+                            "line": 514,
                             "message": ""
                         },
                         {
@@ -490,7 +898,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "boundsBehavior",
-                            "line": 275,
+                            "line": 515,
                             "message": ""
                         },
                         {
@@ -498,7 +906,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "active",
-                            "line": 280,
+                            "line": 520,
                             "message": "Could not find property \"active\"."
                         },
                         {
@@ -506,7 +914,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 288,
+                            "line": 528,
                             "message": ""
                         },
                         {
@@ -514,7 +922,7 @@
                             "column": 58,
                             "durationMicroseconds": 0,
                             "functionName": "selected",
-                            "line": 291,
+                            "line": 531,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -522,7 +930,7 @@
                             "column": 57,
                             "durationMicroseconds": 0,
                             "functionName": "hovered",
-                            "line": 293,
+                            "line": 533,
                             "message": "Cannot load property hoveredObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -530,7 +938,7 @@
                             "column": 55,
                             "durationMicroseconds": 0,
                             "functionName": "muted",
-                            "line": 295,
+                            "line": 535,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -538,7 +946,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 300,
+                            "line": 540,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -546,7 +954,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 305,
+                            "line": 545,
                             "message": ""
                         },
                         {
@@ -554,7 +962,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "scale",
-                            "line": 306,
+                            "line": 546,
                             "message": ""
                         },
                         {
@@ -562,7 +970,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 298,
+                            "line": 538,
                             "message": ""
                         },
                         {
@@ -570,7 +978,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 308,
+                            "line": 548,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -578,7 +986,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 325,
+                            "line": 561,
                             "message": ""
                         },
                         {
@@ -586,7 +994,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 334,
+                            "line": 570,
                             "message": "Cannot load property side from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::modelData with type QVariant."
                         },
                         {
@@ -594,7 +1002,7 @@
                             "column": 61,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 339,
+                            "line": 575,
                             "message": ""
                         },
                         {
@@ -602,7 +1010,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 343,
+                            "line": 579,
                             "message": ""
                         },
                         {
@@ -610,7 +1018,7 @@
                             "column": 61,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 344,
+                            "line": 580,
                             "message": ""
                         },
                         {
@@ -618,7 +1026,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 348,
+                            "line": 584,
                             "message": ""
                         },
                         {
@@ -626,7 +1034,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 349,
+                            "line": 585,
                             "message": "Cannot load property name from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::modelData with type QVariant."
                         },
                         {
@@ -634,7 +1042,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 350,
+                            "line": 586,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -642,7 +1050,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 354,
+                            "line": 590,
                             "message": ""
                         },
                         {
@@ -650,7 +1058,7 @@
                             "column": 54,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 352,
+                            "line": 588,
                             "message": ""
                         },
                         {
@@ -658,7 +1066,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 358,
+                            "line": 594,
                             "message": ""
                         },
                         {
@@ -666,7 +1074,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 359,
+                            "line": 595,
                             "message": "Cannot load property id from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::modelData with type QVariant."
                         },
                         {
@@ -674,7 +1082,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 360,
+                            "line": 596,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -682,7 +1090,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 363,
+                            "line": 599,
                             "message": ""
                         },
                         {
@@ -690,7 +1098,7 @@
                             "column": 58,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 370,
+                            "line": 606,
                             "message": ""
                         },
                         {
@@ -698,7 +1106,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 371,
+                            "line": 607,
                             "message": "Cannot load property mpps from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::modelData with type QVariant."
                         },
                         {
@@ -706,7 +1114,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 372,
+                            "line": 608,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -714,7 +1122,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 375,
+                            "line": 611,
                             "message": ""
                         },
                         {
@@ -722,7 +1130,7 @@
                             "column": 61,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 369,
+                            "line": 605,
                             "message": ""
                         },
                         {
@@ -730,7 +1138,7 @@
                             "column": 50,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 374,
+                            "line": 610,
                             "message": ""
                         },
                         {
@@ -738,7 +1146,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "onEntered",
-                            "line": 385,
+                            "line": 621,
                             "message": "Type (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant does not have a property hoveredObject for writing"
                         },
                         {
@@ -746,7 +1154,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "onExited",
-                            "line": 386,
+                            "line": 622,
                             "message": "Cannot load property hoveredObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml)::appState with type QVariant."
                         },
                         {
@@ -754,7 +1162,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 391,
+                            "line": 627,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -762,7 +1170,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 382,
+                            "line": 618,
                             "message": ""
                         },
                         {
@@ -770,15 +1178,15 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "target",
-                            "line": 400,
+                            "line": 636,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 9,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "onSelectedObjectChanged",
-                            "line": 402,
+                            "line": 638,
                             "message": ""
                         },
                         {
@@ -786,7 +1194,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 417,
+                            "line": 673,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -794,7 +1202,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 423,
+                            "line": 679,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -802,7 +1210,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 424,
+                            "line": 680,
                             "message": "Could not find signal \"triggered\"."
                         },
                         {
@@ -810,7 +1218,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 428,
+                            "line": 684,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -818,7 +1226,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 429,
+                            "line": 685,
                             "message": "Could not find signal \"triggered\"."
                         },
                         {
@@ -826,7 +1234,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 433,
+                            "line": 689,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -834,7 +1242,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 434,
+                            "line": 690,
                             "message": "Could not find signal \"triggered\"."
                         },
                         {
@@ -842,7 +1250,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 438,
+                            "line": 694,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -850,7 +1258,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 439,
+                            "line": 695,
                             "message": "Could not find signal \"triggered\"."
                         },
                         {
@@ -858,7 +1266,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 443,
+                            "line": 699,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -866,7 +1274,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 444,
+                            "line": 700,
                             "message": "Could not find signal \"triggered\"."
                         },
                         {
@@ -874,7 +1282,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 469,
+                            "line": 725,
                             "message": ""
                         },
                         {
@@ -882,7 +1290,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 472,
+                            "line": 728,
                             "message": ""
                         },
                         {
@@ -890,7 +1298,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 476,
+                            "line": 732,
                             "message": "Could not find property \"width\"."
                         },
                         {
@@ -898,7 +1306,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 477,
+                            "line": 733,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -906,7 +1314,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "active",
-                            "line": 478,
+                            "line": 734,
                             "message": ""
                         },
                         {
@@ -914,7 +1322,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 479,
+                            "line": 735,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -922,7 +1330,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 483,
+                            "line": 739,
                             "message": "Could not find property \"visible\"."
                         },
                         {
@@ -930,7 +1338,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 485,
+                            "line": 741,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -938,7 +1346,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "active",
-                            "line": 486,
+                            "line": 742,
                             "message": ""
                         },
                         {
@@ -946,7 +1354,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 487,
+                            "line": 743,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -954,7 +1362,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 491,
+                            "line": 747,
                             "message": "Could not find property \"width\"."
                         },
                         {
@@ -962,7 +1370,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 492,
+                            "line": 748,
                             "message": "Could not find property \"text\"."
                         },
                         {
@@ -970,7 +1378,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "active",
-                            "line": 493,
+                            "line": 749,
                             "message": ""
                         },
                         {
@@ -978,7 +1386,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 494,
+                            "line": 750,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -986,7 +1394,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 506,
+                            "line": 762,
                             "message": "Cannot access value for name segment"
                         },
                         {
@@ -994,7 +1402,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 507,
+                            "line": 763,
                             "message": "Cannot access value for name segment"
                         },
                         {
@@ -1002,7 +1410,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 508,
+                            "line": 764,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -1010,7 +1418,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 512,
+                            "line": 768,
                             "message": "Cannot access value for name segment"
                         },
                         {
@@ -1018,7 +1426,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 513,
+                            "line": 769,
                             "message": ""
                         },
                         {
@@ -1026,7 +1434,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 514,
+                            "line": 770,
                             "message": ""
                         },
                         {
@@ -1034,7 +1442,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 515,
+                            "line": 771,
                             "message": "Cannot access value for name segment"
                         },
                         {
@@ -1042,7 +1450,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 519,
+                            "line": 775,
                             "message": ""
                         },
                         {
@@ -1050,7 +1458,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 517,
+                            "line": 773,
                             "message": "Cannot access value for name segment"
                         }
                     ],

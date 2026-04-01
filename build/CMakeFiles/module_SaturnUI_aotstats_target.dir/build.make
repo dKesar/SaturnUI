@@ -73,6 +73,7 @@ CMakeFiles/module_SaturnUI_aotstats_target: .rcc/qmlcache/module_SaturnUI.aotsta
 .rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats
 .rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.aotstats
 .rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.aotstats
+.rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats
 .rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.aotstats
 .rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.aotstats
 .rcc/qmlcache/module_SaturnUI.aotstats: .rcc/qmlcache/module_SaturnUI.aotstatslist
@@ -157,13 +158,26 @@ CMakeFiles/module_SaturnUI_aotstats_target: .rcc/qmlcache/module_SaturnUI.aotsta
 .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats
 
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: SaturnUI/SaturnUI.qmltypes
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: SaturnUI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats"
+	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
+	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/RightReferencePanel.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
+
+.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats
+
 .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
 .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/Toolbar.qml
 .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
 .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
 .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp: SaturnUI/SaturnUI.qmltypes
 .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp: SaturnUI/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.aotstats"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
 	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/Toolbar.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/Toolbar.qml
 
@@ -182,6 +196,8 @@ module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/GlassPane
 module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.aotstats
 module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
 module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats
+module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
+module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats
 module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp
 module_SaturnUI_aotstats_target: .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.aotstats
 module_SaturnUI_aotstats_target: .rcc/qmlcache/module_SaturnUI.aotstats

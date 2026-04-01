@@ -7,5 +7,6 @@
 /SaturnUI/SaturnUI/qml/components/MapCanvas.qml
 /SaturnUI/SaturnUI/qml/components/BottomSheet.qml
 /SaturnUI/SaturnUI/qml/components/GlassPanel.qml
+/SaturnUI/SaturnUI/qml/components/RightReferencePanel.qml
 /SaturnUI/SaturnUI/qml/components/ContextMenuMap.qml
 /SaturnUI/SaturnUI/qml/components/ContextMenuObject.qml

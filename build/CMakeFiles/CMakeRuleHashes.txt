@@ -11,6 +11,7 @@ c8a7c4c53582540d328c2ba7c22265fa .rcc/qmlcache/SaturnUI_qml/components/ContextMe
 e4809eb1fded7456e93afc11477f6ba7 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp
 aab8da5991f9266a071800d3280bab19 .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp
 4cbc3a5cff7e720ad3206f6888ebd709 .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
+87cdb867930c6a4c6d2a0bd9a79f69b3 .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
 f416dd13124eeb08b867a828a94592bd .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp
 1c16e174695d23836f8bcbb866e24ea9 .rcc/qmlcache/SaturnUI_qmlcache_loader.cpp
 0dea08b17ccadf0f422c8bd4a7a66841 .rcc/qmlcache/all_aotstats.aotstats

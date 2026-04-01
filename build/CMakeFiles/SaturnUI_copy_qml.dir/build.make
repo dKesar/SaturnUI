@@ -74,6 +74,7 @@ CMakeFiles/SaturnUI_copy_qml: .qt/SaturnUI_qml.txt
 .qt/SaturnUI_qml.txt: /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml
 .qt/SaturnUI_qml.txt: /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
 .qt/SaturnUI_qml.txt: /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml
+.qt/SaturnUI_qml.txt: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
 .qt/SaturnUI_qml.txt: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
 .qt/SaturnUI_qml.txt: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying SaturnUI qml sources into build dir"

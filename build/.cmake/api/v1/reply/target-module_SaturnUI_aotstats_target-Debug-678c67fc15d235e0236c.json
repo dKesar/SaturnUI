@@ -91,7 +91,8 @@
 				11,
 				12,
 				13,
-				14
+				14,
+				15
 			]
 		}
 	],
@@ -149,6 +150,12 @@
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.rule",
 			"sourceGroupIndex" : 1
 		},
 		{

@@ -6,6 +6,7 @@ Toolbar 1.0 qml/components/Toolbar.qml
 MapCanvas 1.0 qml/components/MapCanvas.qml
 BottomSheet 1.0 qml/components/BottomSheet.qml
 GlassPanel 1.0 qml/components/GlassPanel.qml
+RightReferencePanel 1.0 qml/components/RightReferencePanel.qml
 ContextMenuMap 1.0 qml/components/ContextMenuMap.qml
 ContextMenuObject 1.0 qml/components/ContextMenuObject.qml
 depends QtQuick

@@ -553,6 +553,30 @@ build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s
 .PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s
 
+build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.o
+
+# target to build an object file
+build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
+
+build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.i: build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
+
+build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.s: build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
+
 build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o
 .PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.o
 
@@ -701,6 +725,9 @@ help:
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.o"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.i"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.s"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.o"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.i"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.s"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.o"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.i"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.s"

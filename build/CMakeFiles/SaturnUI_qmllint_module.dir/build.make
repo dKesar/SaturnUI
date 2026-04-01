@@ -72,6 +72,7 @@ CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/compone
 CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml
 CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
 CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml
+CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
 CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
 CMakeFiles/SaturnUI_qmllint_module: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml
 CMakeFiles/SaturnUI_qmllint_module: .rcc/qmllint/SaturnUI_module.rsp

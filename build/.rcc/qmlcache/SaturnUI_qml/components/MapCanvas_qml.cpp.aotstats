@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 27,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 5000,
                             "functionName": "objects",
                             "line": 11,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
@@ -200,7 +200,7 @@
                         {
                             "codegenResult": 0,
                             "column": 16,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "y",
                             "line": 168,
                             "message": ""
@@ -208,7 +208,7 @@
                         {
                             "codegenResult": 2,
                             "column": 22,
-                            "durationMicroseconds": 10000,
+                            "durationMicroseconds": 23000,
                             "functionName": "onPaint",
                             "line": 176,
                             "message": "Cannot load property length from call to method ambientGlowObjects, returning QVariant."
@@ -240,7 +240,7 @@
                         {
                             "codegenResult": 2,
                             "column": 22,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 13000,
                             "functionName": "onPaint",
                             "line": 290,
                             "message": "Cannot load property length from call to method filteredObjects, returning QVariant."
@@ -264,7 +264,7 @@
                         {
                             "codegenResult": 2,
                             "column": 22,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onPaint",
                             "line": 322,
                             "message": "Cannot load property length from call to method coverageObjects, returning QVariant."
@@ -376,7 +376,7 @@
                         {
                             "codegenResult": 2,
                             "column": 50,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 2000,
                             "functionName": "selected",
                             "line": 388,
                             "message": "Cannot load property selectedObject from (component in /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml)::appState with type QVariant."
@@ -1024,7 +1024,7 @@
                         {
                             "codegenResult": 0,
                             "column": 9,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 2000,
                             "functionName": "onSearchTextChanged",
                             "line": 656,
                             "message": ""

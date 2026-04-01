@@ -11,6 +11,8 @@ file(REMOVE_RECURSE
   ".rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.aotstats"
   ".rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp"
   ".rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats"
+  ".rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp"
+  ".rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats"
   ".rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp"
   ".rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.aotstats"
   ".rcc/qmlcache/module_SaturnUI.aotstats"

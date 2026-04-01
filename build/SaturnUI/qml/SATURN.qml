@@ -127,6 +127,39 @@ Window {
         { "name": "Восточный район", "lat": 55.7670, "lon": 37.7300 }
     ]
 
+    property var referenceTreeData: [
+        {
+            "id": "countries",
+            "label": "Countries",
+            "children": [
+                {
+                    "id": "russia",
+                    "label": "Russia",
+                    "children": [
+                        { "id": "moscow", "label": "Moscow" },
+                        { "id": "saint-petersburg", "label": "Saint Petersburg" }
+                    ]
+                },
+                {
+                    "id": "germany",
+                    "label": "Germany",
+                    "children": [
+                        { "id": "berlin", "label": "Berlin" },
+                        { "id": "hamburg", "label": "Hamburg" }
+                    ]
+                },
+                {
+                    "id": "france",
+                    "label": "France",
+                    "children": [
+                        { "id": "paris", "label": "Paris" },
+                        { "id": "macron", "label": "Macron" }
+                    ]
+                }
+            ]
+        }
+    ]
+
     QtObject {
         id: appState
 
@@ -253,6 +286,15 @@ Window {
             backdropSource: mapCanvas.sceneContent
         }
 
+        RightReferencePanel {
+            id: referencePanel
+            anchors.fill: parent
+            z: 45
+            topInset: topBar.y + topBar.height + 8
+            backdropSource: mapCanvas.sceneContent
+            treeData: root.referenceTreeData
+        }
+
         BottomSheet {
             id: bottomSheet
             anchors.fill: parent
@@ -262,6 +304,8 @@ Window {
             objects: root.mapObjects
             visibleCount: root.visibleObjectCount()
             averageMppsValue: root.averageMpps()
+            topInset: topBar.y + topBar.height + 8
+            rightReservedWidth: referencePanel.reservedWidth
             backdropSource: mapCanvas.sceneContent
         }
     }

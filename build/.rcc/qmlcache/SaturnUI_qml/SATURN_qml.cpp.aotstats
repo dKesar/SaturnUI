@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 30,
-                            "durationMicroseconds": 2000,
+                            "durationMicroseconds": 3000,
                             "functionName": "mapObjects",
                             "line": 16,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
@@ -23,10 +23,18 @@
                         },
                         {
                             "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "referenceTreeData",
+                            "line": 130,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "objectVisible",
-                            "line": 175,
+                            "line": 208,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -34,7 +42,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "visibleObjectCount",
-                            "line": 196,
+                            "line": 229,
                             "message": "Cannot load property length from (component in /Users/quasar/Documents/SaturnUI/qml/SATURN.qml)::mapObjects with type QVariant."
                         },
                         {
@@ -42,7 +50,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "averageMpps",
-                            "line": 205,
+                            "line": 238,
                             "message": "Cannot load property length from (component in /Users/quasar/Documents/SaturnUI/qml/SATURN.qml)::mapObjects with type QVariant."
                         },
                         {
@@ -50,7 +58,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "selectedObjects",
-                            "line": 151,
+                            "line": 184,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -58,7 +66,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "lastContextLon",
-                            "line": 152,
+                            "line": 185,
                             "message": ""
                         },
                         {
@@ -66,7 +74,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "lastContextLat",
-                            "line": 153,
+                            "line": 186,
                             "message": ""
                         },
                         {
@@ -74,7 +82,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "selectObject",
-                            "line": 156,
+                            "line": 189,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -82,7 +90,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "clearSelection",
-                            "line": 166,
+                            "line": 199,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -90,7 +98,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 227,
+                            "line": 260,
                             "message": ""
                         },
                         {
@@ -98,7 +106,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 231,
+                            "line": 264,
                             "message": ""
                         },
                         {
@@ -106,7 +114,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "appState",
-                            "line": 236,
+                            "line": 269,
                             "message": ""
                         },
                         {
@@ -114,7 +122,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "objects",
-                            "line": 237,
+                            "line": 270,
                             "message": ""
                         },
                         {
@@ -122,7 +130,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "labels",
-                            "line": 238,
+                            "line": 271,
                             "message": ""
                         },
                         {
@@ -130,7 +138,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onInteractionActivity",
-                            "line": 239,
+                            "line": 272,
                             "message": ""
                         },
                         {
@@ -138,7 +146,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 235,
+                            "line": 268,
                             "message": ""
                         },
                         {
@@ -146,7 +154,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 248,
+                            "line": 281,
                             "message": ""
                         },
                         {
@@ -154,7 +162,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "appState",
-                            "line": 252,
+                            "line": 285,
                             "message": ""
                         },
                         {
@@ -162,7 +170,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "backdropSource",
-                            "line": 253,
+                            "line": 286,
                             "message": ""
                         },
                         {
@@ -170,7 +178,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 249,
+                            "line": 282,
                             "message": ""
                         },
                         {
@@ -178,39 +186,15 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 251,
+                            "line": 284,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "appState",
-                            "line": 261,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 22,
-                            "durationMicroseconds": 0,
-                            "functionName": "objects",
-                            "line": 262,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "visibleCount",
-                            "line": 263,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "averageMppsValue",
-                            "line": 264,
+                            "functionName": "topInset",
+                            "line": 293,
                             "message": ""
                         },
                         {
@@ -218,7 +202,15 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "backdropSource",
-                            "line": 265,
+                            "line": 294,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "treeData",
+                            "line": 295,
                             "message": ""
                         },
                         {
@@ -226,7 +218,71 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 258,
+                            "line": 291,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "appState",
+                            "line": 303,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "objects",
+                            "line": 304,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "visibleCount",
+                            "line": 305,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "averageMppsValue",
+                            "line": 306,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "topInset",
+                            "line": 307,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "rightReservedWidth",
+                            "line": 308,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "backdropSource",
+                            "line": 309,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 300,
                             "message": ""
                         },
                         {
@@ -234,7 +290,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onActivated",
-                            "line": 271,
+                            "line": 315,
                             "message": ""
                         },
                         {
@@ -242,7 +298,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onActivated",
-                            "line": 276,
+                            "line": 320,
                             "message": ""
                         },
                         {
@@ -250,7 +306,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onActivated",
-                            "line": 281,
+                            "line": 325,
                             "message": ""
                         }
                     ],

@@ -12,6 +12,8 @@ set(src_and_dest_list
     "/Users/quasar/Documents/SaturnUI/build/SaturnUI/qml/components/BottomSheet.qml"
     "/Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml"
     "/Users/quasar/Documents/SaturnUI/build/SaturnUI/qml/components/GlassPanel.qml"
+    "/Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml"
+    "/Users/quasar/Documents/SaturnUI/build/SaturnUI/qml/components/RightReferencePanel.qml"
     "/Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml"
     "/Users/quasar/Documents/SaturnUI/build/SaturnUI/qml/components/ContextMenuMap.qml"
     "/Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml"

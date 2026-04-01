@@ -10,32 +10,159 @@ Item {
     property int visibleCount: 0
     property int averageMppsValue: 0
     property Item backdropSource
+    property real topInset: 80
+    property real rightReservedWidth: 0
 
     property string sheetState: "medium"
+    property string previousExpandedState: "medium"
+    property string dockMode: "bottom"
     property bool dragging: false
     property real dragVelocity: 0
+    property string currentDockHint: ""
 
-    function sheetTopForState(stateName) {
+    property real floatX: 0
+    property real floatY: 0
+    property real floatWidth: 700
+    property real floatHeight: 420
+
+    readonly property real safeMargin: 16
+    readonly property real dockMargin: 8
+    readonly property real edgeDockThreshold: 124
+    readonly property real headerDragHeight: 96
+    readonly property real sideDockWidth: 360
+    readonly property real collapsedHeaderHeight: 84
+    readonly property real collapsedSideWidth: 220
+
+    function visibleHeightForState(stateName) {
         if (stateName === "expanded")
-            return height * 0.10
+            return Math.max(380, height * 0.88)
         if (stateName === "collapsed")
-            return height * 0.80
-        return height * 0.50
+            return collapsedHeaderHeight
+        return Math.max(300, height * 0.50)
     }
 
-    function nearestState(value) {
-        var collapsed = sheetTopForState("collapsed")
-        var medium = sheetTopForState("medium")
-        var expanded = sheetTopForState("expanded")
-        var collapsedDistance = Math.abs(value - collapsed)
-        var mediumDistance = Math.abs(value - medium)
-        var expandedDistance = Math.abs(value - expanded)
+    function sideWidthForState(stateName) {
+        if (stateName === "collapsed")
+            return collapsedSideWidth
+        return Math.min(sideDockWidth, width * 0.34)
+    }
 
-        if (expandedDistance <= mediumDistance && expandedDistance <= collapsedDistance)
-            return "expanded"
-        if (collapsedDistance <= mediumDistance && collapsedDistance <= expandedDistance)
-            return "collapsed"
-        return "medium"
+    function floatingExpandedWidth() {
+        return Math.min(700, width - safeMargin * 2 - rightReservedWidth)
+    }
+
+    function floatingExpandedHeight() {
+        return Math.min(420, height - topInset - safeMargin)
+    }
+
+    function isCollapsed() {
+        return sheetState === "collapsed"
+    }
+
+    function applyFloatingSizeForState() {
+        if (sheetState === "collapsed") {
+            floatWidth = Math.min(360, width - safeMargin * 2 - rightReservedWidth)
+            floatHeight = collapsedHeaderHeight
+        } else {
+            floatWidth = Math.max(floatWidth, floatingExpandedWidth())
+            floatHeight = Math.max(floatHeight, floatingExpandedHeight())
+        }
+        clampFloatingRect()
+    }
+
+    function toggleCollapsed() {
+        if (sheetState === "collapsed") {
+            sheetState = previousExpandedState
+            if (dockMode === "floating")
+                applyFloatingSizeForState()
+            return
+        }
+
+        previousExpandedState = sheetState === "expanded" ? "expanded" : "medium"
+        sheetState = "collapsed"
+        if (dockMode === "floating")
+            applyFloatingSizeForState()
+    }
+
+    function availableWidth() {
+        return Math.max(320, width - safeMargin * 2 - rightReservedWidth)
+    }
+
+    function dockRect(modeName) {
+        var panelHeight = visibleHeightForState(sheetState)
+        var bottomWidth = Math.min(700, availableWidth())
+        var centeredX = dockMargin + Math.max(0, (availableWidth() - bottomWidth) / 2)
+
+        if (modeName === "top") {
+            return Qt.rect(centeredX,
+                           topInset + dockMargin,
+                           bottomWidth,
+                           Math.min(panelHeight, height - topInset - safeMargin))
+        }
+
+        if (modeName === "left") {
+            return Qt.rect(dockMargin,
+                           topInset + dockMargin,
+                           sideWidthForState(sheetState),
+                           Math.max(280, height - topInset - safeMargin - dockMargin))
+        }
+
+        if (modeName === "right") {
+            var rightWidth = sideWidthForState(sheetState)
+            return Qt.rect(Math.max(dockMargin, width - rightReservedWidth - rightWidth - dockMargin),
+                           topInset + dockMargin,
+                           rightWidth,
+                           Math.max(280, height - topInset - safeMargin - dockMargin))
+        }
+
+        return Qt.rect(centeredX,
+                       height - panelHeight - dockMargin,
+                       bottomWidth,
+                       panelHeight)
+    }
+
+    function currentRect() {
+        if (dockMode === "floating") {
+            var currentFloatWidth = sheetState === "collapsed"
+                ? Math.min(floatWidth, 360)
+                : floatWidth
+            var currentFloatHeight = sheetState === "collapsed"
+                ? collapsedHeaderHeight
+                : floatHeight
+            return Qt.rect(floatX, floatY, currentFloatWidth, currentFloatHeight)
+        }
+        return dockRect(dockMode)
+    }
+
+    function clampFloatingRect() {
+        floatWidth = Math.max(sheetState === "collapsed" ? collapsedSideWidth : 320,
+                              Math.min(floatWidth, width - safeMargin * 2 - rightReservedWidth))
+        floatHeight = Math.max(sheetState === "collapsed" ? collapsedHeaderHeight : 260,
+                               Math.min(floatHeight, height - topInset - safeMargin))
+        floatX = Math.max(safeMargin, Math.min(floatX, width - rightReservedWidth - floatWidth - safeMargin))
+        floatY = Math.max(topInset + dockMargin, Math.min(floatY, height - floatHeight - safeMargin))
+    }
+
+    function adoptCurrentRectAsFloating() {
+        var rect = currentRect()
+        floatX = rect.x
+        floatY = rect.y
+        floatWidth = rect.width
+        floatHeight = rect.height
+        clampFloatingRect()
+    }
+
+    function updateDockHintForPoint(xPos, yPos) {
+        if (yPos <= topInset + edgeDockThreshold)
+            currentDockHint = "top"
+        else if (xPos <= edgeDockThreshold)
+            currentDockHint = "left"
+        else if (xPos >= width - rightReservedWidth - edgeDockThreshold)
+            currentDockHint = "right"
+        else if (yPos >= height - edgeDockThreshold)
+            currentDockHint = "bottom"
+        else
+            currentDockHint = ""
     }
 
     function objectVisible(objectData) {
@@ -74,41 +201,93 @@ Item {
         return -1
     }
 
+    Rectangle {
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        height: root.edgeDockThreshold
+        color: "#ffffff"
+        opacity: root.dragging && root.currentDockHint === "bottom" ? 0.05 : 0.0
+
+        Behavior on opacity { NumberAnimation { duration: 120 } }
+    }
+
+    Rectangle {
+        anchors.left: parent.left
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        width: root.edgeDockThreshold
+        color: "#ffffff"
+        opacity: root.dragging && root.currentDockHint === "left" ? 0.05 : 0.0
+
+        Behavior on opacity { NumberAnimation { duration: 120 } }
+    }
+
+    Rectangle {
+        anchors.right: parent.right
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        width: root.edgeDockThreshold
+        color: "#ffffff"
+        opacity: root.dragging && root.currentDockHint === "right" ? 0.05 : 0.0
+
+        Behavior on opacity { NumberAnimation { duration: 120 } }
+    }
+
+    Rectangle {
+        anchors.left: parent.left
+        anchors.right: parent.right
+        y: root.topInset
+        height: root.edgeDockThreshold
+        color: "#ffffff"
+        opacity: root.dragging && root.currentDockHint === "top" ? 0.05 : 0.0
+
+        Behavior on opacity { NumberAnimation { duration: 120 } }
+    }
+
     GlassPanel {
         id: sheet
 
-        width: Math.min(root.width, 700)
-        height: root.height
-        x: (root.width - width) / 2
-        y: root.sheetTopForState(root.sheetState)
+        x: root.currentRect().x
+        y: root.currentRect().y
+        width: root.currentRect().width
+        height: root.currentRect().height
         radius: 24
         padding: 0
         backdropSource: root.backdropSource
         surfaceColor: "#141c24"
         surfaceOpacity: root.dragging ? 0.58 : root.appState.controlsVisible ? 0.55 : 0.50
-        shadowOpacity: root.dragging ? 0.15 : 0.08
+        shadowOpacity: root.dockMode === "floating" || root.dragging ? 0.15 : 0.08
         highlightOpacity: root.dragging ? 0.08 : 0.05
         opacity: root.appState.controlsVisible ? 1 : 0.62
         scale: root.appState.controlsVisible ? 1 : 0.996
 
+        Behavior on x {
+            enabled: !root.dragging
+            SpringAnimation { spring: 3.1; damping: 0.34 }
+        }
+
         Behavior on y {
             enabled: !root.dragging
-            SpringAnimation {
-                spring: 3.1
-                damping: 0.34
-            }
+            SpringAnimation { spring: 3.1; damping: 0.34 }
+        }
+
+        Behavior on width {
+            enabled: !root.dragging
+            SpringAnimation { spring: 3.0; damping: 0.35 }
+        }
+
+        Behavior on height {
+            enabled: !root.dragging
+            SpringAnimation { spring: 3.0; damping: 0.35 }
         }
 
         Behavior on opacity {
-            NumberAnimation {
-                duration: 260
-            }
+            NumberAnimation { duration: 260 }
         }
 
         Behavior on scale {
-            NumberAnimation {
-                duration: 260
-            }
+            NumberAnimation { duration: 260 }
         }
 
         Item {
@@ -120,21 +299,40 @@ Item {
                 anchors.left: parent.left
                 anchors.right: parent.right
                 anchors.top: parent.top
-                height: 38
+                height: Math.min(root.headerDragHeight, parent.height)
                 cursorShape: Qt.OpenHandCursor
+                hoverEnabled: true
+                acceptedButtons: Qt.LeftButton
+                preventStealing: true
 
-                property real startY: 0
-                property real startSheetY: 0
-                property real lastY: 0
+                property real startRootX: 0
+                property real startRootY: 0
+                property real startPanelX: 0
+                property real startPanelY: 0
+                property string startDockMode: ""
+                property real lastRootX: 0
                 property real lastTimestamp: 0
+                property bool promotedToFloating: false
 
                 onPressed: function(mouse) {
+                    var point = dragArea.mapToItem(root, mouse.x, mouse.y)
+                    startRootX = point.x
+                    startRootY = point.y
+                    startDockMode = root.dockMode
+                    promotedToFloating = root.dockMode === "floating"
                     root.dragging = true
-                    startY = mouse.y
-                    startSheetY = sheet.y
-                    lastY = mouse.y
-                    lastTimestamp = Date.now()
+                    root.currentDockHint = ""
                     root.dragVelocity = 0
+                    lastRootX = point.x
+                    lastTimestamp = Date.now()
+
+                    if (root.dockMode === "floating")
+                        root.clampFloatingRect()
+                    else
+                        root.adoptCurrentRectAsFloating()
+
+                    startPanelX = root.floatX
+                    startPanelY = root.floatY
                     root.appState.controlsVisible = true
                 }
 
@@ -142,26 +340,41 @@ Item {
                     if (!pressed)
                         return
 
+                    var point = dragArea.mapToItem(root, mouse.x, mouse.y)
+                    var dx = point.x - startRootX
+                    var dy = point.y - startRootY
                     var now = Date.now()
                     var deltaTime = Math.max(1, now - lastTimestamp)
-                    root.dragVelocity = (mouse.y - lastY) / deltaTime
-                    lastY = mouse.y
+                    root.dragVelocity = (point.x - lastRootX) / deltaTime
+                    lastRootX = point.x
                     lastTimestamp = now
 
-                    var nextY = startSheetY + (mouse.y - startY)
-                    sheet.y = Math.max(root.sheetTopForState("expanded"),
-                                       Math.min(root.sheetTopForState("collapsed"), nextY))
+                    if (!promotedToFloating && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
+                        root.dockMode = "floating"
+                        promotedToFloating = true
+                    }
+
+                    if (root.dockMode === "floating") {
+                        root.floatX = startPanelX + dx
+                        root.floatY = startPanelY + dy
+                        root.clampFloatingRect()
+                        root.updateDockHintForPoint(point.x, point.y)
+                    }
                 }
 
                 onReleased: {
                     root.dragging = false
 
-                    if (root.dragVelocity < -0.50)
-                        root.sheetState = sheet.y < root.sheetTopForState("medium") ? "expanded" : "medium"
-                    else if (root.dragVelocity > 0.50)
-                        root.sheetState = sheet.y > root.sheetTopForState("medium") ? "collapsed" : "medium"
-                    else
-                        root.sheetState = root.nearestState(sheet.y)
+                    if (root.currentDockHint !== "") {
+                        root.dockMode = root.currentDockHint
+                    } else if (promotedToFloating) {
+                        root.dockMode = "floating"
+                        root.clampFloatingRect()
+                    } else {
+                        root.dockMode = startDockMode
+                    }
+
+                    root.currentDockHint = ""
                 }
             }
 
@@ -189,7 +402,7 @@ Item {
                     spacing: 12
 
                     Column {
-                        width: Math.max(0, parent.width - 60)
+                        width: Math.max(0, parent.width - 96)
                         spacing: 2
 
                         Text {
@@ -212,6 +425,29 @@ Item {
                             lineHeight: 1.18
                             elide: Text.ElideRight
                         }
+                    }
+
+                    Button {
+                        id: collapseButton
+
+                        anchors.verticalCenter: parent.verticalCenter
+                        implicitWidth: 30
+                        implicitHeight: 30
+                        flat: true
+                        background: Rectangle {
+                            radius: 15
+                            color: "#ffffff"
+                            opacity: collapseButton.down ? 0.09 : collapseButton.hovered ? 0.06 : 0.04
+                        }
+                        contentItem: Text {
+                            text: root.sheetState === "collapsed" ? "+" : "−"
+                            horizontalAlignment: Text.AlignHCenter
+                            verticalAlignment: Text.AlignVCenter
+                            color: "#dce4ed"
+                            font.pixelSize: 15
+                            font.weight: Font.Medium
+                        }
+                        onClicked: root.toggleCollapsed()
                     }
 
                     Button {
@@ -240,6 +476,8 @@ Item {
                 Flow {
                     width: parent.width
                     spacing: 5
+                    visible: root.sheetState !== "collapsed"
+                    opacity: visible ? 1 : 0
 
                     SegmentedPill {
                         leftText: "Point"
@@ -269,6 +507,8 @@ Item {
 
                     width: parent.width
                     height: Math.max(0, parent.height - y)
+                    visible: root.sheetState !== "collapsed"
+                    opacity: visible ? 1 : 0
                     clip: true
                     spacing: 2
                     model: root.visibleObjects()
@@ -310,15 +550,11 @@ Item {
                                 : "transparent"
 
                             Behavior on scale {
-                                NumberAnimation {
-                                    duration: 160
-                                }
+                                NumberAnimation { duration: 160 }
                             }
 
                             Behavior on opacity {
-                                NumberAnimation {
-                                    duration: 180
-                                }
+                                NumberAnimation { duration: 180 }
                             }
 
                             Row {
@@ -403,10 +639,30 @@ Item {
             var index = root.selectedVisibleIndex()
             if (index >= 0) {
                 objectsList.positionViewAtIndex(index, ListView.Contain)
-                if (root.sheetState === "collapsed")
+                if (root.dockMode === "bottom" && root.sheetState === "collapsed")
                     root.sheetState = "medium"
             }
         }
+    }
+
+    onWidthChanged: {
+        if (dockMode === "floating")
+            clampFloatingRect()
+    }
+
+    onHeightChanged: {
+        if (dockMode === "floating")
+            clampFloatingRect()
+    }
+
+    onRightReservedWidthChanged: {
+        if (dockMode === "floating")
+            clampFloatingRect()
+    }
+
+    onDockModeChanged: {
+        if (dockMode === "floating")
+            applyFloatingSizeForState()
     }
 
     Menu {
