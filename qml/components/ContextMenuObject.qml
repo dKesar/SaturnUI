@@ -5,6 +5,7 @@ Menu {
     id: root
 
     property var appState
+    property var agentHub
     property var objectData
 
     background: Rectangle {
@@ -15,34 +16,34 @@ Menu {
     }
 
     MenuItem {
-        text: objectData ? "Выбрать " + objectData.name : "Выбрать объект"
+        text: root.objectData ? "Выбрать " + root.objectData.name : "Выбрать объект"
         onTriggered: {
-            if (objectData)
-                appState.selectObject(objectData)
+            if (root.objectData)
+                root.agentHub.selectionAgent.selectObject(root.objectData)
         }
     }
 
     MenuItem {
         text: "Показать карточку объекта"
-        onTriggered: appState.statusMessage = objectData
-            ? "Открыта карточка объекта: " + objectData.name
+        onTriggered: root.appState.statusMessage = root.objectData
+            ? "Открыта карточка объекта: " + root.objectData.name
             : "Карточка объекта"
     }
 
     MenuItem {
         text: "Построить маршрут"
-        onTriggered: appState.statusMessage = objectData
-            ? "Маршрут к " + objectData.name + " пока заглушка"
+        onTriggered: root.appState.statusMessage = root.objectData
+            ? "Маршрут к " + root.objectData.name + " пока заглушка"
             : "Маршрут пока заглушка"
     }
 
     MenuSeparator {}
 
     MenuItem {
-        text: objectData ? "МППС " + objectData.mpps : "МППС"
+        text: root.objectData ? "МППС " + root.objectData.mpps : "МППС"
     }
 
     MenuItem {
-        text: objectData ? "Источник " + objectData.source : "Источник"
+        text: root.objectData ? "Источник " + root.objectData.source : "Источник"
     }
 }

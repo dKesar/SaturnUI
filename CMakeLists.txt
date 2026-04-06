@@ -10,6 +10,12 @@ qt_standard_project_setup(REQUIRES 6.5)
 
 qt_add_executable(SaturnUI
     main.cpp
+    src/SaturnArchitecture.cpp
+    src/SaturnArchitecture.h
+    src/SaturnMapRuntime.cpp
+    src/SaturnMapRuntime.h
+    src/SaturnPanelSystem.cpp
+    src/SaturnPanelSystem.h
 )
 
 qt_add_qml_module(SaturnUI
@@ -20,9 +26,10 @@ qt_add_qml_module(SaturnUI
         qml/SATURN.qml
         qml/components/Toolbar.qml
         qml/components/MapCanvas.qml
-        qml/components/BottomSheet.qml
+        qml/components/BottomStatusBar.qml
         qml/components/GlassPanel.qml
-        qml/components/RightReferencePanel.qml
+        qml/components/ReferenceSidebar.qml
+        qml/components/RightSidebar.qml
         qml/components/ContextMenuMap.qml
         qml/components/ContextMenuObject.qml
 )

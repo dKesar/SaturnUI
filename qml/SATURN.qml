@@ -1,3 +1,4 @@
+pragma ComponentBehavior: Bound
 import QtQuick 2.15
 import QtQuick.Window 2.15
 import "components"
@@ -10,318 +11,255 @@ Window {
     height: 920
     minimumWidth: 1180
     minimumHeight: 760
-    title: "Saturn GIS"
+    title: "САТУРН"
     color: "#0B0F14"
 
-    property var mapObjects: [
-        {
-            "id": "fr-101",
-            "name": "Группа Север-1",
-            "side": "friendly",
-            "kind": "unit",
-            "lat": 55.8031,
-            "lon": 37.5287,
-            "mpps": 64,
-            "speed": 18,
-            "course": 112,
-            "source": "demo",
-            "notes": "Подвижная группа, канал устойчив."
-        },
-        {
-            "id": "fr-204",
-            "name": "Ретранслятор Альфа",
-            "side": "friendly",
-            "kind": "relay",
-            "lat": 55.7348,
-            "lon": 37.4815,
-            "mpps": 79,
-            "speed": 0,
-            "course": 0,
-            "source": "demo",
-            "notes": "Стационарный узел передачи."
-        },
-        {
-            "id": "fr-318",
-            "name": "Патруль Восток",
-            "side": "friendly",
-            "kind": "unit",
-            "lat": 55.7599,
-            "lon": 37.7066,
-            "mpps": 58,
-            "speed": 23,
-            "course": 68,
-            "source": "demo",
-            "notes": "Маршрут вдоль транспортного коридора."
-        },
-        {
-            "id": "op-054",
-            "name": "Контакт Юг",
-            "side": "foreign",
-            "kind": "unit",
-            "lat": 55.6764,
-            "lon": 37.6387,
-            "mpps": 42,
-            "speed": 11,
-            "course": 331,
-            "source": "demo",
-            "notes": "Приближенная демонстрационная отметка."
-        },
-        {
-            "id": "op-071",
-            "name": "Контакт Запад",
-            "side": "foreign",
-            "kind": "unit",
-            "lat": 55.7456,
-            "lon": 37.4014,
-            "mpps": 37,
-            "speed": 15,
-            "course": 25,
-            "source": "demo",
-            "notes": "Приближенная демонстрационная отметка."
-        },
-        {
-            "id": "lbs-01",
-            "name": "ЛБС Тверская",
-            "side": "infrastructure",
-            "kind": "lbs",
-            "lat": 55.7727,
-            "lon": 37.5953,
-            "mpps": 88,
-            "speed": 0,
-            "course": 0,
-            "source": "demo",
-            "notes": "Ориентировочная линия для показа инфраструктуры."
-        },
-        {
-            "id": "lbs-02",
-            "name": "ЛБС Павелецкая",
-            "side": "infrastructure",
-            "kind": "lbs",
-            "lat": 55.7312,
-            "lon": 37.6379,
-            "mpps": 73,
-            "speed": 0,
-            "course": 0,
-            "source": "demo",
-            "notes": "Ориентировочная линия для показа инфраструктуры."
-        },
-        {
-            "id": "lbs-03",
-            "name": "ЛБС Сокольники",
-            "side": "infrastructure",
-            "kind": "lbs",
-            "lat": 55.7896,
-            "lon": 37.6792,
-            "mpps": 67,
-            "speed": 0,
-            "course": 0,
-            "source": "demo",
-            "notes": "Ориентировочная линия для показа инфраструктуры."
-        }
-    ]
-
-    property var locationLabels: [
-        { "name": "Тверской сектор", "lat": 55.7665, "lon": 37.6061 },
-        { "name": "Северный коридор", "lat": 55.8060, "lon": 37.6040 },
-        { "name": "Южный контур", "lat": 55.6990, "lon": 37.6300 },
-        { "name": "Восточный район", "lat": 55.7670, "lon": 37.7300 }
-    ]
-
-    property var referenceTreeData: [
-        {
-            "id": "countries",
-            "label": "Countries",
-            "children": [
-                {
-                    "id": "russia",
-                    "label": "Russia",
-                    "children": [
-                        { "id": "moscow", "label": "Moscow" },
-                        { "id": "saint-petersburg", "label": "Saint Petersburg" }
-                    ]
-                },
-                {
-                    "id": "germany",
-                    "label": "Germany",
-                    "children": [
-                        { "id": "berlin", "label": "Berlin" },
-                        { "id": "hamburg", "label": "Hamburg" }
-                    ]
-                },
-                {
-                    "id": "france",
-                    "label": "France",
-                    "children": [
-                        { "id": "paris", "label": "Paris" },
-                        { "id": "macron", "label": "Macron" }
-                    ]
-                }
-            ]
-        }
-    ]
-
-    QtObject {
-        id: appState
-
-        property real centerLon: 37.6176
-        property real centerLat: 55.7558
-        property real cursorLon: 37.6176
-        property real cursorLat: 55.7558
-        property real zoomLevel: 11.8
-        property string mapMode: "point"
-        property string activeTool: "navigate"
-        property string searchText: ""
-        property bool showFriendly: true
-        property bool showForeign: true
-        property bool showBaseStations: true
-        property bool showHeatmapLayer: true
-        property bool showCoverageLine: true
-        property bool showLabels: true
-        property bool controlsVisible: true
-        property var selectedObject: null
-        property var hoveredObject: null
-        property string selectionType: "none"
-        property var selectedObjects: []
-        property real lastContextLon: centerLon
-        property real lastContextLat: centerLat
-        property string statusMessage: "Готово к подключению MapLibre и реальных данных."
-
-        function selectObject(objectData) {
-            selectedObject = objectData
-            hoveredObject = objectData
-            selectionType = objectData ? "object" : "none"
-            selectedObjects = objectData ? [objectData] : []
-            statusMessage = objectData
-                ? "Выбран объект: " + objectData.name
-                : "Выделение снято"
-        }
-
-        function clearSelection() {
-            selectedObject = null
-            hoveredObject = null
-            selectionType = "none"
-            selectedObjects = []
-            statusMessage = "Выделение снято"
-        }
+    property var stateManager: appState
+    property var repository: dataLayer
+    property var agentHub: agents
+    property var panelManager: root.agentHub ? root.agentHub.panelManager : null
+    property var mapObjects: root.repository.objects
+    property var locationLabels: root.repository.labels
+    property var mapEvents: root.repository.events
+    property bool leftDockedVisible: root.referencePanelState
+        && root.referencePanelState.visible === true
+        && root.referencePanelState.detached !== true
+    property bool rightDockedVisible: root.rightSidebarState
+        && root.rightSidebarState.visible === true
+        && root.rightSidebarState.detached !== true
+    property var referencePanelState: {
+        if (!root.panelManager)
+            return ({})
+        root.panelManager.panels
+        return root.panelManager.panelById("reference-panel")
     }
-
-    function objectVisible(objectData) {
-        if (!objectData)
-            return false
-
-        if (appState.searchText !== "") {
-            var needle = appState.searchText.toLowerCase()
-            var haystack = (objectData.name + " " + objectData.id + " " + objectData.kind).toLowerCase()
-            if (haystack.indexOf(needle) === -1)
-                return false
-        }
-
-        if (objectData.side === "friendly" && !appState.showFriendly)
-            return false
-        if (objectData.side === "foreign" && !appState.showForeign)
-            return false
-        if (objectData.side === "infrastructure" && !appState.showBaseStations)
-            return false
-
-        return true
+    property var rightSidebarState: {
+        if (!root.panelManager)
+            return ({})
+        root.panelManager.panels
+        return root.panelManager.panelById("right-sidebar")
+    }
+    property var statusBarState: {
+        if (!root.panelManager)
+            return ({})
+        root.panelManager.panels
+        return root.panelManager.panelById("status-bar")
     }
 
     function visibleObjectCount() {
-        var count = 0
-        for (var i = 0; i < mapObjects.length; ++i) {
-            if (objectVisible(mapObjects[i]))
-                count += 1
-        }
-        return count
+        return root.agentHub.filterAgent.visibleObjectCount(root.mapObjects)
     }
 
     function averageMpps() {
-        var total = 0
-        var count = 0
+        return root.agentHub.filterAgent.averageMpps(root.mapObjects)
+    }
 
-        for (var i = 0; i < mapObjects.length; ++i) {
-            if (!objectVisible(mapObjects[i]))
-                continue
+    function syncLayoutBounds() {
+        if (!root.panelManager)
+            return
+        root.panelManager.layoutBounds = {
+            "x": 0,
+            "y": 0,
+            "width": root.width,
+            "height": root.height
+        }
+    }
 
-            total += mapObjects[i].mpps
-            count += 1
+    Component.onCompleted: {
+        syncLayoutBounds()
+        if (root.panelManager) {
+            root.panelManager.setPanelVisible("right-sidebar", root.stateManager.inspectorVisible)
+            root.panelManager.setPanelVisible("reference-panel", root.stateManager.navigationVisible)
+        }
+    }
+    onWidthChanged: syncLayoutBounds()
+    onHeightChanged: syncLayoutBounds()
+
+    Connections {
+        target: root.stateManager
+
+        function onInspectorVisibleChanged() {
+            if (root.panelManager)
+                root.panelManager.setPanelVisible("right-sidebar", root.stateManager.inspectorVisible)
         }
 
-        if (count === 0)
-            return 0
+        function onNavigationVisibleChanged() {
+            if (root.panelManager)
+                root.panelManager.setPanelVisible("reference-panel", root.stateManager.navigationVisible)
+        }
 
-        return Math.round(total / count)
+        function onActivePanelChanged() {
+            if (!root.panelManager)
+                return
+            if (root.stateManager.activePanel === 1)
+                root.panelManager.setActivePanel("right-sidebar")
+            else if (root.stateManager.activePanel === 2)
+                root.panelManager.setActivePanel("reference-panel")
+        }
     }
 
     Timer {
         id: controlsReturnTimer
         interval: 1100
         repeat: false
-        onTriggered: appState.controlsVisible = true
+        onTriggered: root.agentHub.uiStateAgent.setControlsVisible(true)
     }
 
     Item {
+        id: dragSurface
         anchors.fill: parent
-
-        MapCanvas {
-            id: mapCanvas
-            anchors.fill: parent
-            appState: appState
-            objects: root.mapObjects
-            labels: root.locationLabels
-            onInteractionActivity: {
-                appState.controlsVisible = false
-                controlsReturnTimer.restart()
-            }
-        }
 
         Toolbar {
             id: topBar
             z: 40
-            width: Math.min(parent.width - 32, 620)
+            width: Math.min(parent.width - 32, 680)
             anchors.top: parent.top
             anchors.topMargin: 18
             anchors.horizontalCenter: parent.horizontalCenter
-            appState: appState
+            appState: root.stateManager
+            agentHub: root.agentHub
+            panelManager: root.panelManager
             backdropSource: mapCanvas.sceneContent
         }
 
-        RightReferencePanel {
-            id: referencePanel
-            anchors.fill: parent
-            z: 45
-            topInset: topBar.y + topBar.height + 8
-            backdropSource: mapCanvas.sceneContent
-            treeData: root.referenceTreeData
+        Item {
+            id: inspectorReopenHandle
+            z: 55
+            visible: root.stateManager ? !root.stateManager.inspectorVisible : false
+            width: 36
+            height: 138
+            anchors.right: parent.right
+            anchors.rightMargin: 8
+            anchors.verticalCenter: parent.verticalCenter
+
+            GlassPanel {
+                anchors.fill: parent
+                radius: 18
+                padding: 0
+                backdropSource: mapCanvas.sceneContent
+                surfaceColor: "#141c24"
+                surfaceOpacity: reopenMouseArea.pressed ? 0.68 : reopenMouseArea.containsMouse ? 0.62 : 0.56
+                shadowOpacity: 0.08
+                highlightOpacity: 0.05
+                edgeOpacity: 0.07
+
+                Text {
+                    anchors.centerIn: parent
+                    rotation: -90
+                    text: "Инспектор"
+                    color: Qt.rgba(1, 1, 1, 0.90)
+                    font.pixelSize: 10
+                    font.weight: Font.Medium
+                }
+            }
+
+            MouseArea {
+                id: reopenMouseArea
+                anchors.fill: parent
+                hoverEnabled: true
+                cursorShape: Qt.PointingHandCursor
+                onClicked: {
+                    if (root.agentHub && root.agentHub.uiStateAgent)
+                        root.agentHub.uiStateAgent.setInspectorVisible(true)
+                }
+            }
         }
 
-        BottomSheet {
-            id: bottomSheet
-            anchors.fill: parent
-            anchors.margins: 16
-            z: 35
-            appState: appState
+        ReferenceSidebar {
+            id: leftSidebar
+            z: 30
+            x: root.referencePanelState && root.referencePanelState.detached
+                ? (root.referencePanelState.x || 16)
+                : 16
+            y: root.referencePanelState && root.referencePanelState.detached
+                ? (root.referencePanelState.y || (topBar.y + topBar.height + 14))
+                : (topBar.y + topBar.height + 14)
+            height: root.referencePanelState && root.referencePanelState.detached
+                ? Math.max(72, root.referencePanelState.height || 300)
+                : (statusBar.visible ? (statusBar.y - 12 - y) : (parent.height - 16 - y))
+            panelManager: root.panelManager
+            panelState: root.referencePanelState
+            appState: root.stateManager
+            agentHub: root.agentHub
             objects: root.mapObjects
-            visibleCount: root.visibleObjectCount()
-            averageMppsValue: root.averageMpps()
-            topInset: topBar.y + topBar.height + 8
-            rightReservedWidth: referencePanel.reservedWidth
+            structureAgent: root.agentHub.structureAgent
             backdropSource: mapCanvas.sceneContent
+            dragSurface: dragSurface
+        }
+
+        RightSidebar {
+            id: rightSidebar
+            z: 30
+            x: root.rightSidebarState && root.rightSidebarState.detached
+                ? (root.rightSidebarState.x || (parent.width - width - 16))
+                : (parent.width - width - 16)
+            y: root.rightSidebarState && root.rightSidebarState.detached
+                ? (root.rightSidebarState.y || (topBar.y + topBar.height + 14))
+                : (topBar.y + topBar.height + 14)
+            height: root.rightSidebarState && root.rightSidebarState.detached
+                ? Math.max(72, root.rightSidebarState.height || 300)
+                : (statusBar.visible ? (statusBar.y - 12 - y) : (parent.height - 16 - y))
+            appState: root.stateManager
+            agentHub: root.agentHub
+            objects: root.mapObjects
+            events: root.mapEvents
+            panelManager: root.panelManager
+            panelState: root.rightSidebarState
+            backdropSource: mapCanvas.sceneContent
+            dragSurface: dragSurface
+        }
+
+        BottomStatusBar {
+            id: statusBar
+            z: 35
+            anchors.left: parent.left
+            anchors.leftMargin: root.leftDockedVisible ? leftSidebar.width + 28 : 16
+            anchors.right: parent.right
+            anchors.rightMargin: root.rightDockedVisible ? rightSidebar.width + 28 : 16
+            anchors.bottom: parent.bottom
+            anchors.bottomMargin: 16
+            appState: root.stateManager
+            panelManager: root.panelManager
+            panelState: root.statusBarState
+        }
+
+        MapCanvas {
+            id: mapCanvas
+            z: 10
+            anchors.left: parent.left
+            anchors.leftMargin: root.leftDockedVisible ? leftSidebar.width + 28 : 16
+            anchors.right: parent.right
+            anchors.rightMargin: root.rightDockedVisible ? rightSidebar.width + 28 : 16
+            anchors.top: topBar.bottom
+            anchors.topMargin: 14
+            anchors.bottom: statusBar.visible ? statusBar.top : parent.bottom
+            anchors.bottomMargin: statusBar.visible ? 12 : 16
+            appState: root.stateManager
+            agentHub: root.agentHub
+            objects: root.mapObjects
+            labels: root.locationLabels
+            onInteractionActivity: {
+                root.agentHub.uiStateAgent.setControlsVisible(false)
+                controlsReturnTimer.restart()
+            }
         }
     }
 
     Shortcut {
         sequence: "Ctrl+1"
-        onActivated: appState.mapMode = "point"
+        onActivated: root.agentHub.uiStateAgent.setMapMode("point")
     }
 
     Shortcut {
         sequence: "Ctrl+2"
-        onActivated: appState.mapMode = "heatmap"
+        onActivated: root.agentHub.uiStateAgent.setMapMode("heatmap")
     }
 
     Shortcut {
         sequence: "Escape"
-        onActivated: appState.clearSelection()
+        onActivated: {
+            root.agentHub.selectionAgent.clearSelection()
+            root.agentHub.selectionAgent.clearEventSelection()
+        }
     }
 }

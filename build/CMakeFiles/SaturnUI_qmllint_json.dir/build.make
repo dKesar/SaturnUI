@@ -70,9 +70,10 @@ CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Qt/6.10.2/macos/bin/qmllint
 CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/SATURN.qml
 CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/Toolbar.qml
 CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml
-CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
+CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/BottomStatusBar.qml
 CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml
-CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
+CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/ReferenceSidebar.qml
+CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/RightSidebar.qml
 CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
 CMakeFiles/SaturnUI_qmllint_json: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml
 CMakeFiles/SaturnUI_qmllint_json: .rcc/qmllint/SaturnUI_json.rsp

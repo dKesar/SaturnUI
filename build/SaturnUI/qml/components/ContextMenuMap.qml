@@ -15,29 +15,29 @@ Menu {
 
     MenuItem {
         text: "Поставить временную метку"
-        onTriggered: appState.statusMessage = "ПКМ по карте: временная метка"
+        onTriggered: root.appState.statusMessage = "ПКМ по карте: временная метка"
     }
 
     MenuItem {
         text: "Создать плейсхолдер объекта"
-        onTriggered: appState.statusMessage = "ПКМ по карте: создание объекта пока заглушка"
+        onTriggered: root.appState.statusMessage = "ПКМ по карте: создание объекта пока заглушка"
     }
 
     MenuItem {
-        text: "Переключить в heatmap"
+        text: "Переключить в тепловую карту"
         onTriggered: {
-            appState.mapMode = "heatmap"
-            appState.statusMessage = "Включен heatmap режим"
+            root.appState.mapMode = "heatmap"
+            root.appState.statusMessage = "Включен режим тепловой карты"
         }
     }
 
     MenuSeparator {}
 
     MenuItem {
-        text: "Lon " + Number(appState.lastContextLon).toFixed(5)
+        text: "Долгота: " + Number(root.appState.lastContextLon).toFixed(5)
     }
 
     MenuItem {
-        text: "Lat " + Number(appState.lastContextLat).toFixed(5)
+        text: "Широта: " + Number(root.appState.lastContextLat).toFixed(5)
     }
 }

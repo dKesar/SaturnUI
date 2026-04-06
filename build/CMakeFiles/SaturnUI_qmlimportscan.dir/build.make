@@ -74,9 +74,10 @@ CMakeFiles/SaturnUI_qmlimportscan: .qt/qml_imports/SaturnUI_build.cmake
 .qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/SATURN.qml
 .qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/Toolbar.qml
 .qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml
-.qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
+.qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/BottomStatusBar.qml
 .qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml
-.qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
+.qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/ReferenceSidebar.qml
+.qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/RightSidebar.qml
 .qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
 .qt/qml_imports/SaturnUI_build.cmake: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for SaturnUI"

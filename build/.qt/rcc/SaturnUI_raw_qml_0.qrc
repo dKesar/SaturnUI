@@ -3,9 +3,10 @@
     <file alias="qml/SATURN.qml">/Users/quasar/Documents/SaturnUI/qml/SATURN.qml</file>
     <file alias="qml/components/Toolbar.qml">/Users/quasar/Documents/SaturnUI/qml/components/Toolbar.qml</file>
     <file alias="qml/components/MapCanvas.qml">/Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml</file>
-    <file alias="qml/components/BottomSheet.qml">/Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml</file>
+    <file alias="qml/components/BottomStatusBar.qml">/Users/quasar/Documents/SaturnUI/qml/components/BottomStatusBar.qml</file>
     <file alias="qml/components/GlassPanel.qml">/Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml</file>
-    <file alias="qml/components/RightReferencePanel.qml">/Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml</file>
+    <file alias="qml/components/ReferenceSidebar.qml">/Users/quasar/Documents/SaturnUI/qml/components/ReferenceSidebar.qml</file>
+    <file alias="qml/components/RightSidebar.qml">/Users/quasar/Documents/SaturnUI/qml/components/RightSidebar.qml</file>
     <file alias="qml/components/ContextMenuMap.qml">/Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml</file>
     <file alias="qml/components/ContextMenuObject.qml">/Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml</file>
   </qresource>

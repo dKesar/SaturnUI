@@ -433,29 +433,29 @@ build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.s
 .PHONY : build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.s
 
-build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.o
+build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.o
 
 # target to build an object file
-build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o
+build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o
 
-build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.i: build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.i
+build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.i: build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.i
 
 # target to preprocess a source file
-build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i
+build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i
 
-build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.s: build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.s
+build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.s: build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.s
 
 # target to generate assembly for a file
-build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s
+build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s
 
 build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o
 .PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.o
@@ -553,29 +553,53 @@ build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s
 .PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s
 
-build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.o
+build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.o
 
 # target to build an object file
-build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
+build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o
 
-build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.i: build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.i
+build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.i: build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.i
 
 # target to preprocess a source file
-build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
+build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i
 
-build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.s: build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.s
+build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.s: build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.s
 
 # target to generate assembly for a file
-build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
+build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s
+
+build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.o
+
+# target to build an object file
+build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o
+
+build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.i: build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i
+
+build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.s: build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s
 
 build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.o: build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o
 .PHONY : build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.o
@@ -673,6 +697,78 @@ saturnui_qmltyperegistrations.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.s
 .PHONY : saturnui_qmltyperegistrations.cpp.s
 
+src/SaturnArchitecture.o: src/SaturnArchitecture.cpp.o
+.PHONY : src/SaturnArchitecture.o
+
+# target to build an object file
+src/SaturnArchitecture.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o
+.PHONY : src/SaturnArchitecture.cpp.o
+
+src/SaturnArchitecture.i: src/SaturnArchitecture.cpp.i
+.PHONY : src/SaturnArchitecture.i
+
+# target to preprocess a source file
+src/SaturnArchitecture.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.i
+.PHONY : src/SaturnArchitecture.cpp.i
+
+src/SaturnArchitecture.s: src/SaturnArchitecture.cpp.s
+.PHONY : src/SaturnArchitecture.s
+
+# target to generate assembly for a file
+src/SaturnArchitecture.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.s
+.PHONY : src/SaturnArchitecture.cpp.s
+
+src/SaturnMapRuntime.o: src/SaturnMapRuntime.cpp.o
+.PHONY : src/SaturnMapRuntime.o
+
+# target to build an object file
+src/SaturnMapRuntime.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o
+.PHONY : src/SaturnMapRuntime.cpp.o
+
+src/SaturnMapRuntime.i: src/SaturnMapRuntime.cpp.i
+.PHONY : src/SaturnMapRuntime.i
+
+# target to preprocess a source file
+src/SaturnMapRuntime.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.i
+.PHONY : src/SaturnMapRuntime.cpp.i
+
+src/SaturnMapRuntime.s: src/SaturnMapRuntime.cpp.s
+.PHONY : src/SaturnMapRuntime.s
+
+# target to generate assembly for a file
+src/SaturnMapRuntime.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.s
+.PHONY : src/SaturnMapRuntime.cpp.s
+
+src/SaturnPanelSystem.o: src/SaturnPanelSystem.cpp.o
+.PHONY : src/SaturnPanelSystem.o
+
+# target to build an object file
+src/SaturnPanelSystem.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o
+.PHONY : src/SaturnPanelSystem.cpp.o
+
+src/SaturnPanelSystem.i: src/SaturnPanelSystem.cpp.i
+.PHONY : src/SaturnPanelSystem.i
+
+# target to preprocess a source file
+src/SaturnPanelSystem.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.i
+.PHONY : src/SaturnPanelSystem.cpp.i
+
+src/SaturnPanelSystem.s: src/SaturnPanelSystem.cpp.s
+.PHONY : src/SaturnPanelSystem.s
+
+# target to generate assembly for a file
+src/SaturnPanelSystem.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SaturnUI.dir/build.make CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.s
+.PHONY : src/SaturnPanelSystem.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -710,9 +806,9 @@ help:
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.o"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.i"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.s"
-	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.o"
-	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.i"
-	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.s"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.o"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.i"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.s"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.o"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.i"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.s"
@@ -725,9 +821,12 @@ help:
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.o"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.i"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.s"
-	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.o"
-	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.i"
-	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.s"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.o"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.i"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.s"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.o"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.i"
+	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.s"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.o"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.i"
 	@echo "... build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.s"
@@ -740,6 +839,15 @@ help:
 	@echo "... saturnui_qmltyperegistrations.o"
 	@echo "... saturnui_qmltyperegistrations.i"
 	@echo "... saturnui_qmltyperegistrations.s"
+	@echo "... src/SaturnArchitecture.o"
+	@echo "... src/SaturnArchitecture.i"
+	@echo "... src/SaturnArchitecture.s"
+	@echo "... src/SaturnMapRuntime.o"
+	@echo "... src/SaturnMapRuntime.i"
+	@echo "... src/SaturnMapRuntime.s"
+	@echo "... src/SaturnPanelSystem.o"
+	@echo "... src/SaturnPanelSystem.i"
+	@echo "... src/SaturnPanelSystem.s"
 .PHONY : help
 
 

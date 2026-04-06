@@ -6,12 +6,13 @@ c14e0f8832f713b22f64f0b0e38a66fd .qt/qml_imports/SaturnUI_build.cmake
 f9e77f2a146dfc7590ef6814690098ea .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp
 eb816c9218c2978f86b72bf938971815 .qt/rcc/qrc_qmake_SaturnUI.cpp
 702d34f1d457c799ea140771ebdffb4c .rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp
-cdb708c4306da7a4d1f104099ac7139d .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp
+23cd955126cd8f4ce3b229533ed0ac0f .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp
 c8a7c4c53582540d328c2ba7c22265fa .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp
 e4809eb1fded7456e93afc11477f6ba7 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp
 aab8da5991f9266a071800d3280bab19 .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp
 4cbc3a5cff7e720ad3206f6888ebd709 .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
-87cdb867930c6a4c6d2a0bd9a79f69b3 .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
+cba9f596955ae4afdca83d687d3a124d .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp
+41ed7c85c44eacc2357cac8c458f9d44 .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp
 f416dd13124eeb08b867a828a94592bd .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp
 1c16e174695d23836f8bcbb866e24ea9 .rcc/qmlcache/SaturnUI_qmlcache_loader.cpp
 0dea08b17ccadf0f422c8bd4a7a66841 .rcc/qmlcache/all_aotstats.aotstats

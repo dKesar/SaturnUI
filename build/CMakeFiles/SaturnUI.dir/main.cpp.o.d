@@ -979,7 +979,19 @@ CMakeFiles/SaturnUI.dir/main.cpp.o: \
   /Users/quasar/Qt/6.10.2/macos/include/QtQmlIntegration/qqmlintegration.h \
   /Users/quasar/Qt/6.10.2/macos/lib/QtQml.framework/Headers/qqmlerror.h \
   /Users/quasar/Qt/6.10.2/macos/lib/QtQml.framework/Headers/qqmlabstracturlinterceptor.h \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtQml.framework/Headers/QQmlContext \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtQml.framework/Headers/qqmlcontext.h \
   /Users/quasar/Qt/6.10.2/macos/lib/QtQuickControls2.framework/Headers/QQuickStyle \
   /Users/quasar/Qt/6.10.2/macos/lib/QtQuickControls2.framework/Headers/qquickstyle.h \
   /Users/quasar/Qt/6.10.2/macos/lib/QtQuickControls2.framework/Headers/qtquickcontrols2global.h \
-  /Users/quasar/Qt/6.10.2/macos/lib/QtQuickControls2.framework/Headers/qtquickcontrols2exports.h
+  /Users/quasar/Qt/6.10.2/macos/lib/QtQuickControls2.framework/Headers/qtquickcontrols2exports.h \
+  /Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.h \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QObject \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QVariantList \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/qvariantlist.h \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QList \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QVariant \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QVariantMap \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/qvariantmap.h \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QMap \
+  /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Headers/QString

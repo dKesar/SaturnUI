@@ -26,7 +26,7 @@ namespace _0x5f_SaturnUI_SaturnUI_qml_components_MapCanvas_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _0x5f_SaturnUI_SaturnUI_qml_components_BottomSheet_qml { 
+namespace _0x5f_SaturnUI_SaturnUI_qml_components_BottomStatusBar_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
@@ -40,7 +40,14 @@ namespace _0x5f_SaturnUI_SaturnUI_qml_components_GlassPanel_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _0x5f_SaturnUI_SaturnUI_qml_components_RightReferencePanel_qml { 
+namespace _0x5f_SaturnUI_SaturnUI_qml_components_ReferenceSidebar_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _0x5f_SaturnUI_SaturnUI_qml_components_RightSidebar_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
@@ -78,9 +85,10 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/SATURN.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_SATURN_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/Toolbar.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_Toolbar_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/MapCanvas.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_MapCanvas_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/BottomSheet.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_BottomSheet_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/BottomStatusBar.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_BottomStatusBar_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/GlassPanel.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_GlassPanel_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/RightReferencePanel.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_RightReferencePanel_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/ReferenceSidebar.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_ReferenceSidebar_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/RightSidebar.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_RightSidebar_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/ContextMenuMap.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_ContextMenuMap_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/SaturnUI/SaturnUI/qml/components/ContextMenuObject.qml"), &QmlCacheGeneratedCode::_0x5f_SaturnUI_SaturnUI_qml_components_ContextMenuObject_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;

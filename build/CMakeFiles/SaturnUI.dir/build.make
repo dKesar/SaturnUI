@@ -146,18 +146,18 @@ SaturnUI/SaturnUI.qmltypes: saturnui_qmltyperegistrations.cpp
 .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats
 
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp: SaturnUI/SaturnUI.qmltypes
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp: SaturnUI/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.aotstats"
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/BottomStatusBar.qml
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp: SaturnUI/SaturnUI.qmltypes
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp: SaturnUI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.aotstats"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
-	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/BottomSheet.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
+	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/BottomStatusBar.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/BottomStatusBar.qml
 
-.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp
-	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.aotstats
+.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.aotstats
 
 .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
 .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml
@@ -172,18 +172,31 @@ SaturnUI/SaturnUI.qmltypes: saturnui_qmltyperegistrations.cpp
 .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.aotstats
 
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: SaturnUI/SaturnUI.qmltypes
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp: SaturnUI/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats"
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/ReferenceSidebar.qml
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp: SaturnUI/SaturnUI.qmltypes
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp: SaturnUI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.aotstats"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
-	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/RightReferencePanel.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
+	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/ReferenceSidebar.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/ReferenceSidebar.qml
 
-.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
-	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats
+.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.aotstats
+
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/RightSidebar.qml
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp: .qt/rcc/qmake_SaturnUI.qrc
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp: SaturnUI/SaturnUI.qmltypes
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp: SaturnUI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.aotstats"
+	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
+	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/RightSidebar.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/RightSidebar.qml
+
+.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.aotstats: .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.aotstats
 
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
@@ -191,7 +204,7 @@ SaturnUI/SaturnUI.qmltypes: saturnui_qmltyperegistrations.cpp
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp: SaturnUI/SaturnUI.qmltypes
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp: SaturnUI/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Generating .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.aotstats"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
 	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/ContextMenuMap.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
 
@@ -204,7 +217,7 @@ SaturnUI/SaturnUI.qmltypes: saturnui_qmltyperegistrations.cpp
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp: SaturnUI/SaturnUI.qmltypes
 .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp: SaturnUI/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Generating .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Generating .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp, .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.aotstats"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E make_directory /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components
 	/Users/quasar/Qt/6.10.2/macos/libexec/qmlcachegen --bare --resource-path /SaturnUI/SaturnUI/qml/components/ContextMenuObject.qml -I /Users/quasar/Documents/SaturnUI/build -I /Users/quasar/Qt/6.10.2/macos/qml -i /Users/quasar/Documents/SaturnUI/build/SaturnUI/qmldir --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qmake_SaturnUI.qrc --resource /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --dump-aot-stats "--module-id=SaturnUI(SaturnUI)" -o /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml
 
@@ -214,36 +227,37 @@ SaturnUI/SaturnUI.qmltypes: saturnui_qmltyperegistrations.cpp
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/SATURN.qml
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/Toolbar.qml
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/MapCanvas.qml
-.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/BottomSheet.qml
+.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/BottomStatusBar.qml
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/GlassPanel.qml
-.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml
+.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/ReferenceSidebar.qml
+.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/RightSidebar.qml
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuMap.qml
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Documents/SaturnUI/qml/components/ContextMenuObject.qml
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: .qt/rcc/SaturnUI_raw_qml_0.qrc
 .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp: /Users/quasar/Qt/6.10.2/macos/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Running rcc for resource SaturnUI_raw_qml_0"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Running rcc for resource SaturnUI_raw_qml_0"
 	/Users/quasar/Qt/6.10.2/macos/libexec/rcc --output /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp --name SaturnUI_raw_qml_0 /Users/quasar/Documents/SaturnUI/build/.qt/rcc/SaturnUI_raw_qml_0.qrc --no-zstd
 
 SaturnUI_autogen/timestamp: /Users/quasar/Qt/6.10.2/macos/libexec/moc
 SaturnUI_autogen/timestamp: /Users/quasar/Qt/6.10.2/macos/libexec/uic
 SaturnUI_autogen/timestamp: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Automatic MOC and UIC for target SaturnUI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Automatic MOC and UIC for target SaturnUI"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/quasar/Documents/SaturnUI/build/CMakeFiles/SaturnUI_autogen.dir/AutogenInfo.json Debug
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E touch /Users/quasar/Documents/SaturnUI/build/SaturnUI_autogen/timestamp
 
 meta_types/SaturnUI_json_file_list.txt: /Users/quasar/Qt/6.10.2/macos/libexec/cmake_automoc_parser
 meta_types/SaturnUI_json_file_list.txt: SaturnUI_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Running AUTOMOC file extraction for target SaturnUI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Running AUTOMOC file extraction for target SaturnUI"
 	/Users/quasar/Qt/6.10.2/macos/libexec/cmake_automoc_parser --cmake-autogen-cache-file /Users/quasar/Documents/SaturnUI/build/CMakeFiles/SaturnUI_autogen.dir/ParseCache.txt --cmake-autogen-info-file /Users/quasar/Documents/SaturnUI/build/CMakeFiles/SaturnUI_autogen.dir/AutogenInfo.json --output-file-path /Users/quasar/Documents/SaturnUI/build/meta_types/SaturnUI_json_file_list.txt --timestamp-file-path /Users/quasar/Documents/SaturnUI/build/meta_types/SaturnUI_json_file_list.txt.timestamp --cmake-autogen-include-dir-path /Users/quasar/Documents/SaturnUI/build/SaturnUI_autogen/include
 
 meta_types/qt6saturnui_metatypes.json: meta_types/qt6saturnui_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Generating meta_types/qt6saturnui_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Generating meta_types/qt6saturnui_metatypes.json"
 	/Users/quasar/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E true
 
 CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o: SaturnUI_autogen/mocs_compilation.cpp
 CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o -MF CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o -c /Users/quasar/Documents/SaturnUI/build/SaturnUI_autogen/mocs_compilation.cpp
 
 CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.i: cmake_force
@@ -257,7 +271,7 @@ CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.s: cmake_force
 CMakeFiles/SaturnUI.dir/main.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/main.cpp.o: /Users/quasar/Documents/SaturnUI/main.cpp
 CMakeFiles/SaturnUI.dir/main.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/SaturnUI.dir/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/SaturnUI.dir/main.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/main.cpp.o -MF CMakeFiles/SaturnUI.dir/main.cpp.o.d -o CMakeFiles/SaturnUI.dir/main.cpp.o -c /Users/quasar/Documents/SaturnUI/main.cpp
 
 CMakeFiles/SaturnUI.dir/main.cpp.i: cmake_force
@@ -268,10 +282,52 @@ CMakeFiles/SaturnUI.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/main.cpp.s"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/main.cpp -o CMakeFiles/SaturnUI.dir/main.cpp.s
 
+CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
+CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o: /Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.cpp
+CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o -MF CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o.d -o CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o -c /Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.cpp
+
+CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.cpp > CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.i
+
+CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.cpp -o CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.s
+
+CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
+CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o: /Users/quasar/Documents/SaturnUI/src/SaturnMapRuntime.cpp
+CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o -MF CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o.d -o CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o -c /Users/quasar/Documents/SaturnUI/src/SaturnMapRuntime.cpp
+
+CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/src/SaturnMapRuntime.cpp > CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.i
+
+CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/src/SaturnMapRuntime.cpp -o CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.s
+
+CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
+CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o: /Users/quasar/Documents/SaturnUI/src/SaturnPanelSystem.cpp
+CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o -MF CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o.d -o CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o -c /Users/quasar/Documents/SaturnUI/src/SaturnPanelSystem.cpp
+
+CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/src/SaturnPanelSystem.cpp > CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.i
+
+CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/src/SaturnPanelSystem.cpp -o CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.s
+
 CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o: saturnui_qmltyperegistrations.cpp
 CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o -MF CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o.d -o CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o -c /Users/quasar/Documents/SaturnUI/build/saturnui_qmltyperegistrations.cpp
 
 CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.i: cmake_force
@@ -285,7 +341,7 @@ CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.s: cmake_force
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o: .qt/rcc/qrc_qmake_SaturnUI.cpp
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_qmake_SaturnUI.cpp
 
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.i: cmake_force
@@ -299,7 +355,7 @@ CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.s: cmake_force
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o: .rcc/qmlcache/SaturnUI_qmlcache_loader.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.i: cmake_force
@@ -313,7 +369,7 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.s: cmak
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.i: cmake_force
@@ -327,7 +383,7 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.s: cmake
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.i: cmake_force
@@ -341,7 +397,7 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.i: cmake_force
@@ -352,24 +408,24 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.s
 
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp
 
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp > CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.i
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp > CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.i
 
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.s
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.s
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.i: cmake_force
@@ -380,24 +436,38 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_q
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.s"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.s
 
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp
 
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp > CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.i
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp > CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.i
 
-CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.s
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.s
+
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp
+
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp > CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.i
+
+CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.s
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.i: cmake_force
@@ -411,7 +481,7 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuM
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp
 
 CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.i: cmake_force
@@ -425,7 +495,7 @@ CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuO
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o: CMakeFiles/SaturnUI.dir/flags.make
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o: .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o: CMakeFiles/SaturnUI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o"
 	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o -MF CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o.d -o CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o -c /Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp
 
 CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.i: cmake_force
@@ -440,15 +510,19 @@ CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.s: cmake_force
 SaturnUI_OBJECTS = \
 "CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o" \
 "CMakeFiles/SaturnUI.dir/main.cpp.o" \
+"CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o" \
+"CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o" \
+"CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o" \
 "CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o" \
-"CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o" \
+"CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o" \
-"CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o" \
+"CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o" \
+"CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o" \
 "CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o"
@@ -458,15 +532,19 @@ SaturnUI_EXTERNAL_OBJECTS =
 
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/SaturnUI_autogen/mocs_compilation.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/main.cpp.o
+SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/src/SaturnArchitecture.cpp.o
+SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/src/SaturnMapRuntime.cpp.o
+SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/src/SaturnPanelSystem.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/saturnui_qmltyperegistrations.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_qmake_SaturnUI.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.o
-SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.o
+SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.o
-SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.o
+SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.o
+SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp.o
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp.o
@@ -480,7 +558,7 @@ SaturnUI.app/Contents/MacOS/SaturnUI: /Users/quasar/Qt/6.10.2/macos/lib/QtNetwor
 SaturnUI.app/Contents/MacOS/SaturnUI: /Users/quasar/Qt/6.10.2/macos/lib/QtGui.framework/Versions/A/QtGui
 SaturnUI.app/Contents/MacOS/SaturnUI: /Users/quasar/Qt/6.10.2/macos/lib/QtCore.framework/Versions/A/QtCore
 SaturnUI.app/Contents/MacOS/SaturnUI: CMakeFiles/SaturnUI.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Linking CXX executable SaturnUI.app/Contents/MacOS/SaturnUI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/quasar/Documents/SaturnUI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Linking CXX executable SaturnUI.app/Contents/MacOS/SaturnUI"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/SaturnUI.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -495,8 +573,8 @@ CMakeFiles/SaturnUI.dir/depend: .qt/rcc/qrc_SaturnUI_raw_qml_0.cpp
 CMakeFiles/SaturnUI.dir/depend: .qt/rcc/qrc_qmake_SaturnUI.cpp
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp.aotstats
-CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp
-CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp.aotstats
+CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp
+CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp.aotstats
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp.aotstats
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp
@@ -505,8 +583,10 @@ CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/GlassPanel
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp.aotstats
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp.aotstats
-CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp
-CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp.aotstats
+CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp
+CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp.aotstats
+CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp
+CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp.aotstats
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp.aotstats
 CMakeFiles/SaturnUI.dir/depend: .rcc/qmlcache/SaturnUI_qmlcache_loader.cpp

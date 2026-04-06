@@ -1039,7 +1039,27 @@
 	"CROSS_CONFIG" : false,
 	"DEP_FILE" : "/Users/quasar/Documents/SaturnUI/build/SaturnUI_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "SaturnUI_autogen/timestamp",
-	"HEADERS" : [],
+	"HEADERS" : 
+	[
+		[
+			"/Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.h",
+			"MU",
+			"UVLADIE3JM/moc_SaturnArchitecture.cpp",
+			null
+		],
+		[
+			"/Users/quasar/Documents/SaturnUI/src/SaturnMapRuntime.h",
+			"MU",
+			"UVLADIE3JM/moc_SaturnMapRuntime.cpp",
+			null
+		],
+		[
+			"/Users/quasar/Documents/SaturnUI/src/SaturnPanelSystem.h",
+			"MU",
+			"UVLADIE3JM/moc_SaturnPanelSystem.cpp",
+			null
+		]
+	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
 	"INCLUDE_DIR" : "/Users/quasar/Documents/SaturnUI/build/SaturnUI_autogen/include",
 	"MOC_COMPILATION_FILE" : "/Users/quasar/Documents/SaturnUI/build/SaturnUI_autogen/mocs_compilation.cpp",
@@ -1117,12 +1137,13 @@
 		"/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_qmake_SaturnUI.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp",
-		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp",
+		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp",
-		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp",
+		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp",
+		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/saturnui_qmltyperegistrations.cpp"
@@ -1137,7 +1158,22 @@
 	"SETTINGS_FILE" : "/Users/quasar/Documents/SaturnUI/build/CMakeFiles/SaturnUI_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "/Users/quasar/Documents/SaturnUI/main.cpp", "MU", null ]
+		[ "/Users/quasar/Documents/SaturnUI/main.cpp", "MU", null ],
+		[
+			"/Users/quasar/Documents/SaturnUI/src/SaturnArchitecture.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/quasar/Documents/SaturnUI/src/SaturnMapRuntime.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/quasar/Documents/SaturnUI/src/SaturnPanelSystem.cpp",
+			"MU",
+			null
+		]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],
@@ -1146,12 +1182,13 @@
 		"/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_SaturnUI_raw_qml_0.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.qt/rcc/qrc_qmake_SaturnUI.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/SATURN_qml.cpp",
-		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomSheet_qml.cpp",
+		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/BottomStatusBar_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuMap_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ContextMenuObject_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/GlassPanel_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/MapCanvas_qml.cpp",
-		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightReferencePanel_qml.cpp",
+		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/ReferenceSidebar_qml.cpp",
+		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/RightSidebar_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qml/components/Toolbar_qml.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/.rcc/qmlcache/SaturnUI_qmlcache_loader.cpp",
 		"/Users/quasar/Documents/SaturnUI/build/saturnui_qmltyperegistrations.cpp"

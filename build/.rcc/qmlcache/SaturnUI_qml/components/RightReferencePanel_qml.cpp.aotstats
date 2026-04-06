@@ -7,14 +7,6 @@
                     "entries": [
                         {
                             "codegenResult": 2,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "treeData",
-                            "line": 10,
-                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
-                        },
-                        {
-                            "codegenResult": 2,
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "panelX",
@@ -22,11 +14,35 @@
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "treeData",
+                            "line": 16,
+                            "message": "Cannot load property referenceTree from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::structureAgent with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "selectedPath",
+                            "line": 17,
+                            "message": "Cannot load property selectedPath from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::structureAgent with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "selectedNode",
+                            "line": 18,
+                            "message": "Cannot load property selectedNode from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::structureAgent with type QVariant."
+                        },
+                        {
                             "codegenResult": 0,
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "expandedMap",
-                            "line": 17,
+                            "line": 19,
                             "message": ""
                         },
                         {
@@ -34,7 +50,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "panelHeight",
-                            "line": 27,
+                            "line": 30,
                             "message": ""
                         },
                         {
@@ -42,7 +58,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "hiddenX",
-                            "line": 28,
+                            "line": 31,
                             "message": ""
                         },
                         {
@@ -50,7 +66,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "peekX",
-                            "line": 29,
+                            "line": 32,
                             "message": ""
                         },
                         {
@@ -58,7 +74,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "expandedX",
-                            "line": 30,
+                            "line": 33,
                             "message": ""
                         },
                         {
@@ -66,7 +82,31 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "reservedWidth",
-                            "line": 31,
+                            "line": 34,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "hasSelection",
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "childCount",
+                            "line": 36,
+                            "message": "Cannot load property children from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::selectedNode with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "hasChildren",
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -74,7 +114,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "stateX",
-                            "line": 33,
+                            "line": 39,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -82,7 +122,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "nearestStateForX",
-                            "line": 41,
+                            "line": 47,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -90,7 +130,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "clampPanelX",
-                            "line": 53,
+                            "line": 59,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -98,7 +138,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "settlePanelState",
-                            "line": 57,
+                            "line": 63,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -106,7 +146,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "isExpanded",
-                            "line": 66,
+                            "line": 72,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -114,7 +154,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "toggleNode",
-                            "line": 70,
+                            "line": 76,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -122,15 +162,31 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "visibleNodes",
-                            "line": 76,
+                            "line": 82,
                             "message": "Instruction \"generate_StoreLocal\" not implemented"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "beginInlineEdit",
+                            "line": 110,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "finishInlineEdit",
+                            "line": 116,
+                            "message": "Functions without type annotations won't be compiled"
                         },
                         {
                             "codegenResult": 2,
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onPanelStateChanged",
-                            "line": 101,
+                            "line": 125,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -138,15 +194,47 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onWidthChanged",
-                            "line": 106,
+                            "line": 130,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "target",
+                            "line": 136,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSelectedPathChanged",
+                            "line": 138,
+                            "message": "Cannot load property selectedPath from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::structureAgent with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSelectedNodeChanged",
+                            "line": 142,
+                            "message": "Cannot load property selectedNode from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::structureAgent with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onReferenceTreeChanged",
+                            "line": 146,
+                            "message": "Cannot load property referenceTree from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::structureAgent with type QVariant."
                         },
                         {
                             "codegenResult": 0,
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 114,
+                            "line": 154,
                             "message": ""
                         },
                         {
@@ -154,7 +242,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 115,
+                            "line": 155,
                             "message": ""
                         },
                         {
@@ -162,7 +250,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 116,
+                            "line": 156,
                             "message": ""
                         },
                         {
@@ -170,7 +258,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 117,
+                            "line": 157,
                             "message": ""
                         },
                         {
@@ -178,7 +266,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "backdropSource",
-                            "line": 121,
+                            "line": 161,
                             "message": ""
                         },
                         {
@@ -186,7 +274,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "surfaceOpacity",
-                            "line": 123,
+                            "line": 163,
                             "message": ""
                         },
                         {
@@ -194,7 +282,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "shadowOpacity",
-                            "line": 124,
+                            "line": 164,
                             "message": ""
                         },
                         {
@@ -202,7 +290,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
-                            "line": 128,
+                            "line": 168,
                             "message": ""
                         },
                         {
@@ -210,7 +298,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 139,
+                            "line": 176,
                             "message": ""
                         },
                         {
@@ -218,7 +306,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 141,
+                            "line": 178,
                             "message": ""
                         },
                         {
@@ -226,7 +314,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 147,
+                            "line": 184,
                             "message": ""
                         },
                         {
@@ -234,7 +322,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 155,
+                            "line": 192,
                             "message": ""
                         },
                         {
@@ -242,7 +330,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 156,
+                            "line": 193,
                             "message": ""
                         },
                         {
@@ -250,7 +338,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 160,
+                            "line": 197,
                             "message": ""
                         },
                         {
@@ -258,7 +346,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 163,
+                            "line": 200,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -266,7 +354,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "elide",
-                            "line": 167,
+                            "line": 204,
                             "message": ""
                         },
                         {
@@ -274,7 +362,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 161,
+                            "line": 198,
                             "message": ""
                         },
                         {
@@ -282,7 +370,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 165,
+                            "line": 202,
                             "message": ""
                         },
                         {
@@ -290,7 +378,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 190,
+                            "line": 227,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -298,7 +386,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 173,
+                            "line": 210,
                             "message": "Could not find property \"verticalCenter\"."
                         },
                         {
@@ -306,7 +394,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 180,
+                            "line": 217,
                             "message": "Cannot access value for name collapseButton"
                         },
                         {
@@ -314,7 +402,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 183,
+                            "line": 220,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -322,7 +410,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 184,
+                            "line": 221,
                             "message": ""
                         },
                         {
@@ -330,7 +418,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 185,
+                            "line": 222,
                             "message": ""
                         },
                         {
@@ -338,7 +426,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 186,
+                            "line": 223,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -346,7 +434,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "rotation",
-                            "line": 188,
+                            "line": 225,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -354,7 +442,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 187,
+                            "line": 224,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -362,7 +450,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 202,
+                            "line": 237,
                             "message": ""
                         },
                         {
@@ -370,191 +458,735 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 203,
+                            "line": 238,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 243,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 248,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 250,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 256,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 33,
                             "durationMicroseconds": 0,
-                            "functionName": "boundsBehavior",
-                            "line": 206,
+                            "functionName": "height",
+                            "line": 257,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 24,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "boundsBehavior",
+                            "line": 260,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 207,
+                            "line": 261,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 29,
+                            "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "active",
-                            "line": 210,
+                            "line": 264,
                             "message": "Could not find property \"active\"."
                         },
                         {
                             "codegenResult": 0,
-                            "column": 28,
+                            "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 230,
+                            "line": 284,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 28,
+                            "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 233,
+                            "line": 287,
                             "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
                         },
                         {
                             "codegenResult": 2,
-                            "column": 35,
+                            "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 238,
+                            "line": 292,
                             "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
                         },
                         {
                             "codegenResult": 2,
-                            "column": 35,
+                            "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 239,
+                            "line": 293,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 246,
+                            "line": 300,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 45,
+                            "column": 53,
                             "durationMicroseconds": 0,
                             "functionName": "leftMargin",
-                            "line": 247,
+                            "line": 301,
                             "message": "Cannot load property depth from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
                         },
                         {
                             "codegenResult": 0,
-                            "column": 37,
+                            "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 253,
+                            "line": 307,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 38,
+                            "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 254,
+                            "line": 308,
                             "message": "Cannot load property hasChildren from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 313,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 51,
+                            "durationMicroseconds": 0,
+                            "functionName": "rotation",
+                            "line": 315,
+                            "message": "Cannot load property expanded from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 59,
+                            "durationMicroseconds": 0,
+                            "functionName": "centerIn",
+                            "line": 311,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 324,
+                            "message": "Cannot load property hasChildren from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 329,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 330,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 333,
+                            "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 335,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 336,
+                            "message": "Cannot load property label from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 337,
+                            "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "elide",
+                            "line": 343,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 334,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 341,
+                            "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 349,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 351,
+                            "message": "Could not find property \"width\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 353,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 354,
+                            "message": "Could not find property \"color\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onAccepted",
+                            "line": 363,
+                            "message": "Could not find signal \"accepted\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 60,
+                            "durationMicroseconds": 0,
+                            "functionName": "onEditingFinished",
+                            "line": 364,
+                            "message": "Could not find signal \"editingFinished\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 350,
+                            "message": "Could not find property \"verticalCenter\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 358,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 59,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 360,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 64,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCompleted",
+                            "line": 365,
+                            "message": "Cannot access value for name visible"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 372,
+                            "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 61,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 370,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 396,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 387,
+                            "message": "Cannot access value for name addChildButton"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 391,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 64,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 392,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 393,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 417,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 408,
+                            "message": "Cannot access value for name editNodeButton"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 412,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 64,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 413,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 414,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 426,
+                            "message": "Cannot load property hasChildren from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 424,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 439,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 440,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 444,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 445,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 450,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 452,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 456,
+                            "message": "Could not find property \"width\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 457,
+                            "message": "Could not find property \"height\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 461,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 465,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 466,
+                            "message": "Cannot load property label from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::selectedNode with type QVariant."
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 259,
+                            "line": 467,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "elide",
+                            "line": 471,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 469,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 475,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 479,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "value",
+                            "line": 481,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 486,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "value",
+                            "line": 488,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 492,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "value",
+                            "line": 494,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 499,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 505,
+                            "message": "Could not find property \"width\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 507,
+                            "message": "Could not find property \"enabled\"."
                         },
                         {
                             "codegenResult": 2,
                             "column": 43,
                             "durationMicroseconds": 0,
-                            "functionName": "rotation",
-                            "line": 261,
-                            "message": "Cannot load property expanded from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 51,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 257,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 270,
-                            "message": "Cannot load property hasChildren from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 275,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 35,
-                            "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 277,
-                            "message": "Cannot load property label from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                            "line": 508,
+                            "message": "Could not find property \"text\"."
                         },
                         {
                             "codegenResult": 2,
-                            "column": 36,
+                            "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 278,
-                            "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                            "line": 509,
+                            "message": "Could not find property \"color\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 56,
+                            "durationMicroseconds": 0,
+                            "functionName": "onEditingFinished",
+                            "line": 518,
+                            "message": "Could not find signal \"editingFinished\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 513,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 55,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 515,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 36,
+                            "column": 44,
                             "durationMicroseconds": 0,
-                            "functionName": "elide",
-                            "line": 284,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 53,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 276,
+                            "functionName": "width",
+                            "line": 525,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 42,
+                            "column": 50,
                             "durationMicroseconds": 0,
-                            "functionName": "weight",
-                            "line": 282,
-                            "message": "Cannot load property path from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                            "functionName": "enabled",
+                            "line": 530,
+                            "message": "Could not find property \"enabled\"."
                         },
                         {
                             "codegenResult": 2,
-                            "column": 36,
+                            "column": 52,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 294,
-                            "message": "Cannot load property hasChildren from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::modelData with type QVariant."
+                            "line": 531,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 536,
+                            "message": "Could not find property \"enabled\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 538,
+                            "message": "Could not find signal \"clicked\"."
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 40,
                             "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 291,
+                            "functionName": "width",
+                            "line": 544,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 548,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "value",
+                            "line": 550,
+                            "message": "Cannot load property id from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::selectedNode with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 555,
                             "message": ""
                         },
                         {
@@ -562,7 +1194,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "cursorShape",
-                            "line": 312,
+                            "line": 574,
                             "message": ""
                         },
                         {
@@ -570,7 +1202,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "acceptedButtons",
-                            "line": 314,
+                            "line": 576,
                             "message": ""
                         },
                         {
@@ -578,7 +1210,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 323,
+                            "line": 585,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -586,15 +1218,15 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 323,
+                            "line": 585,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 32,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onPositionChanged",
-                            "line": 334,
+                            "line": 596,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -602,7 +1234,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 334,
+                            "line": 596,
                             "message": ""
                         },
                         {
@@ -610,7 +1242,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "onReleased",
-                            "line": 349,
+                            "line": 611,
                             "message": ""
                         },
                         {
@@ -618,7 +1250,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 355,
+                            "line": 616,
                             "message": ""
                         },
                         {
@@ -626,7 +1258,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 307,
+                            "line": 569,
                             "message": ""
                         },
                         {
@@ -634,7 +1266,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 308,
+                            "line": 570,
                             "message": ""
                         },
                         {
@@ -642,7 +1274,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 310,
+                            "line": 572,
                             "message": ""
                         },
                         {
@@ -650,7 +1282,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "cursorShape",
-                            "line": 368,
+                            "line": 629,
                             "message": ""
                         },
                         {
@@ -658,7 +1290,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 376,
+                            "line": 637,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -666,7 +1298,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 376,
+                            "line": 637,
                             "message": ""
                         },
                         {
@@ -674,7 +1306,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 385,
+                            "line": 646,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -682,7 +1314,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 385,
+                            "line": 646,
                             "message": ""
                         },
                         {
@@ -690,7 +1322,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "onReleased",
-                            "line": 397,
+                            "line": 658,
                             "message": ""
                         },
                         {
@@ -698,7 +1330,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 364,
+                            "line": 625,
                             "message": ""
                         },
                         {
@@ -706,7 +1338,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 365,
+                            "line": 626,
                             "message": ""
                         },
                         {
@@ -714,7 +1346,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 366,
+                            "line": 627,
                             "message": ""
                         },
                         {
@@ -722,7 +1354,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 418,
+                            "line": 679,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -730,15 +1362,15 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onPressed",
-                            "line": 418,
+                            "line": 679,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 28,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onPositionChanged",
-                            "line": 428,
+                            "line": 689,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -746,7 +1378,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onPositionChanged",
-                            "line": 428,
+                            "line": 689,
                             "message": ""
                         },
                         {
@@ -754,7 +1386,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onReleased",
-                            "line": 443,
+                            "line": 704,
                             "message": ""
                         },
                         {
@@ -762,7 +1394,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 448,
+                            "line": 709,
                             "message": ""
                         },
                         {
@@ -770,7 +1402,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 407,
+                            "line": 668,
                             "message": ""
                         },
                         {
@@ -778,7 +1410,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 408,
+                            "line": 669,
                             "message": ""
                         },
                         {
@@ -786,7 +1418,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 409,
+                            "line": 670,
                             "message": ""
                         },
                         {
@@ -794,7 +1426,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 461,
+                            "line": 722,
                             "message": ""
                         },
                         {
@@ -802,7 +1434,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 455,
+                            "line": 716,
                             "message": ""
                         },
                         {
@@ -810,7 +1442,175 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 456,
+                            "line": 717,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 735,
+                            "message": "Cannot load property title from (component in /Users/quasar/Documents/SaturnUI/qml/components/RightReferencePanel.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 736,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 738,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "implicitHeight",
+                            "line": 750,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 753,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 758,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 759,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 760,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "elide",
+                            "line": 762,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 767,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 768,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 769,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "wrapMode",
+                            "line": 773,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "elide",
+                            "line": 775,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "family",
+                            "line": 771,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 791,
+                            "message": "Cannot access value for name actionChip"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 794,
+                            "message": "Cannot access value for name actionChip"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 795,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 796,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 797,
+                            "message": "Cannot access value for name actionChip"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 799,
                             "message": ""
                         }
                     ],
